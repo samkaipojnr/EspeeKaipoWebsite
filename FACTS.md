@@ -82,7 +82,7 @@ Source: https://harcourts.net/nz/office/te-atatu-south/contact (same Harcourts o
 
 ### Current listings (Harcourts profile + individual listing pages), 26 Nov 2026
 
-Property photos were not copied or hotlinked. Cards use labelled placeholders and link to the official listing.
+Current-listing photographs (and a lead photograph on each home-page sold card) were added on 2 December 2026 from each property’s official listing, at Sam’s request; sources are logged in the Updates section below. Cards still link to the official listing.
 
 **2A Newham Place, Henderson, NZ 0610**  
 - Type: House for sale. 4 bedrooms, 2 bathrooms. Profile card also shows 1 garage.  
@@ -141,7 +141,7 @@ These came from pages that were **not** in the brief. Recorded so they can be co
 ## Still needed from Espee
 
 - Approved personal or Harcourts-compliant logo / wordmark, and Harcourts brand rules for using the Harcourts name and marks. A blue script “Espee” signature from her Harcourts email (supplied 2 December 2026) is in use as a provisional wordmark, pending that approval.
-- Additional or preferred photographs (lifestyle, office, current listing photography she is licensed to use).
+- Additional or preferred photographs (lifestyle, office, or any listing photographs she would rather use in place of the official listing images now on the site).
 - Confirmation of official job title (Harcourts profile still says `[position]`).
 - Any further current listings (including the Great North Road / McLeod Road lots if they are hers), open-home times for Brandon Road, and any sold results or sale prices she wants published.
 - Permissioned testimonials (full text, names, and whether a suburb may be mentioned).
@@ -175,7 +175,7 @@ Fetched 26 November 2026 at 7:57 pm NZDT (Pacific/Auckland) from https://www.rea
 | Lot 14/250 Great North Road, Henderson | Townhouse | First Home Buyers to Savvy Investors | $1,049,000 | 3 / 2 / 1 other parking | **25 m² floor** as published in the feed (unusually small for a 3-bed townhouse — flag for confirmation), 58 m² land | None published | https://www.realestate.co.nz/42306333/residential/sale/lot-14-250-great-north-road-henderson | NE230122 | 31 Jan 2023 |
 | Lot 12/250 Great North Road, Henderson | Townhouse | First Home Buyers to Savvy Investors | $1,069,000 | 3 / 2 / 1 other parking | Floor and land area both `null` in the feed | None published | https://www.realestate.co.nz/42306327/residential/sale/lot-12-250-great-north-road-henderson | NE230121 | 31 Jan 2023 |
 
-The first two listings also appear on Espee’s Harcourts profile. The McLeod Road and Great North Road lots do not appear on that Harcourts “For Sale” list (checked the same day). All six are shown on listings.html because Sam asked for every active listing on the realestate.co.nz agent page. Listing photographs were not copied or hotlinked.
+The first two listings also appear on Espee’s Harcourts profile. The McLeod Road and Great North Road lots do not appear on that Harcourts “For Sale” list (checked the same day). All six are shown on listings.html because Sam asked for every active listing on the realestate.co.nz agent page. Listing photographs from those official pages were added on 2 December 2026 (see Updates below).
 
 Newham rates figure $3,269.95 per annum exists in the feed; not shown on the cards unless needed later.
 
@@ -224,3 +224,78 @@ On 2 December 2026 Sam confirmed the office address as **288 Te Atatu Road, Te A
 ### Home About portrait
 
 On 2 December 2026 Sam asked for the home-page About photograph (the official Harcourts portrait on a black background, in a square frame) to be replaced with the updated white-background portrait. The home section now uses the same circular headshot as the About page (`assets/img/espee-avatar-circle.webp` / `.png`).
+
+### Listing photographs
+
+On 2 December 2026 Sam asked for each listing’s own photographs to be shown on the Listings page (and on the home-page listing cards). These are Espee’s listings; the photographs were taken from each property’s official public listing page the same day, and a credit line is used on the site: “Photos: listing images via realestate.co.nz / Harcourts.”
+
+Local copies live in `assets/img/listings/<slug>/` as WebP plus JPEG, resized to a maximum width of 1200 px (not upscaled). Listings.html shows a lead image and a keyboard-accessible thumbnail gallery (with a dialog for a larger view) for each of the six current listings. The home page shows the lead image only, because those cards are whole-card links.
+
+**Current listings (realestate.co.nz), six photographs each.** Image files were downloaded only from that listing’s own media path (`media.realestate.co.nz/listings/<id>/…`). Related or recommended listings on the same HTML page were ignored.
+
+Lots 12, 14 and 48 at 250 Great North Road, Henderson are units in the same development. Their official listing pages each include some of the same development marketing renders and elevation drawings (the same picture sometimes appears under more than one listing). For those three lots, the lead image is that listing’s own `og:image`, unique photographs from that listing are preferred next, and any remaining slots are filled from other photographs published on that same listing page. Each file was still fetched from that listing’s own media path. Several of these images are artist’s impressions or plans, as published.
+
+
+**2A Newham Place, Henderson** — listing 43177342. Page: https://www.realestate.co.nz/43177342/residential/sale/2a-newham-place-henderson
+
+- `assets/img/listings/2a-newham-place-henderson/01.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43177342/835347e786f09802c0d5aa209d1ce81e.jpg
+- `assets/img/listings/2a-newham-place-henderson/02.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43177342/c563e153936b6678e3466e3db7cadb4a.jpg
+- `assets/img/listings/2a-newham-place-henderson/03.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43177342/79356a37072d1823129975111e612554.jpg
+- `assets/img/listings/2a-newham-place-henderson/04.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43177342/3f12b7a4a8a266179644118d67712b44.jpg
+- `assets/img/listings/2a-newham-place-henderson/05.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43177342/2138df254163b2df93b3ba55e73f1406.jpg
+- `assets/img/listings/2a-newham-place-henderson/06.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43177342/39eaca98f53a0805d61a77418186d736.jpg
+
+**11/32 Brandon Road, Glen Eden** — listing 43130136. Page: https://www.realestate.co.nz/43130136/residential/sale/11-32-brandon-road-glen-eden
+
+- `assets/img/listings/11-32-brandon-road-glen-eden/01.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43130136/973fd6adf6eb14ce9df3c10575b4e445.jpg
+- `assets/img/listings/11-32-brandon-road-glen-eden/02.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43130136/50b03594434732d6f941977a6554b1b6.jpg
+- `assets/img/listings/11-32-brandon-road-glen-eden/03.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43130136/cf2fc13ebcb1f17abcc2f22fbe00537d.jpg
+- `assets/img/listings/11-32-brandon-road-glen-eden/04.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43130136/51f4906c0fc6ed57415a8c84c69a8588.jpg
+- `assets/img/listings/11-32-brandon-road-glen-eden/05.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43130136/1e3572488c4a0b57c364e73dff57531b.jpg
+- `assets/img/listings/11-32-brandon-road-glen-eden/06.jpg` (1200×900). Source: https://media.realestate.co.nz/listings/43130136/61d6bb2250493677d05ccdcca4242527.jpg
+
+**Lot 56/148 McLeod Road, Te Atatu South** — listing 42368687. Page: https://www.realestate.co.nz/42368687/residential/sale/lot-56-148-mcleod-road-te-atatu-south
+
+- `assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01.jpg` (1200×798). Source: https://media.realestate.co.nz/listings/42368687/2fc8b5f721801569aa6d338af3a23cf5.jpg
+- `assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02.jpg` (1200×798). Source: https://media.realestate.co.nz/listings/42368687/e400c693164b769cdcf6099994d0ec1b.jpg
+- `assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03.jpg` (1200×799). Source: https://media.realestate.co.nz/listings/42368687/4c483d2c02317b5f5d8cd54c880c51ae.jpg
+- `assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04.jpg` (1200×798). Source: https://media.realestate.co.nz/listings/42368687/d6be48e9f52fa1e297e38527415149d0.jpg
+- `assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05.jpg` (1200×798). Source: https://media.realestate.co.nz/listings/42368687/3515b087211d2439ea65c892c1ddd9e8.jpg
+- `assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06.jpg` (1200×798). Source: https://media.realestate.co.nz/listings/42368687/b3853b773f82efccc3c9a2b4fccbd4a9.jpg
+
+**Lot 48/250 Great North Road, Henderson** — listing 42306334. Page: https://www.realestate.co.nz/42306334/residential/sale/lot-48-250-great-north-road-henderson
+
+- `assets/img/listings/lot-48-250-great-north-road-henderson/01.jpg` (893×595). Source: https://media.realestate.co.nz/listings/42306334/db2ae261c8795f736a9c6ca281a97e5e.jpg
+- `assets/img/listings/lot-48-250-great-north-road-henderson/02.jpg` (1024×724). Source: https://media.realestate.co.nz/listings/42306334/2e0bddc90a54f564dd351258ed0a0c87.jpg
+- `assets/img/listings/lot-48-250-great-north-road-henderson/03.jpg` (640×494). Source: https://media.realestate.co.nz/listings/42306334/5c5be0a33231cebedb26b100723e864c.jpg
+- `assets/img/listings/lot-48-250-great-north-road-henderson/04.jpg` (655×480). Source: https://media.realestate.co.nz/listings/42306334/1be337d4f8d69affdcb561001d352a25.jpg
+- `assets/img/listings/lot-48-250-great-north-road-henderson/05.jpg` (789×494). Source: https://media.realestate.co.nz/listings/42306334/a2022275bfab0df9e2bab700a9787775.jpg
+- `assets/img/listings/lot-48-250-great-north-road-henderson/06.jpg` (648×485). Source: https://media.realestate.co.nz/listings/42306334/fbb0d9789d6626665e46f8b3c8f91b4b.jpg
+
+**Lot 14/250 Great North Road, Henderson** — listing 42306333. Page: https://www.realestate.co.nz/42306333/residential/sale/lot-14-250-great-north-road-henderson
+
+- `assets/img/listings/lot-14-250-great-north-road-henderson/01.jpg` (640×494). Source: https://media.realestate.co.nz/listings/42306333/5c5be0a33231cebedb26b100723e864c.jpg
+- `assets/img/listings/lot-14-250-great-north-road-henderson/02.jpg` (902×900). Source: https://media.realestate.co.nz/listings/42306333/b8ad10acfb55b053b3c098c6e406761a.jpg
+- `assets/img/listings/lot-14-250-great-north-road-henderson/03.jpg` (1200×800). Source: https://media.realestate.co.nz/listings/42306333/8673f8aeb21de2d07ad4b199eb6da1e3.jpg
+- `assets/img/listings/lot-14-250-great-north-road-henderson/04.jpg` (1024×724). Source: https://media.realestate.co.nz/listings/42306333/18253acd79888cc486d4516b1a3c03ad.jpg
+- `assets/img/listings/lot-14-250-great-north-road-henderson/05.jpg` (893×595). Source: https://media.realestate.co.nz/listings/42306333/db2ae261c8795f736a9c6ca281a97e5e.jpg
+- `assets/img/listings/lot-14-250-great-north-road-henderson/06.jpg` (655×480). Source: https://media.realestate.co.nz/listings/42306333/1be337d4f8d69affdcb561001d352a25.jpg
+
+**Lot 12/250 Great North Road, Henderson** — listing 42306327. Page: https://www.realestate.co.nz/42306327/residential/sale/lot-12-250-great-north-road-henderson
+
+- `assets/img/listings/lot-12-250-great-north-road-henderson/01.jpg` (648×485). Source: https://media.realestate.co.nz/listings/42306327/fbb0d9789d6626665e46f8b3c8f91b4b.jpg
+- `assets/img/listings/lot-12-250-great-north-road-henderson/02.jpg` (1200×800). Source: https://media.realestate.co.nz/listings/42306327/1e350b900741013f650520c0958c8d94.jpg
+- `assets/img/listings/lot-12-250-great-north-road-henderson/03.jpg` (902×900). Source: https://media.realestate.co.nz/listings/42306327/35e78d5af71c2ec10b363beec51c9b1c.jpg
+- `assets/img/listings/lot-12-250-great-north-road-henderson/04.jpg` (1024×724). Source: https://media.realestate.co.nz/listings/42306327/347c31e042fb01970c72e35fe295ed29.jpg
+- `assets/img/listings/lot-12-250-great-north-road-henderson/05.jpg` (655×480). Source: https://media.realestate.co.nz/listings/42306327/1be337d4f8d69affdcb561001d352a25.jpg
+- `assets/img/listings/lot-12-250-great-north-road-henderson/06.jpg` (640×494). Source: https://media.realestate.co.nz/listings/42306327/5c5be0a33231cebedb26b100723e864c.jpg
+
+**Home-page sold cards (Harcourts), lead photograph only.** Each lead was taken from that sold listing’s own `listings-photos.cloudhi.io/properties/<property-id>/` files on its Harcourts page, not from any other property mentioned on the same page. For 31 Railway Street, Papakura and 72B St Georges Road, Avondale the official `og:image` was a “Sold” marketing graphic that included Espee’s portrait; a clean property photograph from the same listing’s gallery was used instead.
+
+
+- **37 Winery Way, Henderson** — `assets/img/listings/37-winery-way-henderson/01.jpg` (1200×798). Source: https://listings-photos.cloudhi.io/properties/906888/5d869e54-78a5-4937-adba-a2b8003658df.jpg.
+- **31 Railway Street, Papakura** — `assets/img/listings/31-railway-street-papakura/01.jpg` (1200×798). Source: https://listings-photos.cloudhi.io/properties/740885/6dcf0d6c-dac2-4498-8f56-8ad6ac441fbc.jpg. Official listing also had a Sold marketing graphic as the og:image; a clean property photograph from the same listing gallery is used instead.
+- **72B St Georges Road, Avondale** — `assets/img/listings/72b-st-georges-road-avondale/01.jpg` (1200×798). Source: https://listings-photos.cloudhi.io/properties/740877/6ace98c2-9522-44b9-a27f-a51ccf608564.jpg. Official listing also had a Sold marketing graphic as the og:image; a clean property photograph from the same listing gallery is used instead.
+- **3/11 Reid Road, New Lynn** — `assets/img/listings/3-11-reid-road-new-lynn/01.jpg` (1200×800). Source: https://listings-photos.cloudhi.io/properties/493002/8ae6aabc-d5f5-4baa-b4f0-c346de28b5fc.jpg.
+- **3/5 Keeling Road, Henderson** — `assets/img/listings/3-5-keeling-road-henderson/01.jpg` (1200×798). Source: https://listings-photos.cloudhi.io/properties/568239/6c9554b8-087b-47aa-84bf-6ead70a28732.jpg.
+- **1 Rata Street, Waiuku** — `assets/img/listings/1-rata-street-waiuku/01.jpg` (1200×800). Source: https://listings-photos.cloudhi.io/properties/356616/cc935108-db40-4b14-b02e-0458f6fbc3e8.jpg.

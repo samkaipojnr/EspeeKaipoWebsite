@@ -213,4 +213,143 @@
       }
     });
   }
+
+  /* Listing photo galleries */
+  (function initListingGalleries() {
+    var galleries = document.querySelectorAll("[data-gallery]");
+    if (!galleries.length) return;
+
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var lightbox = document.querySelector("[data-lightbox]");
+    var lbSource = lightbox ? lightbox.querySelector("[data-lightbox-webp]") : null;
+    var lbImg = lightbox ? lightbox.querySelector("[data-lightbox-image]") : null;
+    var lbCaption = lightbox ? lightbox.querySelector("[data-lightbox-caption]") : null;
+    var lbClose = lightbox ? lightbox.querySelector("[data-lightbox-close]") : null;
+    var lbPrev = lightbox ? lightbox.querySelector("[data-lightbox-prev]") : null;
+    var lbNext = lightbox ? lightbox.querySelector("[data-lightbox-next]") : null;
+    var activeGallery = null;
+    var activeIndex = 0;
+
+    function photosOf(gallery) {
+      return Array.prototype.map.call(gallery.querySelectorAll("[data-gallery-index]"), function (btn) {
+        return {
+          btn: btn,
+          webp: btn.getAttribute("data-webp"),
+          jpg: btn.getAttribute("data-jpg"),
+          width: btn.getAttribute("data-width"),
+          height: btn.getAttribute("data-height"),
+          alt: btn.getAttribute("data-alt") || ""
+        };
+      });
+    }
+
+    function setStage(gallery, index, scrollThumb) {
+      var photos = photosOf(gallery);
+      if (!photos.length) return;
+      index = (index + photos.length) % photos.length;
+      var photo = photos[index];
+      var img = gallery.querySelector(".listing-stage img");
+      var source = gallery.querySelector(".listing-stage source");
+      var openBtn = gallery.querySelector("[data-gallery-open]");
+      if (source) source.srcset = photo.webp;
+      img.src = photo.jpg;
+      img.width = photo.width;
+      img.height = photo.height;
+      img.alt = photo.alt;
+      if (openBtn) {
+        openBtn.setAttribute(
+          "aria-label",
+          "View larger photo " + (index + 1) + " of " + photos.length + ": " + photo.alt
+        );
+      }
+      photos.forEach(function (p, i) {
+        if (i === index) p.btn.setAttribute("aria-current", "true");
+        else p.btn.removeAttribute("aria-current");
+      });
+      gallery.setAttribute("data-active-index", String(index));
+      if (scrollThumb) {
+        photo.btn.scrollIntoView({
+          block: "nearest",
+          inline: "nearest",
+          behavior: reduce.matches ? "auto" : "smooth"
+        });
+      }
+      return index;
+    }
+
+    function showLightbox() {
+      var photos = photosOf(activeGallery);
+      var photo = photos[activeIndex];
+      if (!photo || !lbImg) return;
+      if (lbSource) lbSource.srcset = photo.webp;
+      lbImg.src = photo.jpg;
+      lbImg.width = photo.width;
+      lbImg.height = photo.height;
+      lbImg.alt = photo.alt;
+      if (lbCaption) {
+        lbCaption.textContent =
+          photo.alt +
+          " (" + (activeIndex + 1) + " of " + photos.length + "). Photos: listing images via realestate.co.nz / Harcourts.";
+      }
+      if (lbPrev) lbPrev.disabled = photos.length < 2;
+      if (lbNext) lbNext.disabled = photos.length < 2;
+    }
+
+    function openLightbox(gallery, index) {
+      if (!lightbox || typeof lightbox.showModal !== "function") return;
+      activeGallery = gallery;
+      activeIndex = index;
+      showLightbox();
+      lightbox.showModal();
+      if (lbClose) lbClose.focus();
+    }
+
+    function stepLightbox(delta) {
+      if (!activeGallery) return;
+      activeIndex = setStage(activeGallery, activeIndex + delta, true);
+      showLightbox();
+    }
+
+    galleries.forEach(function (gallery) {
+      gallery.addEventListener("click", function (e) {
+        var openBtn = e.target.closest("[data-gallery-open]");
+        var thumb = e.target.closest("[data-gallery-index]");
+        if (thumb && gallery.contains(thumb)) {
+          var i = Number(thumb.getAttribute("data-gallery-index"));
+          setStage(gallery, i, false);
+          return;
+        }
+        if (openBtn && gallery.contains(openBtn)) {
+          var current = Number(gallery.getAttribute("data-active-index") || "0");
+          openLightbox(gallery, current);
+        }
+      });
+      gallery.addEventListener("keydown", function (e) {
+        if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+        if (!gallery.contains(document.activeElement)) return;
+        e.preventDefault();
+        var current = Number(gallery.getAttribute("data-active-index") || "0");
+        var next = setStage(gallery, current + (e.key === "ArrowRight" ? 1 : -1), true);
+        var photos = photosOf(gallery);
+        if (photos[next]) photos[next].btn.focus();
+      });
+    });
+
+    if (lightbox) {
+      if (lbClose) lbClose.addEventListener("click", function () { lightbox.close(); });
+      if (lbPrev) lbPrev.addEventListener("click", function () { stepLightbox(-1); });
+      if (lbNext) lbNext.addEventListener("click", function () { stepLightbox(1); });
+      lightbox.addEventListener("keydown", function (e) {
+        if (!lightbox.open) return;
+        if (e.key === "ArrowLeft") { e.preventDefault(); stepLightbox(-1); }
+        if (e.key === "ArrowRight") { e.preventDefault(); stepLightbox(1); }
+      });
+      lightbox.addEventListener("close", function () {
+        if (!activeGallery) return;
+        var openBtn = activeGallery.querySelector("[data-gallery-open]");
+        if (openBtn) openBtn.focus();
+      });
+    }
+  })();
+
 })();

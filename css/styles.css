@@ -751,9 +751,14 @@ body.menu-open { overflow: hidden; }
   display: grid;
   gap: var(--space-32);
 }
+.card-grid > * { min-width: 0; }
 @media (min-width: 768px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1200px) {
   .card-grid.three { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 992px) {
+  /* Leave room for the fixed header social rail in the right gutter. */
+  .card-grid { padding-right: calc(var(--cell) + 0.75rem); }
 }
 .card {
   display: flex;
@@ -1129,3 +1134,180 @@ body.menu-open { overflow: hidden; }
 
 /* Nav current page */
 [aria-current="page"] { text-decoration: underline; text-underline-offset: 0.3em; }
+
+/* Listing photographs */
+.card-photo:has(img) {
+  padding: 0;
+  max-height: none;
+  background: var(--paper-shade);
+  place-items: stretch;
+}
+.card-photo picture,
+.card-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.card-photo img {
+  object-fit: cover;
+}
+.listing-gallery {
+  margin: var(--space-16) 0 var(--space-24);
+}
+.listing-gallery .card-photo {
+  margin: 0 0 var(--space-12);
+}
+.listing-stage-btn {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  color: inherit;
+}
+.listing-stage-btn picture,
+.listing-stage-btn img {
+  width: 100%;
+  height: 100%;
+}
+.listing-thumbs {
+  list-style: none;
+  display: flex;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0.15rem 0.1rem 0.35rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  min-width: 0;
+}
+.listing-thumbs li {
+  flex: 0 0 4.85rem;
+  scroll-snap-align: start;
+}
+.listing-thumbs button {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--paper-shade);
+  cursor: pointer;
+  overflow: hidden;
+  color: inherit;
+}
+.listing-thumbs button[aria-current="true"] {
+  border-color: var(--navy);
+  box-shadow: 0 0 0 2px var(--navy);
+}
+.listing-thumbs img,
+.listing-thumbs picture {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.listing-thumbs img { object-fit: cover; }
+.photo-credit {
+  font-size: var(--fs-body-sm);
+  color: var(--fg-muted);
+  margin-top: var(--space-32);
+  max-width: none;
+}
+
+.listing-lightbox {
+  width: min(72rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: var(--space-24);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+}
+.listing-lightbox::backdrop {
+  background: rgb(0 31 73 / 0.72);
+}
+.listing-lightbox-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 var(--space-16) auto;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--navy);
+  background: transparent;
+  color: var(--navy);
+  font: inherit;
+  font-size: var(--fs-label);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.listing-lightbox-close:hover,
+.listing-lightbox-close:focus-visible {
+  background: var(--navy);
+  color: var(--white);
+}
+.listing-lightbox-frame {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--space-12);
+  align-items: center;
+}
+.listing-lightbox figure {
+  margin: 0;
+}
+.listing-lightbox picture,
+.listing-lightbox img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(100vh - 12rem);
+  margin-inline: auto;
+  object-fit: contain;
+  background: var(--paper-shade);
+}
+.listing-lightbox figcaption {
+  margin-top: var(--space-12);
+  font-size: var(--fs-body-sm);
+  color: var(--fg-muted);
+  text-align: center;
+}
+.listing-lightbox-nav {
+  border: 1px solid var(--navy);
+  background: transparent;
+  color: var(--navy);
+  font: inherit;
+  font-size: var(--fs-label);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.55rem 0.65rem;
+  cursor: pointer;
+  min-width: 5.5rem;
+}
+.listing-lightbox-nav:hover,
+.listing-lightbox-nav:focus-visible {
+  background: var(--navy);
+  color: var(--white);
+}
+.listing-lightbox-nav:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+@media (max-width: 767px) {
+  .listing-lightbox {
+    padding: var(--space-16);
+  }
+  .listing-lightbox-frame {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+  }
+  .listing-lightbox figure {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .listing-thumbs { scroll-behavior: auto; }
+}
