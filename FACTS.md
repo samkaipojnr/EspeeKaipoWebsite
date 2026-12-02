@@ -135,11 +135,12 @@ These came from pages that were **not** in the brief. Recorded so they can be co
 
 - Walkthrough reels from `/workspace/video/real-estate-walkthrough-1/`: `real-estate-walkthrough-1_v2.mp4` (1080×1920, 30 fps, 38.80 s, no audio, H.264 High, ~9.0 Mbps) and `real-estate-walkthrough-1_v2_placeholders.mp4` (same duration/size, placeholder typography `[Address]` / `[Price guide]`). Compressed copies are in `assets/video/`. Poster is a still from v2 (not the v2 contact-sheet image). The reel is presented as a property walkthrough, **not** labelled as a named current listing — the address is not verified in the briefed sources.
 - Hero still: frame from the same v2 reel (porch).
-- Official Harcourts profile portrait, local copy, as noted above.
+- Official Harcourts profile portrait, local copy, as noted above. Still used on the home-page About section.
+- About-page portrait, script wordmark and two Reader’s Digest award badges: extracted from Espee’s Harcourts email signature banner, supplied by Sam on 2 December 2026 (see Updates below). Web-optimised copies live in `assets/img/`.
 
 ## Still needed from Espee
 
-- Approved personal or Harcourts-compliant logo / wordmark, and Harcourts brand rules for using the Harcourts name and marks.
+- Approved personal or Harcourts-compliant logo / wordmark, and Harcourts brand rules for using the Harcourts name and marks. A blue script “Espee” signature from her Harcourts email (supplied 2 December 2026) is in use as a provisional wordmark, pending that approval.
 - Additional or preferred photographs (lifestyle, office, current listing photography she is licensed to use).
 - Confirmation of official job title (Harcourts profile still says `[position]`).
 - Confirmation of office street address (263 vs 288 Te Atatu Road).
@@ -149,7 +150,7 @@ These came from pages that were **not** in the brief. Recorded so they can be co
 - Form endpoint (or CRM) for the appraisal / contact form.
 - Social profiles beyond LinkedIn and the Facebook URL (Instagram, TikTok, etc.), and a logged-in check of the Facebook page.
 - Whether her church volunteer roles or the Shah Homes / “Henderson, Nevada” LinkedIn entry should appear anywhere.
-- Whether the official profile portrait may stay on the site long term.
+- Whether the official profile portrait may stay on the site long term (it remains on the home page). The About page now uses the white-background portrait from the email signature.
 
 
 ## Updates — Thursday 26 November 2026, evening (NZDT)
@@ -202,3 +203,17 @@ All used in the header, mobile menu, footer, About page and contact sections, wi
 - realestate.co.nz profile: https://www.realestate.co.nz/agent/676103/espee-kaipo
 
 No personal TikTok or X/Twitter profile was found on the briefed pages.
+
+
+## Updates — Wednesday 2 December 2026 (NZDT, Pacific/Auckland)
+
+### Brand assets from Espee’s Harcourts email signature
+
+On 2 December 2026 Sam supplied Espee’s Harcourts email signature banner (saved as `assets/brand/source/signature-banner.png`, 1026×320). These assets were extracted from that banner and used on the site:
+
+- The blue script “Espee” signature (`assets/brand/espee-script.svg`, fill #00ABEB). Used as the header wordmark on every page and as the home-page hero name, with “Kaipo” set in the site display font (Bodoni Moda) beneath it, so the full name stays readable. The signature itself only writes “Espee”.
+- A white-background portrait, used on the About page as a circular headshot (`assets/img/espee-avatar-circle.webp` / `.png`) so it blends with the white Biography section. The face is a little soft because it was small in the banner; it is intended for profile-picture size, not large crops.
+- Two Reader’s Digest award badges, used small (about 90–110 px tall) in a Recognition strip on the About page, from the legible Lanczos-resized masters (not the sharper Real-ESRGAN versions, whose small lettering was unreliable):
+  - Winner Trusted Brand, Real Estate Agencies (years 2013–2021 are visible on the badge)
+  - Quality Service Award, Real Estate Sales
+- These badges appear on her Harcourts email signature and relate to the Harcourts brand / office (Real Estate Agencies and Real Estate Sales categories). They are **not** described on the site as personal awards. Official high-resolution artwork from Reader’s Digest or Harcourts marketing was not supplied; the badge text has the limits of ~90 px-tall source art.

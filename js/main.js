@@ -27,7 +27,11 @@
       plum: "#F3F3EC",
       "plum-photo": "#FFFFFF"
     };
+    var dark = theme === "plum" || theme === "plum-photo";
     header.style.setProperty("--header-fg", map[theme] || "#17233B");
+    /* Signature cyan stays on both states; a navy shadow only on dark photo/navy bands. */
+    header.style.setProperty("--logo-script", "#00ABEB");
+    header.style.setProperty("--logo-script-shadow", dark ? "rgb(0 31 73 / 0.55)" : "transparent");
   }
   if (header && sections.length && "IntersectionObserver" in window) {
     var themeObs = new IntersectionObserver(
