@@ -88,7 +88,7 @@ Current-listing photographs (and a lead photograph on each home-page sold card) 
 - Type: House for sale. 4 bedrooms, 2 bathrooms. Profile card also shows 1 garage.  
 - Price method: Auction 8 Dec 2026 (unless sold prior).  
 - Auction: 8 December 2026, 11:00 AM, In Rooms, 3101 Great North Road, New Lynn. (Listing body also says “AUCTION – 8 DECEMBER, 11AM, at Harcourts Shelter New Lynn office”.)  
-- Open homes (NZDT as published on the listing): Saturday 28 November 2026, 1:00 pm–1:30 pm; Sunday 29 November 2026, 1:00 pm–1:30 pm. Calendar payloads confirm the location as 2A Newham Place, Henderson, NZ.  
+- Open homes (NZDT as published on the listing): Saturday 28 November 2026, 1:00 pm–1:30 pm; Sunday 29 November 2026, 1:00 pm–1:30 pm. Calendar payloads confirm the location as 2A Newham Place, Henderson, NZ. These viewing times had passed as of 2 December 2026 and were removed from the live pages.  
 - Official URL: https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/l43741448-2a-newham-place-henderson-nz-0610  
 - Marketing headline on Harcourts (“NO PLAN B! MUST BE SOLD AT AUCTION!”) was **not** reused. Site copy is factual only.  
 - Listing body describes four bedrooms, two bathrooms including a master ensuite, and open-plan kitchen, dining and lounge. Not quoted verbatim.
@@ -311,3 +311,18 @@ On 2 December 2026 the current-listings cards were tightened so they match the h
 - Parking described as “other” on several townhouse listings is shown as “1 parking space”.
 
 Open-home times that were not published are simply omitted from those cards. First-published dates and whether a listing also appeared on the Harcourts profile remain in this file, not on the card. Each card has a “View full listing” link to the official realestate.co.nz page and a “Book a viewing” link to the About contact form.
+
+### Listing dates (open homes, auctions, deadlines)
+
+Standing rule (Sam, 2 December 2026): whenever a listing date — an open home, auction, deadline or tender close, or anything dated — has already passed, it must be removed from the live pages or clearly marked as passed for the viewer.
+
+On 2 December 2026 the published open homes for 2A Newham Place (Saturday 28 and Sunday 29 November 2026, 1:00–1:30 pm NZDT) were already past and were removed from `index.html` and `listings.html`. There were no matching dates in JSON-LD (those scripts describe the RealEstateAgent only). Sold years on the home page, career dates on About, compile and credit lines, and the copyright year are not listing-event dates and were left as they are. The auction at 11:00 am NZDT on Tuesday 8 December 2026 is still upcoming and remains on the pages, with machine-readable markup so it will be marked as held after that time.
+
+**How to add a dated item**
+
+1. Write the visible date inside `<time datetime="…">` using ISO 8601 with the New Zealand offset, for example `datetime="2026-12-08T11:00:00+13:00"`.
+2. On that element, or on a wrapper, set `data-listing-date`, `data-date-kind` (`open-home`, `auction`, `deadline` or `tender`) and `data-expires` to the instant the item should stop looking current. Open homes expire at the **end** of the viewing; auctions, deadlines and tenders expire at their **start** time.
+3. For a group of open homes, wrap them in an element with `data-open-homes`. Optional: put the upcoming copy in `[data-date-upcoming]` so the script can hide it and insert the passed label without flattening a larger block (used on the home auction banner and the listings-page Newham card).
+4. `js/listing-dates.js` runs on load: it hides past open-home items, and hides the whole `[data-open-homes]` line when none remain; for a past auction or deadline it replaces the upcoming styling with a muted line such as “Auction held 8 Dec 2026, contact Espee for the result”. Without JavaScript, keep the static HTML limited to dates that have not yet passed.
+
+Playwright tests in `tests/listing-dates.spec.mjs` mock the clock before and after the Newham auction at 11:00 am NZDT on 8 December 2026.

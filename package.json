@@ -1,0 +1,11 @@
+{
+  "name": "espee-kaipo-website",
+  "private": true,
+  "description": "Static site for Espee Kaipo. Playwright tests cover listing-date expiry.",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

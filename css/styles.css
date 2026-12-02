@@ -746,6 +746,21 @@ body.menu-open { overflow: hidden; }
 }
 .open-times li:last-child { border-bottom: 1px solid var(--line); }
 
+/* Past listing events: muted, not an upcoming callout. */
+.listing-date-passed,
+.price.listing-date-passed {
+  font-weight: 400;
+  color: var(--fg-muted);
+  max-width: none;
+}
+.open-banner.is-past {
+  background: var(--bg);
+}
+.open-banner .listing-date-passed {
+  margin-top: var(--space-16);
+  margin-bottom: 0;
+}
+
 /* Cards */
 .card-grid {
   display: grid;
@@ -1369,3 +1384,5 @@ body.menu-open { overflow: hidden; }
 
 .listing-card .price { margin-bottom: 0.35rem; }
 .listing-card .note { margin-bottom: 0.35rem; max-width: none; }
+.listing-card .listing-date { min-height: 0; }
+.listing-card .listing-date-passed { margin-bottom: 0.35rem; }

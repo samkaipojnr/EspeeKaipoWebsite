@@ -199,15 +199,13 @@
         <h2 class="h2 centre" data-reveal="h">Current <span class="script-inline">listings</span></h2>
         <p class="centre muted" data-reveal="p" style="margin-top: var(--space-24); margin-bottom: var(--space-48)">Six properties are listed on Espee’s realestate.co.nz profile (fetched 26 November 2026, NZDT). Lead photographs are from those official listings; more photographs are on the listings page. Times below are as published, in New Zealand Daylight Time (Pacific/Auckland).</p>
 
-        <aside class="open-banner" data-reveal="ctn" aria-labelledby="open-homes-heading">
-          <p class="label">Open homes this weekend</p>
-          <h3 class="h5" id="open-homes-heading">2A Newham Place, Henderson</h3>
-          <p>A four-bedroom, two-bathroom house, to be auctioned at 11:00 am on Tuesday 8 December 2026 (unless sold prior), in rooms at 3101 Great North Road, New Lynn.</p>
-          <ul class="open-times">
-            <li>Saturday 28 November 2026, 1:00 pm – 1:30 pm NZDT</li>
-            <li>Sunday 29 November 2026, 1:00 pm – 1:30 pm NZDT</li>
-          </ul>
-          <p class="note">Thirty-minute windows can feel short. If you would like a private viewing at another time, call Espee — she would rather you saw the house properly than rushed it.</p>
+        <aside class="open-banner" data-listing-date data-date-kind="auction" data-expires="2026-12-08T11:00:00+13:00" data-reveal="ctn" aria-labelledby="newham-auction-heading">
+          <p class="label" data-date-upcoming>Auction</p>
+          <h3 class="h5" id="newham-auction-heading">2A Newham Place, Henderson</h3>
+          <div data-date-upcoming>
+            <p>A four-bedroom, two-bathroom house, to be auctioned at <time datetime="2026-12-08T11:00:00+13:00">11:00 am on Tuesday 8 December 2026</time> (unless sold prior), in rooms at 3101 Great North Road, New Lynn.</p>
+            <p class="note">If you would like a private viewing, call Espee — she would rather you saw the house properly than rushed a short window.</p>
+          </div>
           <p style="margin-top: var(--space-24)">
             <a class="btn" href="https://www.realestate.co.nz/43177342/residential/sale/2a-newham-place-henderson" rel="noopener noreferrer"><span class="btn-label">Official listing</span></a>
           </p>
@@ -230,8 +228,9 @@
               <li>140 m² floor</li>
               <li>370 m² land</li>
             </ul>
-            <p class="price">Auction 8 Dec 2026, 11:00 am NZDT (unless sold prior)</p>
-            <p class="note">Open Sat 28 &amp; Sun 29 Nov, 1:00–1:30 pm NZDT.</p>
+            <p class="price" data-listing-date data-date-kind="auction" data-expires="2026-12-08T11:00:00+13:00">
+              <time datetime="2026-12-08T11:00:00+13:00">Auction 8 Dec 2026, 11:00 am NZDT</time> (unless sold prior)
+            </p>
           </a>
           <a class="card" data-reveal="ctn" href="https://www.realestate.co.nz/43130136/residential/sale/11-32-brandon-road-glen-eden" rel="noopener noreferrer">
             <p class="label-wide card-meta">Townhouse · Glen Eden</p>
@@ -485,6 +484,7 @@
     </p>
   </footer>
 
+  <script src="js/listing-dates.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>

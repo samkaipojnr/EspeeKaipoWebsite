@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Current listings — Espee Kaipo, Harcourts Te Atatu South</title>
-  <meta name="description" content="Homes currently listed by Espee Kaipo in West Auckland, including open-home times and prices as published on realestate.co.nz.">
+  <meta name="description" content="Homes currently listed by Espee Kaipo in West Auckland, including prices and upcoming dates as published on realestate.co.nz.">
   <meta name="theme-color" content="#001F49">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Current listings — Espee Kaipo, Harcourts Te Atatu South">
-  <meta property="og:description" content="Homes currently listed by Espee Kaipo in West Auckland, including open-home times and prices as published on realestate.co.nz.">
+  <meta property="og:description" content="Homes currently listed by Espee Kaipo in West Auckland, including prices and upcoming dates as published on realestate.co.nz.">
   <meta property="og:image" content="assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_NZ">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Current listings — Espee Kaipo, Harcourts Te Atatu South">
-  <meta name="twitter:description" content="Homes currently listed by Espee Kaipo in West Auckland, including open-home times and prices as published on realestate.co.nz.">
+  <meta name="twitter:description" content="Homes currently listed by Espee Kaipo in West Auckland, including prices and upcoming dates as published on realestate.co.nz.">
   <meta name="twitter:image" content="assets/img/og-image.jpg">
   <link rel="preload" href="fonts/plus-jakarta-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -188,9 +188,12 @@
               <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 5h14v14H5V5zm1.5 1.5v11h11v-11h-11zM8 8h3.5v3.5H8V8zm4.5 0H16v3.5h-3.5V8zM8 12.5h3.5V16H8v-3.5zm4.5 0H16V16h-3.5v-3.5z"/></svg>140 m² floor</li>
               <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 18.5 8 9l4 6 3-4 6 7.5H3zm5.7-2.2H18l-3-3.7-3 4-2.3-3.4-4 5.1h2.2l1.8-2z"/></svg>370 m² land</li>
             </ul>
-            <p class="price">Auction (unless sold prior)</p>
-            <p class="note">Auction 8 December 2026, 11:00 am NZDT, in rooms at 3101 Great North Road, New Lynn.</p>
-            <p class="note">Open Sat 28 &amp; Sun 29 Nov, 1:00–1:30 pm NZDT.</p>
+            <div class="listing-date" data-listing-date data-date-kind="auction" data-expires="2026-12-08T11:00:00+13:00">
+              <div data-date-upcoming>
+                <p class="price">Auction (unless sold prior)</p>
+                <p class="note"><time datetime="2026-12-08T11:00:00+13:00">Auction 8 December 2026, 11:00 am NZDT</time>, in rooms at 3101 Great North Road, New Lynn.</p>
+              </div>
+            </div>
             <div class="card-actions">
               <a class="btn" href="about.html#contact"><span class="btn-label">Book a viewing</span></a>
               <a class="card-text-link" href="https://www.realestate.co.nz/43177342/residential/sale/2a-newham-place-henderson" rel="noopener noreferrer">View full listing</a>
@@ -651,6 +654,7 @@
     </div>
   </dialog>
 
+  <script src="js/listing-dates.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>
