@@ -1311,3 +1311,61 @@ body.menu-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .listing-thumbs { scroll-behavior: auto; }
 }
+
+/* Listings page cards — same component as home, with a tidy text block and aligned CTAs */
+.listing-card .card-headline {
+  color: var(--accent-dark);
+  font-size: var(--fs-body-sm);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  margin: -0.15rem 0 var(--space-12);
+  max-width: none;
+}
+.listing-card .specs {
+  align-items: center;
+  gap: 0.4rem 0;
+}
+.listing-card .specs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.listing-card .specs li:not(:last-child)::after {
+  content: "";
+  width: 1px;
+  height: 0.85em;
+  margin: 0 0.75rem 0 0.45rem;
+  background: var(--line);
+}
+.spec-icon {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+  display: block;
+}
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-16) var(--space-24);
+  margin-top: auto;
+  padding-top: var(--space-24);
+}
+.card-text-link {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--accent-dark);
+}
+.card-text-link:hover,
+.card-text-link:focus-visible {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.listing-card .price { margin-bottom: 0.35rem; }
+.listing-card .note { margin-bottom: 0.35rem; max-width: none; }

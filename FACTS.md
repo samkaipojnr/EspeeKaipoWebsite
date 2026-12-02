@@ -299,3 +299,15 @@ Lots 12, 14 and 48 at 250 Great North Road, Henderson are units in the same deve
 - **3/11 Reid Road, New Lynn** — `assets/img/listings/3-11-reid-road-new-lynn/01.jpg` (1200×800). Source: https://listings-photos.cloudhi.io/properties/493002/8ae6aabc-d5f5-4baa-b4f0-c346de28b5fc.jpg.
 - **3/5 Keeling Road, Henderson** — `assets/img/listings/3-5-keeling-road-henderson/01.jpg` (1200×798). Source: https://listings-photos.cloudhi.io/properties/568239/6c9554b8-087b-47aa-84bf-6ead70a28732.jpg.
 - **1 Rata Street, Waiuku** — `assets/img/listings/1-rata-street-waiuku/01.jpg` (1200×800). Source: https://listings-photos.cloudhi.io/properties/356616/cc935108-db40-4b14-b02e-0458f6fbc3e8.jpg.
+
+### Listings page card layout
+
+On 2 December 2026 the current-listings cards were tightened so they match the home-page card rhythm: kicker, photograph, address, a single headline, a short spec row, the price or method once, and then a detail line where it adds something new (for example the auction time and place, or “Fixed price”). Internal research notes were taken off the cards. Where a figure was not published, the card now says “[to confirm]” rather than a long caveat:
+
+- 11/32 Brandon Road: land area [to confirm]. The listing described the parking as “other” parking, not a garage; the card says “1 parking space”.
+- Lot 48/250 Great North Road: parking [to confirm] (garage, covered and other counts were all zero in the listing data).
+- Lot 14/250 Great North Road: 25 m² floor [to confirm] (that floor area is as published, and still unusually small for a 3-bedroom townhouse).
+- Lot 12/250 Great North Road: floor area and land area [to confirm] (both were null in the listing data).
+- Parking described as “other” on several townhouse listings is shown as “1 parking space”.
+
+Open-home times that were not published are simply omitted from those cards. First-published dates and whether a listing also appeared on the Harcourts profile remain in this file, not on the card. Each card has a “View full listing” link to the official realestate.co.nz page and a “Book a viewing” link to the About contact form.
