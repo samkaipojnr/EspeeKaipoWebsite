@@ -628,6 +628,11 @@ body.menu-open { overflow: hidden; }
 }
 @media (min-width: 992px) {
   .portrait-blend { margin-top: 4.5rem; } /* sit beside the heading, not the kicker */
+  /* Home About: leave room for the fixed header social rail in the right gutter. */
+  #about .portrait-blend {
+    margin-right: calc(var(--cell) + 0.75rem);
+    max-width: min(22rem, calc(100% - var(--cell) - 0.75rem));
+  }
 }
 .portrait-blend img {
   object-fit: contain;

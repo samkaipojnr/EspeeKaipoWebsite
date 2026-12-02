@@ -135,7 +135,7 @@ These came from pages that were **not** in the brief. Recorded so they can be co
 
 - Walkthrough reels from `/workspace/video/real-estate-walkthrough-1/`: `real-estate-walkthrough-1_v2.mp4` (1080×1920, 30 fps, 38.80 s, no audio, H.264 High, ~9.0 Mbps) and `real-estate-walkthrough-1_v2_placeholders.mp4` (same duration/size, placeholder typography `[Address]` / `[Price guide]`). Compressed copies are in `assets/video/`. Poster is a still from v2 (not the v2 contact-sheet image). The reel is presented as a property walkthrough, **not** labelled as a named current listing — the address is not verified in the briefed sources.
 - Hero still: frame from the same v2 reel (porch).
-- Official Harcourts profile portrait, local copy, as noted above. Still used on the home-page About section.
+- Official Harcourts profile portrait, local copy, as noted above. Kept on file as `assets/img/espee-portrait.jpg` / `.webp`, but no longer shown on the pages. The home-page About section now uses the same white-background circular portrait as the About page.
 - About-page portrait, script wordmark and two Reader’s Digest award badges: extracted from Espee’s Harcourts email signature banner, supplied by Sam on 2 December 2026 (see Updates below). Web-optimised copies live in `assets/img/`.
 
 ## Still needed from Espee
@@ -149,7 +149,7 @@ These came from pages that were **not** in the brief. Recorded so they can be co
 - Form endpoint (or CRM) for the appraisal / contact form.
 - Social profiles beyond LinkedIn and the Facebook URL (Instagram, TikTok, etc.), and a logged-in check of the Facebook page.
 - Whether her church volunteer roles or the Shah Homes / “Henderson, Nevada” LinkedIn entry should appear anywhere.
-- Whether the official profile portrait may stay on the site long term (it remains on the home page). The About page now uses the white-background portrait from the email signature.
+- Whether the official Harcourts profile portrait (still held as `assets/img/espee-portrait.jpg`) should be used again. The Home and About pages now use the white-background portrait from the email signature.
 
 
 ## Updates — Thursday 26 November 2026, evening (NZDT)
@@ -211,7 +211,7 @@ No personal TikTok or X/Twitter profile was found on the briefed pages.
 On 2 December 2026 Sam supplied Espee’s Harcourts email signature banner (saved as `assets/brand/source/signature-banner.png`, 1026×320). These assets were extracted from that banner and used on the site:
 
 - The blue script “Espee” signature (`assets/brand/espee-script.svg`, fill #00ABEB). Used as the header wordmark on every page and as the home-page hero name, with “Kaipo” set in the site display font (Bodoni Moda) beneath it, so the full name stays readable. The signature itself only writes “Espee”.
-- A white-background portrait, used on the About page as a circular headshot (`assets/img/espee-avatar-circle.webp` / `.png`) so it blends with the white Biography section. The face is a little soft because it was small in the banner; it is intended for profile-picture size, not large crops.
+- A white-background portrait, used as a circular headshot (`assets/img/espee-avatar-circle.webp` / `.png`) on the home-page About section and on the About page, so it blends with the light section backgrounds. The face is a little soft because it was small in the banner; it is intended for profile-picture size, not large crops.
 - Two Reader’s Digest award badges, used small (about 90–110 px tall) in a Recognition strip on the About page, from the legible Lanczos-resized masters (not the sharper Real-ESRGAN versions, whose small lettering was unreliable):
   - Winner Trusted Brand, Real Estate Agencies (years 2013–2021 are visible on the badge)
   - Quality Service Award, Real Estate Sales
@@ -220,3 +220,7 @@ On 2 December 2026 Sam supplied Espee’s Harcourts email signature banner (save
 ### Office address confirmed as 288 Te Atatu Road
 
 On 2 December 2026 Sam confirmed the office address as **288 Te Atatu Road, Te Atatu South 0610**, taken from Espee’s Harcourts email signature banner (supplied the same day). The site (JSON-LD, contact blocks, footers, and About details) now uses 288 and no longer flags the street number as unconfirmed. The official Harcourts office contact page had earlier listed 263 Te Atatu Road; that conflict is closed for publication.
+
+### Home About portrait
+
+On 2 December 2026 Sam asked for the home-page About photograph (the official Harcourts portrait on a black background, in a square frame) to be replaced with the updated white-background portrait. The home section now uses the same circular headshot as the About page (`assets/img/espee-avatar-circle.webp` / `.png`).
