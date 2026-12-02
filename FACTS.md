@@ -75,7 +75,7 @@ Source: https://harcourts.net/nz/office/te-atatu-south/contact (same Harcourts o
 
 | Fact | Notes |
 | --- | --- |
-| Harcourts Te Atatu South, 263 Te Atatu Road, Te Atatū South, phone 09 834 3055 | Used on the site as the office address, with this source. |
+| Harcourts Te Atatu South, 288 Te Atatu Road, Te Atatū South 0610, phone 09 834 3055 | Used on the site as the office address. Confirmed by Sam on 2 December 2026 from Espee’s Harcourts email signature banner. The official Harcourts office contact page had previously listed 263 Te Atatu Road. |
 | `enquiries.teatatusouth@harcourts.co.nz` | Present in the contact-page HTML; WebFetch’s visible text did not clearly show it. **Not used** — her direct email is sufficient. |
 | Harcourts New Lynn, 3103 Great North Road, New Lynn, Mon–Fri 09:00 am–05:00 pm, 09 825 1000, newlynn@harcourts.co.nz | Recorded only. Auction for 2A Newham Place is listed “In Rooms 3101 Great North Road, New Lynn” (note 3101 vs 3103). |
 | Harcourts Avondale, 1904 Great North Road, Avondale, 09 820 0024 | Recorded only. |
@@ -124,7 +124,7 @@ No verified testimonial text is used. The testimonials section is an honest plac
 
 These came from pages that were **not** in the brief. Recorded so they can be confirmed later. **Do not treat them as verified for publication.**
 
-- realestate.co.nz agent profile (https://www.realestate.co.nz/agent/676103/espee-kaipo): office line “Shelter Realty Ltd (Licensed: REAA 2008) – Harcourts, Te Atatu South”; address given as **288 Te Atatu Road, auckland** (conflicts with **263 Te Atatu Road** on the official Harcourts contact page). Extra current listings not on her Harcourts profile as of this research: Lot 56/148 McLeod Road, Te Atatu South ($729,000, 2-bed townhouse); Lot 48/250 Great North Road, Henderson ($989,000, 3 bed 2 bath townhouse); Lot 14/250 Great North Road, Henderson ($1,049,000, 3 bed 2 bath); Lot 12/250 Great North Road, Henderson ($1,069,000 townhouse); Lot 4/250 Great North Road, Henderson ($879,000, 2 bed 2 bath). Also lists 11/32 Brandon Road and 2A Newham Place (matches Harcourts).
+- realestate.co.nz agent profile (https://www.realestate.co.nz/agent/676103/espee-kaipo): office line “Shelter Realty Ltd (Licensed: REAA 2008) – Harcourts, Te Atatu South”; address given as **288 Te Atatu Road, auckland** (then in conflict with **263 Te Atatu Road** on the official Harcourts contact page; Sam confirmed 288 Te Atatu Road, Te Atatu South 0610 on 2 December 2026 from Espee’s email signature banner). Extra current listings not on her Harcourts profile as of this research: Lot 56/148 McLeod Road, Te Atatu South ($729,000, 2-bed townhouse); Lot 48/250 Great North Road, Henderson ($989,000, 3 bed 2 bath townhouse); Lot 14/250 Great North Road, Henderson ($1,049,000, 3 bed 2 bath); Lot 12/250 Great North Road, Henderson ($1,069,000 townhouse); Lot 4/250 Great North Road, Henderson ($879,000, 2 bed 2 bath). Also lists 11/32 Brandon Road and 2A Newham Place (matches Harcourts).
 - OneRoof (https://www.oneroof.co.nz/agent/espee-kaipo-98562): “Sales Consultant”; “16 Total sold properties” over the last 12 months (average sale price not visible in the snippet). **Not used** — third-party statistic, not from the briefed sources, and no average was even displayed.
 - homes.co.nz profile: a longer bio (commerce/finance/business-law background; “clients for life”; first-home and portfolio buyers; invitation to “pop in for a cuppa”). **Not used**, because it is not from the three briefed sources.
 - Trade Me agent profile snippets: “Reviews & Testimonials (13)” and truncated RateMyAgent quotes, some with addresses and prices. **Not used** — incomplete text, not from the briefed sources, and not permission-checked.
@@ -143,7 +143,6 @@ These came from pages that were **not** in the brief. Recorded so they can be co
 - Approved personal or Harcourts-compliant logo / wordmark, and Harcourts brand rules for using the Harcourts name and marks. A blue script “Espee” signature from her Harcourts email (supplied 2 December 2026) is in use as a provisional wordmark, pending that approval.
 - Additional or preferred photographs (lifestyle, office, current listing photography she is licensed to use).
 - Confirmation of official job title (Harcourts profile still says `[position]`).
-- Confirmation of office street address (263 vs 288 Te Atatu Road).
 - Any further current listings (including the Great North Road / McLeod Road lots if they are hers), open-home times for Brandon Road, and any sold results or sale prices she wants published.
 - Permissioned testimonials (full text, names, and whether a suburb may be mentioned).
 - Preferred domain and whether espeekaipo.co.nz should be used.
@@ -217,3 +216,7 @@ On 2 December 2026 Sam supplied Espee’s Harcourts email signature banner (save
   - Winner Trusted Brand, Real Estate Agencies (years 2013–2021 are visible on the badge)
   - Quality Service Award, Real Estate Sales
 - These badges appear on her Harcourts email signature and relate to the Harcourts brand / office (Real Estate Agencies and Real Estate Sales categories). They are **not** described on the site as personal awards. Official high-resolution artwork from Reader’s Digest or Harcourts marketing was not supplied; the badge text has the limits of ~90 px-tall source art.
+
+### Office address confirmed as 288 Te Atatu Road
+
+On 2 December 2026 Sam confirmed the office address as **288 Te Atatu Road, Te Atatu South 0610**, taken from Espee’s Harcourts email signature banner (supplied the same day). The site (JSON-LD, contact blocks, footers, and About details) now uses 288 and no longer flags the street number as unconfirmed. The official Harcourts office contact page had earlier listed 263 Te Atatu Road; that conflict is closed for publication.
