@@ -349,3 +349,40 @@ Shah Homes Limited (Sales Manager, September 2000 – June 2005): LinkedIn lists
 
 The contact form still tells visitors it is not yet connected to a live inbox, and “[Privacy policy to supply.]” remains on the consent line.
 
+
+## Updates — Monday 7 December 2026 (NZDT, Pacific/Auckland): content plan built
+
+Sam approved `CONTENT-PLAN.md` as written (message pt36u). Scope: pages, sections, features and messaging only. No visual or design changes: the new pages reuse the existing `page-hero`, `pillars`, `timeline`, `help-grid`, `placeholder-panel`, form and footer components. Reference sites studied for structure only (no text copied): diego.nz, fionali.co.nz, teammalloy.co.nz.
+
+### What was added or changed
+
+- **Home.** New “Start here” section (`#start`) answering who she is, first-home buyers, and sellers, with links to About, Buying and Selling and a line pointing to the no-obligation appraisal. Hero line now reads “Honest guidance for first-home buyers, and for anyone selling…”. The old Advice block (`#help`) was replaced by “Two ways to begin” (`#buy-sell`): Buying and Selling invitations. The four buyer points that were in Advice moved to the Buying page. Testimonials stay a placeholder.
+- **About.** New “Why people talk to her” section linking to Buying and Selling. Biography, timeline, study, volunteer roles and awards are unchanged.
+- **New `buying.html`.** Why Espee for first-home buyers; six-step guide to buying in NZ; what to expect; homes to look at (links to Listings); contact form preselected to “First home”.
+- **New `selling.html`.** Why list with Espee; no-obligation appraisal (`#appraisal`); how a sale works; methods of sale; preparing your home; results and testimonials placeholder; contact form preselected to “A property appraisal”.
+- **Nav (all pages, desktop and mobile).** About, Buying, Selling, Listings, Contact. “Advice” removed; no link points at the old `#help` anchor. The footer gained a “Pages” line (About, Buying, Selling, Listings).
+- **Form (Home, About, Buying, Selling).** New “First home” interest option; seller microcopy (no-obligation appraisal, market guide, not a registered valuation) and buyer microcopy (ask anything, no pressure). The “not yet connected to a live inbox” notice and the JS message are unchanged. No real submits.
+- **Metadata.** Unique title, description, Open Graph and Twitter tags for the new pages; `sitemap.xml` lists both. `rel=canonical` and `og:url` are left as an HTML comment in the new pages, because the domain is still `[domain]`; add them when the domain is confirmed.
+
+### Source of each statement on the new pages
+
+| Statement | Source |
+| --- | --- |
+| More than 30 years living and working in West Auckland; negotiation, sales, marketing; listens to clients; works with investors, developers and mortgage brokers | Harcourts bio (already on the site) |
+| Languages: English, Filipino, Spanish, Tagalog, Visayan | Harcourts bio and LinkedIn (already on the site) |
+| Mortgage Broker, Mortgage Eliminator, January 1995 – January 1997 | LinkedIn (already on About). Used only as past experience. The site says she is a real estate consultant, not a mortgage adviser, and points buyers to a broker for loan advice |
+| “Used to speaking with first-home buyers” | Already on the home page; Lot 12/250 Great North Road is marketed as “First Home Buyers to Savvy Investors” in its official listing |
+| Buying steps, methods of sale (auction, negotiation, set price, tender, deadline sale), preparing a home | General New Zealand process, written originally. Not claims about Espee’s own service. Each page says so and shows a placeholder for her actual process |
+| Appraisal is a market guide, not a registered valuation | General New Zealand practice. No claim about what Espee’s appraisal includes |
+
+### Deliberately not claimed
+
+- That the appraisal is free of charge (only “no-obligation”; the free-of-charge wording is a placeholder to confirm).
+- Any focus, specialism, ranking, award, sales figure, price, testimonial, marketing channel, staging, cleaning or repair service, auction support or broker/inspector introductions.
+- Any date. The new pages contain no `<time>` elements, so there is nothing to go stale; the listing-date script still handles the Newham Place auction on the Home and Listings pages.
+
+The full list of open placeholders is in `OPEN-PLACEHOLDERS.md`.
+
+### Test notes
+
+`tests/content-pages.spec.mjs` covers nav on every page (desktop and mobile), footer links, no `#help` links, titles/descriptions/OG, sitemap, the Home intro and invitations, the About closing section, Buying and Selling content and honesty guards, the form options, microcopy and no-submit behaviour, overflow at 390 and 1440, reduced motion, and axe (WCAG 2 A/AA). axe excludes only `.footer-word`, the decorative aria-hidden “Espee” watermark in the footer (a 10% tint by design). Lighthouse also flags that watermark’s contrast on every page, which is why the accessibility score is 96–97 rather than 100; it was already so before this change.
