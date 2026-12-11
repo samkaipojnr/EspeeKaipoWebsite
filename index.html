@@ -204,6 +204,10 @@
               <p>A short, silent tour of a home, filmed so you can see the rooms at your own pace. It is here as an example of how Espee shows a property — not as a listing for a named address.</p>
               <p>If you would like a private viewing of a home you are considering, or a similar walkthrough of a current listing, get in touch.</p>
               <p style="margin-top: var(--space-32)"><a class="btn" href="#contact"><span class="btn-label">Request a viewing</span></a></p>
+              <details class="video-desc">
+                <summary>Read a description of the video</summary>
+                <p>The silent video, about 40 seconds long, starts on the front path, where Espee waits beside the porch. She opens the front door, with an Open Home welcome mat outside, and the camera moves through an open-plan living room with grey sofas, a kitchen with an island bench and bar stools, a bedroom with an en suite, a bedroom with navy bedding, a bedroom set up as a study with a desk and screen, and a bathroom with a shower. It ends looking out through the open garage door to the street.</p>
+              </details>
             </div>
           </div>
           <figure class="video-frame" data-reveal="ctn">
@@ -434,21 +438,24 @@
             </nav>
           </div>
           <form class="form" data-contact-form action="[form endpoint]" method="post" data-reveal="ctn">
+            <p class="note form-required-note">All fields are required unless marked optional.</p>
             <div class="field">
               <label for="name">Name</label>
-              <input id="name" name="name" type="text" autocomplete="name" required>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="name-error">
+              <p class="field-error" id="name-error" hidden></p>
             </div>
             <div class="field">
               <label for="email">Email</label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="email-error">
+              <p class="field-error" id="email-error" hidden></p>
             </div>
             <div class="field">
-              <label for="phone">Phone</label>
+              <label for="phone">Phone (optional)</label>
               <input id="phone" name="phone" type="tel" autocomplete="tel">
             </div>
             <div class="field">
               <label for="interest">I am interested in</label>
-              <select id="interest" name="interest" required>
+              <select id="interest" name="interest" required aria-required="true" aria-describedby="interest-error">
                 <option value="">Please choose</option>
                 <option value="appraisal">A property appraisal</option>
                 <option value="first-home">First home</option>
@@ -457,6 +464,7 @@
                 <option value="viewing">A private viewing</option>
                 <option value="other">Something else</option>
               </select>
+              <p class="field-error" id="interest-error" hidden></p>
             </div>
             <div class="field">
               <label for="address">Property address (optional)</label>
@@ -464,16 +472,22 @@
             </div>
             <div class="field">
               <label for="message">Message</label>
-              <textarea id="message" name="message" required></textarea>
+              <textarea id="message" name="message" required aria-required="true" aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" hidden></p>
             </div>
-            <label class="check">
-              <input type="checkbox" name="privacy" required>
-              <span>I am happy for Espee to use these details to respond to this enquiry. [Privacy policy to supply.]</span>
-            </label>
+            <fieldset class="consent">
+              <legend class="label">Privacy and consent</legend>
+              <p class="note" id="consent-note">Espee will use these details only to reply to this enquiry. The <a href="privacy.html">Privacy Policy</a> explains how they are stored, who can see them and how to see or correct them.</p>
+              <div class="check">
+                <input id="consent" type="checkbox" name="privacy" value="agreed" required aria-required="true" aria-describedby="consent-note consent-error">
+                <label for="consent">I have read and agree to the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> and <a href="terms.html" target="_blank" rel="noopener">Terms &amp; Conditions<span class="visually-hidden"> (opens in a new tab)</span></a>, and I am happy for Espee to contact me about this enquiry.</label>
+              </div>
+              <p class="field-error" id="consent-error" hidden></p>
+            </fieldset>
             <p>
               <button class="btn" type="submit"><span class="btn-label">Send enquiry</span></button>
             </p>
-            <p class="form-status" data-form-status role="status"></p>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
@@ -494,7 +508,7 @@
       </div>
       <div>
         <p class="label">Office</p>
-        <p style="margin-top: var(--space-12)">Harcourts Te Atatu South<br>288 Te Atatu Road<br>Te Atatū South, Auckland 0610</p>
+        <p style="margin-top: var(--space-12)">Harcourts Te Atatu South<br>288 Te Atatu Road<br>Te Atatū South, Auckland 0610<br>Office phone <a href="tel:+6498343055">09 834 3055</a></p>
       </div>
       <div>
         <p class="label">Follow</p>
@@ -503,11 +517,27 @@
         </nav>
       </div>
     </div>
-    <p class="legal wrap-narrow" style="padding-inline: 0">
-      Shelter Realty Ltd Licensed under REAA 2008.<br>
-      © 2026 Espee Kaipo. Listing photos: Harcourts.
-      <a href="#[privacy policy]">Privacy</a>.
-    </p>
+    <section class="footer-details wrap-narrow" aria-labelledby="website-details-title" data-website-details>
+      <h2 class="label" id="website-details-title">Website details</h2>
+      <dl class="footer-dl">
+        <div><dt>Licensee</dt><dd>Espee Kaipo, Real Estate Consultant. [Licence class, e.g. Licensed Salesperson, REAA 2008]. REA licence number [REA licence number].</dd></div>
+        <div><dt>Licensed agency</dt><dd>Harcourts Te Atatu South, operated by Shelter Realty Ltd, Licensed REAA 2008. NZBN [NZBN / company number].</dd></div>
+        <div><dt>Office</dt><dd>288 Te Atatu Road, Te Atatū South, Auckland 0610. Phone <a href="tel:+6498343055">09 834 3055</a>.</dd></div>
+        <div><dt>Contact Espee</dt><dd><a href="tel:+64278183669">027 818 3669</a> · <a href="mailto:espee.kaipo@harcourts.co.nz">espee.kaipo@harcourts.co.nz</a></dd></div>
+        <div><dt>Your rights</dt><dd>Real estate licensees are licensed and regulated by the <a href="https://www.rea.govt.nz/">Real Estate Authority (rea.govt.nz)</a>, where you can check a licence or <a href="https://www.rea.govt.nz/buyers-and-sellers/making-a-complaint/">make a complaint</a>. Free guides for buyers and sellers: <a href="https://www.settled.govt.nz/">settled.govt.nz</a>. Agency complaints process: [link to the agency’s in-house complaints procedure].</dd></div>
+      </dl>
+    </section>
+    <div class="footer-bottom wrap-narrow">
+      <nav aria-label="Legal">
+        <ul class="legal-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="cookies.html">Cookie Policy</a></li>
+          <li><a href="refund-policy.html">Refund &amp; Cancellation Policy</a></li>
+        </ul>
+      </nav>
+      <p class="legal">© 2026 Espee Kaipo. Listing photographs remain the copyright of their owners and are shown via Harcourts and realestate.co.nz. Harcourts and award marks belong to their owners.</p>
+    </div>
   </footer>
 
   <script src="js/listing-dates.js" defer></script>

@@ -196,14 +196,75 @@
     });
   }
 
-  /* Form: no live endpoint yet */
-  var form = document.querySelector("[data-contact-form]");
-  if (form) {
+  /* Forms: accessible validation, consent required, no live endpoint yet.
+     Native `required` still blocks submission if this script does not run. */
+  var forms = document.querySelectorAll("[data-contact-form]");
+  Array.prototype.forEach.call(forms, function (form) {
+    form.noValidate = true;
+    var status = form.querySelector("[data-form-status]");
+    var controls = Array.prototype.filter.call(
+      form.querySelectorAll("input, select, textarea"),
+      function (c) { return c.type !== "hidden" && c.type !== "submit"; }
+    );
+
+    function labelText(c) {
+      if (c.type === "checkbox") return "the consent box";
+      var l = form.querySelector('label[for="' + c.id + '"]');
+      return l ? l.textContent.replace(/\(optional\)/i, "").trim() : (c.name || "this field");
+    }
+    function errorEl(c) { return c.id ? document.getElementById(c.id + "-error") : null; }
+    function messageFor(c) {
+      var v = c.validity;
+      if (v.valueMissing) {
+        if (c.type === "checkbox") return "Please tick the box to agree to the Privacy Policy and Terms & Conditions before sending.";
+        if (c.tagName === "SELECT") return "Please choose what you are interested in.";
+        return "Please enter your " + labelText(c).toLowerCase() + ".";
+      }
+      if (v.typeMismatch && c.type === "email") return "Please enter an email address like name@example.com.";
+      return c.validationMessage || "Please check this field.";
+    }
+    function wrapperOf(c) { return c.closest(".field") || c.closest(".consent"); }
+    function showError(c) {
+      var e = errorEl(c);
+      c.setAttribute("aria-invalid", "true");
+      if (e) { e.textContent = messageFor(c); e.hidden = false; }
+      var w = wrapperOf(c);
+      if (w) w.classList.add("has-error");
+    }
+    function clearError(c) {
+      var e = errorEl(c);
+      c.removeAttribute("aria-invalid");
+      if (e) { e.textContent = ""; e.hidden = true; }
+      var w = wrapperOf(c);
+      if (w) w.classList.remove("has-error");
+    }
+    function check(c) {
+      if (c.checkValidity()) { clearError(c); return true; }
+      showError(c);
+      return false;
+    }
+
+    controls.forEach(function (c) {
+      var live = c.type === "checkbox" || c.tagName === "SELECT" ? "change" : "input";
+      c.addEventListener(live, function () {
+        if (c.getAttribute("aria-invalid") === "true" || c.type === "checkbox" || c.tagName === "SELECT") check(c);
+      });
+      c.addEventListener("blur", function () {
+        if (c.value && c.type !== "checkbox") check(c);
+      });
+    });
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var status = form.querySelector("[data-form-status]");
-      if (!form.checkValidity()) {
-        form.reportValidity();
+      var invalid = controls.filter(function (c) { return !check(c); });
+      if (invalid.length) {
+        if (status) {
+          status.className = "form-status is-error";
+          status.textContent = invalid.length === 1
+            ? "Please fix 1 field before sending: " + labelText(invalid[0]) + "."
+            : "Please fix " + invalid.length + " fields before sending.";
+        }
+        invalid[0].focus();
         return;
       }
       if (status) {
@@ -212,7 +273,7 @@
           "This form is not connected yet. Please call 027 818 3669 or email espee.kaipo@harcourts.co.nz and Espee will take it from there.";
       }
     });
-  }
+  });
 
   /* Listing photo galleries */
   (function initListingGalleries() {
