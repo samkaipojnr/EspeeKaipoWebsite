@@ -99,7 +99,7 @@ test.describe('home page intro and buy/sell invitations', () => {
     await expect(pillars.nth(1).locator('a')).toHaveAttribute('href', 'buying.html');
     await expect(pillars.nth(2).locator('a')).toHaveAttribute('href', 'selling.html');
     await expect(page.locator('#start a[href="selling.html#appraisal"]')).toHaveCount(1);
-    await expect(page.locator('a.scroll-cue')).toHaveAttribute('href', '#start');
+    await expect(page.locator('a.scroll-cue')).toHaveCount(0);
   });
 
   test('buying and selling invitations replace the old Advice block', async ({ page }) => {
@@ -249,5 +249,70 @@ test.describe('axe: no WCAG A/AA violations', () => {
         await ctx.close();
       });
     }
+  }
+});
+
+test.describe('home: walkthrough section removed, About Espee flows into Current listings', () => {
+  test('no walkthrough section, video or links to it remain', async ({ page }) => {
+    await page.goto('/index.html');
+    await expect(page.locator('#walkthrough')).toHaveCount(0);
+    await expect(page.locator('main video')).toHaveCount(0);
+    await expect(page.locator('details.video-desc')).toHaveCount(0);
+    await expect(page.getByText('Read a description of the video')).toHaveCount(0);
+    for (const f of ['index.html', 'about.html', 'buying.html', 'selling.html', 'listings.html']) {
+      const html = await (await page.request.get('/' + f)).text();
+      expect(html, f).not.toContain('#walkthrough');
+    }
+  });
+
+  for (const [w, h] of [[1440, 900], [390, 844]]) {
+    test(`About Espee leads straight into Current listings on one continuous background @${w}`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.goto('/index.html');
+      const ids = await page.locator('main > section').evaluateAll((s) => s.map((e) => e.id));
+      expect(ids.indexOf('listings')).toBe(ids.indexOf('about') + 1);
+      const m = await page.evaluate(() => {
+        const about = document.getElementById('about');
+        const listings = document.getElementById('listings');
+        const a = about.getBoundingClientRect();
+        const l = listings.getBoundingClientRect();
+        const pillars = about.querySelector('.pillars').getBoundingClientRect();
+        const kicker = listings.querySelector('.kicker').getBoundingClientRect();
+        const cs = getComputedStyle(listings);
+        return {
+          join: l.top - a.bottom,
+          aboutBg: getComputedStyle(about).backgroundColor,
+          listingsBg: cs.backgroundColor,
+          radius: cs.borderTopLeftRadius,
+          gap: kicker.top - pillars.bottom,
+          pad: parseFloat(getComputedStyle(about).paddingBottom),
+        };
+      });
+      expect(Math.abs(m.join)).toBeLessThanOrEqual(1);
+      expect(m.listingsBg).toBe(m.aboutBg);
+      expect(parseFloat(m.radius)).toBe(0);
+      // One section's worth of breathing room, not a doubled gap
+      expect(m.gap).toBeGreaterThan(m.pad * 0.9);
+      expect(m.gap).toBeLessThanOrEqual(m.pad * 2 + 1);
+      // Sample what is painted across the join: no white band or arch corners
+      const painted = await page.evaluate(() => {
+        const join = document.getElementById('listings').getBoundingClientRect().top;
+        window.scrollTo(0, join + window.scrollY - window.innerHeight / 2);
+        const j = document.getElementById('listings').getBoundingClientRect().top;
+        const bad = [];
+        for (const dy of [-40, -8, 0, 8, 40, 80]) {
+          for (const x of [2, 12, window.innerWidth / 2, window.innerWidth - 12, window.innerWidth - 2]) {
+            const y = j + dy;
+            if (y < 0 || y >= window.innerHeight) continue;
+            const el = document.elementsFromPoint(x, y).find((e) => e.matches('section, body, main'));
+            const bg = el ? getComputedStyle(el).backgroundColor : 'none';
+            if (bg !== 'rgb(233, 240, 249)') bad.push(`${x},${Math.round(y)} ${el && (el.id || el.tagName)} ${bg}`);
+          }
+        }
+        return bad;
+      });
+      expect(painted).toEqual([]);
+    });
   }
 });

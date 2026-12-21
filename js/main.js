@@ -417,7 +417,7 @@
 
 
   /* Home hero scroll-scrub: --hero-scroll runs 0 -> 1 as the page scrolls
-     through the hero's height; --cue-hide runs 0 -> 1 over the first ~120px.
+     through the hero's height.
      CSS maps these onto transforms/opacity. Stays 0 with reduced motion. */
   var heroEl = document.querySelector(".hero");
   if (heroEl && document.querySelector("#start")) {
@@ -428,9 +428,7 @@
       var y = window.pageYOffset || document.documentElement.scrollTop || 0;
       var h = heroEl.offsetHeight || window.innerHeight || 1;
       var p = reduced ? 0 : Math.max(0, Math.min(1, y / h));
-      var c = reduced ? 0 : Math.max(0, Math.min(1, y / 120));
       rootStyle.setProperty("--hero-scroll", p.toFixed(4));
-      rootStyle.setProperty("--cue-hide", c.toFixed(4));
     };
     var queueHeroVars = function () {
       if (heroTicking) return;

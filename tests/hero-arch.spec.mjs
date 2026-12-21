@@ -5,7 +5,8 @@ import AxeBuilder from '@axe-core/playwright';
 // rounded "arch", as it did before the 7 Dec 2026 content update.
 // Since 21 Dec 2026 the opening is also a scroll-driven animation: --hero-scroll
 // (0 at the top -> 1 after one hero height) scrubs the photo, the hero copy,
-// the Scroll cue and the arch.
+// the hero copy and the arch.
+// Since 22 Dec 2026 the Scroll cue in the bottom-right of the hero is removed.
 
 async function measure(page) {
   return page.evaluate(() => {
@@ -31,16 +32,14 @@ async function anim(page) {
     const root = getComputedStyle(document.documentElement);
     const media = document.querySelector('.hero-media');
     const content = document.querySelector('.hero-content');
-    const cue = document.querySelector('.hero .scroll-cue');
     const start = document.querySelector('#start');
     const m = new DOMMatrixReadOnly(getComputedStyle(media).transform);
     const c = new DOMMatrixReadOnly(getComputedStyle(content).transform);
-    const cueR = cue.getBoundingClientRect();
     const startR = start.getBoundingClientRect();
     // top of the arch dome at the horizontal centre (border box top)
     return {
       heroScroll: parseFloat(root.getPropertyValue('--hero-scroll')),
-      cueHide: parseFloat(root.getPropertyValue('--cue-hide')),
+      cueCount: document.querySelectorAll('.scroll-cue').length,
       mediaScale: m.a,
       mediaY: m.f,
       mediaTransform: getComputedStyle(media).transform,
@@ -48,9 +47,6 @@ async function anim(page) {
       contentY: c.f,
       contentScale: c.a,
       contentTransform: getComputedStyle(content).transform,
-      cueOpacity: parseFloat(getComputedStyle(cue).opacity),
-      cueBottom: cueR.bottom,
-      cueTop: cueR.top,
       startTop: startR.top,
       archRadius: parseFloat(getComputedStyle(start).borderTopLeftRadius),
       wrapTransform: getComputedStyle(start.querySelector(':scope > .wrap-narrow')).transform,
@@ -112,16 +108,15 @@ for (const [w, h] of [[1440, 900], [390, 844]]) {
     await page.goto('/index.html');
     await page.waitForTimeout(1500);
 
-    // top of the page: resting state, cue visible above the arch
+    // top of the page: resting state
     const s0 = await anim(page);
+    // the "Scroll" cue on the right of the hero is gone
+    expect(s0.cueCount).toBe(0);
+    await expect(page.locator('.scroll-cue')).toHaveCount(0);
+
     expect(s0.heroScroll).toBe(0);
     expect(s0.contentOpacity).toBeCloseTo(1, 2);
     expect(s0.mediaScale).toBeCloseTo(1, 2);
-    expect(s0.cueOpacity).toBeGreaterThan(0.99);
-    expect(s0.cueBottom).toBeLessThanOrEqual(s0.startTop);
-    expect(s0.cueTop).toBeGreaterThan(0);
-    expect(s0.cueTop).toBeLessThan(h);
-    await expect(page.locator('.hero .scroll-cue')).toBeVisible();
     expect(s0.overflow).toBeLessThanOrEqual(0);
 
     await scrollTo(page, 250);
@@ -149,9 +144,8 @@ for (const [w, h] of [[1440, 900], [390, 844]]) {
     expect(s500.contentScale).toBeLessThan(1);
     expect(s250.contentTransform).not.toBe(s0.contentTransform);
 
-    // scroll cue glides away and fades out early
-    expect(s250.cueOpacity).toBeLessThan(0.05);
-    expect(s250.cueHide).toBe(1);
+    // still no scroll cue part-way down
+    expect(s250.cueCount).toBe(0);
 
     // arch unfolds: radius shrinks as it rises, and the Start content rises into place
     expect(s250.archRadius).toBeLessThan(s0.archRadius - 20);
@@ -166,7 +160,7 @@ for (const [w, h] of [[1440, 900], [390, 844]]) {
     const back = await anim(page);
     expect(back.heroScroll).toBe(0);
     expect(back.contentOpacity).toBeCloseTo(1, 2);
-    expect(back.cueOpacity).toBeGreaterThan(0.99);
+    expect(back.cueCount).toBe(0);
 
     for (const y of [0, 300]) {
       await scrollTo(page, y, 300);
@@ -199,9 +193,8 @@ for (const [w, h] of [[1440, 900], [390, 844]]) {
     // scroll-driven animation stays off: progress 0, nothing moves or fades
     for (const s of [r0, await anim(page)]) {
       expect(s.heroScroll).toBe(0);
-      expect(s.cueHide).toBe(0);
+      expect(s.cueCount).toBe(0);
       expect(s.contentOpacity).toBeCloseTo(1, 2);
-      expect(s.cueOpacity).toBeGreaterThan(0.99);
       expect(['none', 'matrix(1, 0, 0, 1, 0, 0)']).toContain(s.mediaTransform);
       expect(['none', 'matrix(1, 0, 0, 1, 0, 0)']).toContain(s.contentTransform);
       expect(['none', 'matrix(1, 0, 0, 1, 0, 0)']).toContain(s.wrapTransform);
@@ -209,7 +202,6 @@ for (const [w, h] of [[1440, 900], [390, 844]]) {
       expect(s.overflow).toBeLessThanOrEqual(0);
     }
     expect((await anim(page)).archRadius).toBeCloseTo(r0.archRadius, 0);
-    expect(r0.cueBottom).toBeLessThanOrEqual(r0.startTop);
 
     // reveals in the Start section are shown in their final state
     const hidden = await page.locator('#start [data-reveal]').evaluateAll((els) =>
@@ -227,5 +219,6 @@ test('home opening: arch keeps the current wording of the Start section', async 
   await page.goto('/index.html');
   await expect(page.locator('#start .kicker')).toHaveText('Start here');
   await expect(page.locator('#start h2')).toContainText('Who to talk to,');
-  await expect(page.locator('.hero .scroll-cue')).toHaveAttribute('href', '#start');
+  // the Scroll cue was removed from the hero (Sam, 22 Dec)
+  await expect(page.locator('.scroll-cue')).toHaveCount(0);
 });

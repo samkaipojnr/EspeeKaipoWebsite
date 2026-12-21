@@ -184,14 +184,6 @@ test.describe('keyboard-only use', () => {
     await expect(page.locator('[data-form-status]')).toContainText('not connected yet');
   });
 
-  test('silent walkthrough video has a keyboard-operable text description', async ({ page }) => {
-    await page.goto('/index.html');
-    const summary = page.locator('#walkthrough details.video-desc summary');
-    await summary.focus();
-    await page.keyboard.press('Enter');
-    await expect(page.locator('#walkthrough details.video-desc')).toHaveAttribute('open', '');
-    await expect(page.locator('#walkthrough details.video-desc p')).toContainText('living room');
-  });
 
   test('form controls show a visible focus outline', async ({ page }) => {
     await page.goto('/index.html');
