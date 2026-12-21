@@ -97,6 +97,8 @@
         el.style.willChange = "transform";
         var progress = (rect.top + rect.height / 2 - vh / 2) / vh;
         var shift = Math.max(-8, Math.min(8, progress * 10));
+        /* The home hero photo is driven by the scroll-scrub below instead. */
+        if (el.closest(".hero")) return;
         el.style.transform = "translate3d(0, " + shift + "%, 0) scale(1.08)";
       });
     };
@@ -413,4 +415,31 @@
     }
   })();
 
+
+  /* Home hero scroll-scrub: --hero-scroll runs 0 -> 1 as the page scrolls
+     through the hero's height; --cue-hide runs 0 -> 1 over the first ~120px.
+     CSS maps these onto transforms/opacity. Stays 0 with reduced motion. */
+  var heroEl = document.querySelector(".hero");
+  if (heroEl && document.querySelector("#start")) {
+    var rootStyle = document.documentElement.style;
+    var heroTicking = false;
+    var setHeroVars = function () {
+      heroTicking = false;
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      var h = heroEl.offsetHeight || window.innerHeight || 1;
+      var p = reduced ? 0 : Math.max(0, Math.min(1, y / h));
+      var c = reduced ? 0 : Math.max(0, Math.min(1, y / 120));
+      rootStyle.setProperty("--hero-scroll", p.toFixed(4));
+      rootStyle.setProperty("--cue-hide", c.toFixed(4));
+    };
+    var queueHeroVars = function () {
+      if (heroTicking) return;
+      heroTicking = true;
+      window.requestAnimationFrame(setHeroVars);
+    };
+    window.addEventListener("scroll", queueHeroVars, { passive: true });
+    window.addEventListener("resize", queueHeroVars, { passive: true });
+    reduce.addEventListener("change", queueHeroVars);
+    setHeroVars();
+  }
 })();

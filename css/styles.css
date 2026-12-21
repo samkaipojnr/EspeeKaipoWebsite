@@ -1585,3 +1585,100 @@ body.menu-open { overflow: hidden; }
   padding-block: 0.35rem;
 }
 .video-desc p { margin-top: var(--space-12); }
+
+/* ------------------------------------------------------------------
+   Home opening: scroll-driven hero animation (Sam, 21 Dec 2026).
+   js/main.js sets --hero-scroll (0 at top -> 1 after one hero height)
+   and --cue-hide (0 -> 1 over the first ~120px) on :root.
+   Only transforms, opacity and the arch radius change: no layout shift.
+   ------------------------------------------------------------------ */
+:root { --hero-scroll: 0; --cue-hide: 0; }
+
+/* Photo: zooms and drifts down as the page scrolls, receding with depth */
+.hero-media {
+  transform: translate3d(0, calc(var(--hero-scroll) * 14%), 0) scale(calc(1 + var(--hero-scroll) * 0.14));
+  transform-origin: 50% 40%;
+  will-change: transform;
+}
+/* Gentle darkening scrim that deepens with scroll */
+.hero-scrim::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(0 20 46);
+  opacity: calc(var(--hero-scroll) * 0.45);
+  pointer-events: none;
+}
+/* Headline, lead and CTA lift, shrink slightly and soften away */
+.hero-content {
+  transform: translate3d(0, calc(var(--hero-scroll) * -56px), 0) scale(calc(1 - var(--hero-scroll) * 0.04));
+  opacity: calc(1 - var(--hero-scroll) * 0.92);
+  will-change: transform, opacity;
+}
+/* Keyboard users always see the hero content at full strength */
+.hero-content:focus-within { opacity: 1; transform: none; }
+
+/* Scroll cue: moved to the right edge, clear of the "Current listings"
+   circle and above the rising arch; breathing line at rest */
+.hero .scroll-cue {
+  bottom: calc(4rem + 0.75rem);
+  left: auto;
+  right: var(--gutter);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.25rem 0.5rem;
+  text-shadow: 0 1px 8px rgb(0 20 46 / 0.6);
+  transform: translate3d(0, calc(var(--cue-hide) * 36px), 0);
+  opacity: calc(1 - var(--cue-hide));
+}
+@media (min-width: 992px) {
+  .hero .scroll-cue { bottom: calc(6rem + 0.5rem); }
+}
+.hero .scroll-cue::after {
+  content: "";
+  display: block;
+  width: 1px;
+  height: 2.5rem;
+  background: linear-gradient(to bottom, rgb(255 255 255 / 0.95), rgb(255 255 255 / 0.15));
+  transform-origin: top center;
+  animation: cue-breathe 2.6s ease-in-out infinite;
+}
+@keyframes cue-breathe {
+  0%, 100% { transform: scaleY(0.45); opacity: 0.55; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+.hero .scroll-cue:focus-visible { opacity: 1; }
+
+/* Rising arch: the dome unfolds into a flat edge as #start reaches the top */
+#start.has-arch {
+  border-top-left-radius: calc(var(--radius-arch) * (1 - var(--hero-scroll)));
+  border-top-right-radius: calc(var(--radius-arch) * (1 - var(--hero-scroll)));
+}
+/* ...and its content gently rises into place */
+#start.has-arch > .wrap-narrow {
+  transform: translate3d(0, calc((1 - var(--hero-scroll)) * 40px), 0);
+}
+#start.has-arch > .wrap-narrow:focus-within { transform: none; }
+
+/* Reduced motion: everything static, fully opaque, in its resting place */
+@media (prefers-reduced-motion: reduce) {
+  .hero-media,
+  .hero-content,
+  #start.has-arch > .wrap-narrow {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  .hero-scrim::after { opacity: 0 !important; }
+  .hero .scroll-cue {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  .hero .scroll-cue::after { animation: none !important; transform: none; opacity: 0.9; }
+  #start.has-arch {
+    border-top-left-radius: var(--radius-arch);
+    border-top-right-radius: var(--radius-arch);
+  }
+}
