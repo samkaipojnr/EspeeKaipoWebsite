@@ -1,0 +1,606 @@
+current:
+  - id: "2a-newham-place-henderson"
+    status: "For Sale"
+    property_type: "House"
+    suburb: "Henderson"
+    reference: "TS29237"
+    title: "2A Newham Place, Henderson"
+    headline: "NO PLAN B! MUST BE SOLD AT AUCTION!"
+    specs:
+      - icon: "bed"
+        label: "4 bedrooms"
+      - icon: "bath"
+        label: "2 bathrooms"
+      - icon: "park"
+        label: "1 garage"
+      - icon: "floor"
+        label: "140 m² floor"
+      - icon: "land"
+        label: "370 m² land"
+    photos:
+      - jpg: "assets/img/listings/2a-newham-place-henderson/01.jpg"
+        webp: "assets/img/listings/2a-newham-place-henderson/01.webp"
+        thumb_jpg: "assets/img/listings/2a-newham-place-henderson/01-sm.jpg"
+        thumb_webp: "assets/img/listings/2a-newham-place-henderson/01-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Living, dining and kitchen at 2A Newham Place, Henderson"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/2a-newham-place-henderson/02.jpg"
+        webp: "assets/img/listings/2a-newham-place-henderson/02.webp"
+        thumb_jpg: "assets/img/listings/2a-newham-place-henderson/02-sm.jpg"
+        thumb_webp: "assets/img/listings/2a-newham-place-henderson/02-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Back lawn and brick bungalow at 2A Newham Place, Henderson"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/2a-newham-place-henderson/03.jpg"
+        webp: "assets/img/listings/2a-newham-place-henderson/03.webp"
+        thumb_jpg: "assets/img/listings/2a-newham-place-henderson/03-sm.jpg"
+        thumb_webp: "assets/img/listings/2a-newham-place-henderson/03-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Front driveway and garage at 2A Newham Place, Henderson"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/2a-newham-place-henderson/04.jpg"
+        webp: "assets/img/listings/2a-newham-place-henderson/04.webp"
+        thumb_jpg: "assets/img/listings/2a-newham-place-henderson/04-sm.jpg"
+        thumb_webp: "assets/img/listings/2a-newham-place-henderson/04-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Aerial view of 2A Newham Place, Henderson and the neighbouring street"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/2a-newham-place-henderson/05.jpg"
+        webp: "assets/img/listings/2a-newham-place-henderson/05.webp"
+        thumb_jpg: "assets/img/listings/2a-newham-place-henderson/05-sm.jpg"
+        thumb_webp: "assets/img/listings/2a-newham-place-henderson/05-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Kitchen at 2A Newham Place, Henderson"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/2a-newham-place-henderson/06.jpg"
+        webp: "assets/img/listings/2a-newham-place-henderson/06.webp"
+        thumb_jpg: "assets/img/listings/2a-newham-place-henderson/06-sm.jpg"
+        thumb_webp: "assets/img/listings/2a-newham-place-henderson/06-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Open-plan living and dining at 2A Newham Place, Henderson"
+        thumb_width: 480
+        thumb_height: 360
+    gallery_caption: "Photographs of 2A Newham Place, Henderson."
+    url: "https://www.realestate.co.nz/43177342/residential/sale/2a-newham-place-henderson"
+    show_on_home: true
+    price: "Auction (unless sold prior)"
+    price_note: ""
+    auction_expires: "2026-12-08T11:00:00+13:00"
+    auction_datetime: "2026-12-08T11:00:00+13:00"
+    auction_time_text: "Auction 8 December 2026, 11:00 am NZDT"
+    auction_place: ", in rooms at 3101 Great North Road, New Lynn."
+    home_title: "2A Newham Place"
+    home_specs:
+      - "4 bedrooms"
+      - "2 bathrooms"
+      - "1 garage"
+      - "140 m² floor"
+      - "370 m² land"
+    home_price_html: "<time datetime=\"2026-12-08T11:00:00+13:00\">Auction 8 Dec 2026, 11:00 am NZDT</time> (unless sold prior)"
+    home_photo_width: 1200
+    home_photo_height: 900
+    home_photo_alt: "Living, dining and kitchen at 2A Newham Place, Henderson"
+  - id: "11-32-brandon-road-glen-eden"
+    status: "For Sale"
+    property_type: "Townhouse"
+    suburb: "Glen Eden"
+    reference: "TS28998"
+    title: "11/32 Brandon Road, Glen Eden"
+    headline: "Vacant. Modern. Practical. Ready"
+    specs:
+      - icon: "bed"
+        label: "3 bedrooms"
+      - icon: "bath"
+        label: "1 bathroom"
+      - icon: "park"
+        label: "1 parking space"
+      - icon: "floor"
+        label: "86 m² floor"
+      - icon: "land"
+        label: "Land area [to confirm]"
+    photos:
+      - jpg: "assets/img/listings/11-32-brandon-road-glen-eden/01.jpg"
+        webp: "assets/img/listings/11-32-brandon-road-glen-eden/01.webp"
+        thumb_jpg: "assets/img/listings/11-32-brandon-road-glen-eden/01-sm.jpg"
+        thumb_webp: "assets/img/listings/11-32-brandon-road-glen-eden/01-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Open-plan living and dining at 11/32 Brandon Road, Glen Eden"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/11-32-brandon-road-glen-eden/02.jpg"
+        webp: "assets/img/listings/11-32-brandon-road-glen-eden/02.webp"
+        thumb_jpg: "assets/img/listings/11-32-brandon-road-glen-eden/02-sm.jpg"
+        thumb_webp: "assets/img/listings/11-32-brandon-road-glen-eden/02-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Kitchen looking through to the living room at 11/32 Brandon Road, Glen Eden"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/11-32-brandon-road-glen-eden/03.jpg"
+        webp: "assets/img/listings/11-32-brandon-road-glen-eden/03.webp"
+        thumb_jpg: "assets/img/listings/11-32-brandon-road-glen-eden/03-sm.jpg"
+        thumb_webp: "assets/img/listings/11-32-brandon-road-glen-eden/03-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Kitchen at 11/32 Brandon Road, Glen Eden"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/11-32-brandon-road-glen-eden/04.jpg"
+        webp: "assets/img/listings/11-32-brandon-road-glen-eden/04.webp"
+        thumb_jpg: "assets/img/listings/11-32-brandon-road-glen-eden/04-sm.jpg"
+        thumb_webp: "assets/img/listings/11-32-brandon-road-glen-eden/04-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Kitchen and dining looking out to the yard at 11/32 Brandon Road, Glen Eden"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/11-32-brandon-road-glen-eden/05.jpg"
+        webp: "assets/img/listings/11-32-brandon-road-glen-eden/05.webp"
+        thumb_jpg: "assets/img/listings/11-32-brandon-road-glen-eden/05-sm.jpg"
+        thumb_webp: "assets/img/listings/11-32-brandon-road-glen-eden/05-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Living and dining at 11/32 Brandon Road, Glen Eden"
+        thumb_width: 480
+        thumb_height: 360
+      - jpg: "assets/img/listings/11-32-brandon-road-glen-eden/06.jpg"
+        webp: "assets/img/listings/11-32-brandon-road-glen-eden/06.webp"
+        thumb_jpg: "assets/img/listings/11-32-brandon-road-glen-eden/06-sm.jpg"
+        thumb_webp: "assets/img/listings/11-32-brandon-road-glen-eden/06-sm.webp"
+        width: 1200
+        height: 900
+        alt: "Bedroom at 11/32 Brandon Road, Glen Eden"
+        thumb_width: 480
+        thumb_height: 360
+    gallery_caption: "Photographs of 11/32 Brandon Road, Glen Eden."
+    url: "https://www.realestate.co.nz/43130136/residential/sale/11-32-brandon-road-glen-eden"
+    show_on_home: true
+    price: "Enquiries over $600,000"
+    price_note: ""
+    auction_expires: ""
+    auction_datetime: ""
+    auction_time_text: ""
+    auction_place: ""
+    home_title: "11/32 Brandon Road"
+    home_specs:
+      - "3 bedrooms"
+      - "1 bathroom"
+      - "1 parking space"
+      - "86 m² floor"
+    home_price_html: "Enquiries over $600,000"
+    home_photo_width: 1200
+    home_photo_height: 900
+    home_photo_alt: "Open-plan living and dining at 11/32 Brandon Road, Glen Eden"
+  - id: "lot-56-148-mcleod-road-te-atatu-south"
+    status: "For Sale"
+    property_type: "Townhouse"
+    suburb: "Te Atatu South"
+    reference: "NE230206"
+    title: "Lot 56/148 McLeod Road, Te Atatu South"
+    headline: "First Home Buyers to Savvy Investors"
+    specs:
+      - icon: "bed"
+        label: "2 bedrooms"
+      - icon: "bath"
+        label: "1 bathroom"
+      - icon: "park"
+        label: "1 parking space"
+      - icon: "floor"
+        label: "84 m² floor"
+      - icon: "land"
+        label: "107 m² land"
+    photos:
+      - jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01.jpg"
+        webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01.webp"
+        thumb_jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01-sm.webp"
+        width: 1200
+        height: 798
+        alt: "Kitchen and dining at Lot 56/148 McLeod Road, Te Atatu South"
+        thumb_width: 480
+        thumb_height: 319
+      - jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02.jpg"
+        webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02.webp"
+        thumb_jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02-sm.webp"
+        width: 1200
+        height: 798
+        alt: "Bedroom at Lot 56/148 McLeod Road, Te Atatu South"
+        thumb_width: 480
+        thumb_height: 319
+      - jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03.jpg"
+        webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03.webp"
+        thumb_jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03-sm.webp"
+        width: 1200
+        height: 799
+        alt: "Living room at Lot 56/148 McLeod Road, Te Atatu South"
+        thumb_width: 480
+        thumb_height: 320
+      - jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04.jpg"
+        webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04.webp"
+        thumb_jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04-sm.webp"
+        width: 1200
+        height: 798
+        alt: "Kitchen at Lot 56/148 McLeod Road, Te Atatu South"
+        thumb_width: 480
+        thumb_height: 319
+      - jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05.jpg"
+        webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05.webp"
+        thumb_jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05-sm.webp"
+        width: 1200
+        height: 798
+        alt: "Living room with sliding doors at Lot 56/148 McLeod Road, Te Atatu South"
+        thumb_width: 480
+        thumb_height: 319
+      - jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06.jpg"
+        webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06.webp"
+        thumb_jpg: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06-sm.webp"
+        width: 1200
+        height: 798
+        alt: "Second bedroom at Lot 56/148 McLeod Road, Te Atatu South"
+        thumb_width: 480
+        thumb_height: 319
+    gallery_caption: "Photographs of Lot 56/148 McLeod Road, Te Atatu South."
+    url: "https://www.realestate.co.nz/42368687/residential/sale/lot-56-148-mcleod-road-te-atatu-south"
+    show_on_home: false
+    price: "$729,000"
+    price_note: "Fixed price"
+    auction_expires: ""
+    auction_datetime: ""
+    auction_time_text: ""
+    auction_place: ""
+  - id: "lot-48-250-great-north-road-henderson"
+    status: "For Sale"
+    property_type: "Townhouse"
+    suburb: "Henderson"
+    reference: "NE230123"
+    title: "Lot 48/250 Great North Road, Henderson"
+    headline: "First Home Buyers to Savvy Investors"
+    specs:
+      - icon: "bed"
+        label: "3 bedrooms"
+      - icon: "bath"
+        label: "2 bathrooms"
+      - icon: "park"
+        label: "Parking [to confirm]"
+      - icon: "floor"
+        label: "97 m² floor"
+      - icon: "land"
+        label: "74 m² land"
+    photos:
+      - jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/01.jpg"
+        webp: "assets/img/listings/lot-48-250-great-north-road-henderson/01.webp"
+        thumb_jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/01-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-48-250-great-north-road-henderson/01-sm.webp"
+        width: 893
+        height: 595
+        alt: "Artist’s impression of the townhouse development at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 320
+      - jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/02.jpg"
+        webp: "assets/img/listings/lot-48-250-great-north-road-henderson/02.webp"
+        thumb_jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/02-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-48-250-great-north-road-henderson/02-sm.webp"
+        width: 1024
+        height: 724
+        alt: "Elevation drawings for the 250 Great North Road, Henderson development"
+        thumb_width: 480
+        thumb_height: 339
+      - jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/03.jpg"
+        webp: "assets/img/listings/lot-48-250-great-north-road-henderson/03.webp"
+        thumb_jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/03-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-48-250-great-north-road-henderson/03-sm.webp"
+        width: 640
+        height: 494
+        alt: "Artist’s impression of the street frontage at 250 Great North Road, Henderson"
+        thumb_width: 466
+        thumb_height: 360
+      - jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/04.jpg"
+        webp: "assets/img/listings/lot-48-250-great-north-road-henderson/04.webp"
+        thumb_jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/04-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-48-250-great-north-road-henderson/04-sm.webp"
+        width: 655
+        height: 480
+        alt: "Artist’s impression of the street of townhouses at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 352
+      - jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/05.jpg"
+        webp: "assets/img/listings/lot-48-250-great-north-road-henderson/05.webp"
+        thumb_jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/05-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-48-250-great-north-road-henderson/05-sm.webp"
+        width: 789
+        height: 494
+        alt: "Artist’s impression of two townhouses at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 301
+      - jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/06.jpg"
+        webp: "assets/img/listings/lot-48-250-great-north-road-henderson/06.webp"
+        thumb_jpg: "assets/img/listings/lot-48-250-great-north-road-henderson/06-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-48-250-great-north-road-henderson/06-sm.webp"
+        width: 648
+        height: 485
+        alt: "Artist’s impression of the access road at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 359
+    gallery_caption: "Photographs of Lot 48/250 Great North Road, Henderson."
+    url: "https://www.realestate.co.nz/42306334/residential/sale/lot-48-250-great-north-road-henderson"
+    show_on_home: false
+    price: "$989,000"
+    price_note: "Fixed price"
+    auction_expires: ""
+    auction_datetime: ""
+    auction_time_text: ""
+    auction_place: ""
+  - id: "lot-14-250-great-north-road-henderson"
+    status: "For Sale"
+    property_type: "Townhouse"
+    suburb: "Henderson"
+    reference: "NE230122"
+    title: "Lot 14/250 Great North Road, Henderson"
+    headline: "First Home Buyers to Savvy Investors"
+    specs:
+      - icon: "bed"
+        label: "3 bedrooms"
+      - icon: "bath"
+        label: "2 bathrooms"
+      - icon: "park"
+        label: "1 parking space"
+      - icon: "floor"
+        label: "25 m² floor [to confirm]"
+      - icon: "land"
+        label: "58 m² land"
+    photos:
+      - jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/01.jpg"
+        webp: "assets/img/listings/lot-14-250-great-north-road-henderson/01.webp"
+        thumb_jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/01-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-14-250-great-north-road-henderson/01-sm.webp"
+        width: 640
+        height: 494
+        alt: "Artist’s impression of the street frontage at 250 Great North Road, Henderson"
+        thumb_width: 466
+        thumb_height: 360
+      - jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/02.jpg"
+        webp: "assets/img/listings/lot-14-250-great-north-road-henderson/02.webp"
+        thumb_jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/02-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-14-250-great-north-road-henderson/02-sm.webp"
+        width: 902
+        height: 900
+        alt: "Artist’s impression of a townhouse courtyard at 250 Great North Road, Henderson"
+        thumb_width: 361
+        thumb_height: 360
+      - jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/03.jpg"
+        webp: "assets/img/listings/lot-14-250-great-north-road-henderson/03.webp"
+        thumb_jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/03-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-14-250-great-north-road-henderson/03-sm.webp"
+        width: 1200
+        height: 800
+        alt: "Artist’s impression of townhouses along the street at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 320
+      - jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/04.jpg"
+        webp: "assets/img/listings/lot-14-250-great-north-road-henderson/04.webp"
+        thumb_jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/04-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-14-250-great-north-road-henderson/04-sm.webp"
+        width: 1024
+        height: 724
+        alt: "Elevation drawings for the 250 Great North Road, Henderson development"
+        thumb_width: 480
+        thumb_height: 339
+      - jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/05.jpg"
+        webp: "assets/img/listings/lot-14-250-great-north-road-henderson/05.webp"
+        thumb_jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/05-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-14-250-great-north-road-henderson/05-sm.webp"
+        width: 893
+        height: 595
+        alt: "Artist’s impression of the townhouse development at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 320
+      - jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/06.jpg"
+        webp: "assets/img/listings/lot-14-250-great-north-road-henderson/06.webp"
+        thumb_jpg: "assets/img/listings/lot-14-250-great-north-road-henderson/06-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-14-250-great-north-road-henderson/06-sm.webp"
+        width: 655
+        height: 480
+        alt: "Artist’s impression of the street of townhouses at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 352
+    gallery_caption: "Photographs of Lot 14/250 Great North Road, Henderson."
+    url: "https://www.realestate.co.nz/42306333/residential/sale/lot-14-250-great-north-road-henderson"
+    show_on_home: false
+    price: "$1,049,000"
+    price_note: "Fixed price"
+    auction_expires: ""
+    auction_datetime: ""
+    auction_time_text: ""
+    auction_place: ""
+  - id: "lot-12-250-great-north-road-henderson"
+    status: "For Sale"
+    property_type: "Townhouse"
+    suburb: "Henderson"
+    reference: "NE230121"
+    title: "Lot 12/250 Great North Road, Henderson"
+    headline: "First Home Buyers to Savvy Investors"
+    specs:
+      - icon: "bed"
+        label: "3 bedrooms"
+      - icon: "bath"
+        label: "2 bathrooms"
+      - icon: "park"
+        label: "1 parking space"
+      - icon: "floor"
+        label: "Floor area [to confirm]"
+      - icon: "land"
+        label: "Land area [to confirm]"
+    photos:
+      - jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/01.jpg"
+        webp: "assets/img/listings/lot-12-250-great-north-road-henderson/01.webp"
+        thumb_jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/01-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-12-250-great-north-road-henderson/01-sm.webp"
+        width: 648
+        height: 485
+        alt: "Artist’s impression of the access road at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 359
+      - jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/02.jpg"
+        webp: "assets/img/listings/lot-12-250-great-north-road-henderson/02.webp"
+        thumb_jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/02-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-12-250-great-north-road-henderson/02-sm.webp"
+        width: 1200
+        height: 800
+        alt: "Artist’s impression of townhouses along the street at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 320
+      - jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/03.jpg"
+        webp: "assets/img/listings/lot-12-250-great-north-road-henderson/03.webp"
+        thumb_jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/03-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-12-250-great-north-road-henderson/03-sm.webp"
+        width: 902
+        height: 900
+        alt: "Artist’s impression of a townhouse courtyard at 250 Great North Road, Henderson"
+        thumb_width: 361
+        thumb_height: 360
+      - jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/04.jpg"
+        webp: "assets/img/listings/lot-12-250-great-north-road-henderson/04.webp"
+        thumb_jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/04-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-12-250-great-north-road-henderson/04-sm.webp"
+        width: 1024
+        height: 724
+        alt: "Elevation drawings for the 250 Great North Road, Henderson development"
+        thumb_width: 480
+        thumb_height: 339
+      - jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/05.jpg"
+        webp: "assets/img/listings/lot-12-250-great-north-road-henderson/05.webp"
+        thumb_jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/05-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-12-250-great-north-road-henderson/05-sm.webp"
+        width: 655
+        height: 480
+        alt: "Artist’s impression of the street of townhouses at 250 Great North Road, Henderson"
+        thumb_width: 480
+        thumb_height: 352
+      - jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/06.jpg"
+        webp: "assets/img/listings/lot-12-250-great-north-road-henderson/06.webp"
+        thumb_jpg: "assets/img/listings/lot-12-250-great-north-road-henderson/06-sm.jpg"
+        thumb_webp: "assets/img/listings/lot-12-250-great-north-road-henderson/06-sm.webp"
+        width: 640
+        height: 494
+        alt: "Artist’s impression of the street frontage at 250 Great North Road, Henderson"
+        thumb_width: 466
+        thumb_height: 360
+    gallery_caption: "Photographs of Lot 12/250 Great North Road, Henderson."
+    url: "https://www.realestate.co.nz/42306327/residential/sale/lot-12-250-great-north-road-henderson"
+    show_on_home: false
+    price: "$1,069,000"
+    price_note: "Fixed price"
+    auction_expires: ""
+    auction_datetime: ""
+    auction_time_text: ""
+    auction_place: ""
+sold:
+  - status: "Sold"
+    property_type: "Townhouse"
+    suburb: "Henderson"
+    title: "37 Winery Way"
+    specs:
+      - "3 bed"
+      - "2 bath"
+      - "1 garage"
+      - "100 m² floor"
+    photo_jpg: "assets/img/listings/37-winery-way-henderson/01.jpg"
+    photo_webp: "assets/img/listings/37-winery-way-henderson/01.webp"
+    photo_width: 1200
+    photo_height: 798
+    photo_alt: "Street front of the townhouses at 37 Winery Way, Henderson"
+    url: "https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/l30345671-37-winery-way-henderson-nz-0610"
+    price: "Sold 20 November 2024"
+  - status: "Sold"
+    property_type: "House"
+    suburb: "Papakura"
+    title: "31 Railway Street"
+    specs:
+      - "3 bed"
+      - "1 bath"
+      - "2 garage"
+    photo_jpg: "assets/img/listings/31-railway-street-papakura/01.jpg"
+    photo_webp: "assets/img/listings/31-railway-street-papakura/01.webp"
+    photo_width: 1200
+    photo_height: 798
+    photo_alt: "Driveway, garage and front of the house at 31 Railway Street, Papakura"
+    url: "https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/l25993207-31-railway-street-papakura-nz-2110"
+    price: "Sold 5 February 2024"
+  - status: "Sold"
+    property_type: "Townhouse"
+    suburb: "Avondale"
+    title: "72B St Georges Road"
+    specs:
+      - "3 bed"
+      - "2 bath"
+      - "1 garage"
+    photo_jpg: "assets/img/listings/72b-st-georges-road-avondale/01.jpg"
+    photo_webp: "assets/img/listings/72b-st-georges-road-avondale/01.webp"
+    photo_width: 1200
+    photo_height: 798
+    photo_alt: "Open-plan living at 72B St Georges Road, Avondale"
+    url: "https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/l25993194-72b-st-georges-road-avondale-nz-1026"
+    price: "Sold 26 January 2024"
+  - status: "Sold"
+    property_type: "Townhouse"
+    suburb: "New Lynn"
+    title: "3/11 Reid Road"
+    specs:
+      - "3 bed"
+      - "2 bath"
+      - "1 garage"
+    photo_jpg: "assets/img/listings/3-11-reid-road-new-lynn/01.jpg"
+    photo_webp: "assets/img/listings/3-11-reid-road-new-lynn/01.webp"
+    photo_width: 1200
+    photo_height: 800
+    photo_alt: "Living area and kitchen at 3/11 Reid Road, New Lynn"
+    url: "https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/ts27747-3-11-reid-road-new-lynn-auckland"
+    price: "Sold 18 May 2023"
+  - status: "Sold"
+    property_type: "Unit"
+    suburb: "Henderson"
+    title: "3/5 Keeling Road"
+    specs:
+      - "2 bed"
+      - "1 bath"
+      - "1 carport"
+    photo_jpg: "assets/img/listings/3-5-keeling-road-henderson/01.jpg"
+    photo_webp: "assets/img/listings/3-5-keeling-road-henderson/01.webp"
+    photo_width: 1200
+    photo_height: 798
+    photo_alt: "Living and dining at 3/5 Keeling Road, Henderson"
+    url: "https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/ts230422-3-5-keeling-road-henderson-auckland-0612"
+    price: "Sold 17 May 2023"
+  - status: "Sold"
+    property_type: "House"
+    suburb: "Waiuku"
+    title: "1 Rata Street"
+    specs:
+      - "3 bed"
+      - "1 bath"
+      - "1 carport"
+    photo_jpg: "assets/img/listings/1-rata-street-waiuku/01.jpg"
+    photo_webp: "assets/img/listings/1-rata-street-waiuku/01.webp"
+    photo_width: 1200
+    photo_height: 800
+    photo_alt: "Living room at 1 Rata Street, Waiuku"
+    url: "https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/ts220703-1-rata-street-waiuku-auckland-2123"
+    price: "Sold 8 August 2022"

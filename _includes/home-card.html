@@ -1,0 +1,23 @@
+{%- assign listing = include.listing -%}
+          <a class="card" data-reveal="ctn" href="{{ listing.url }}" rel="noopener noreferrer">
+            <p class="label-wide card-meta">{{ listing.property_type }} · {{ listing.suburb }}</p>
+            <div class="card-photo">
+              <picture>
+                <source type="image/webp" srcset="{{ listing.photos[0].webp }}">
+                <img src="{{ listing.photos[0].jpg }}" width="{{ listing.home_photo_width }}" height="{{ listing.home_photo_height }}" alt="{{ listing.home_photo_alt }}" loading="lazy">
+              </picture>
+            </div>
+            <h3 class="card-title">{{ listing.home_title }}</h3>
+            <ul class="specs">
+              {%- for spec in listing.home_specs %}
+              <li>{{ spec }}</li>
+              {%- endfor %}
+            </ul>
+            {%- if listing.auction_datetime != "" %}
+            <p class="price" data-listing-date data-date-kind="auction" data-expires="{{ listing.auction_expires }}">
+              {{ listing.home_price_html }}
+            </p>
+            {%- else %}
+            <p class="price">{{ listing.home_price_html }}</p>
+            {%- endif %}
+          </a>

@@ -1,0 +1,53 @@
+{%- assign listing = include.listing -%}
+{%- assign photo_count = listing.photos | size -%}
+          <article class="card listing-card" data-reveal="ctn">
+            <p class="label-wide card-meta">{{ listing.property_type }} · {{ listing.suburb }}{% if listing.reference != "" %} · {{ listing.reference }}{% endif %}</p>
+            <figure class="listing-gallery" data-gallery="{{ listing.id }}">
+              <div class="card-photo listing-stage">
+                <button type="button" class="listing-stage-btn" data-gallery-open aria-label="View larger photo 1 of {{ photo_count }}: {{ listing.photos[0].alt }}">
+                  <picture>
+                    <source type="image/webp" srcset="{{ listing.photos[0].webp }}">
+                    <img src="{{ listing.photos[0].jpg }}" width="{{ listing.photos[0].width }}" height="{{ listing.photos[0].height }}" alt="{{ listing.photos[0].alt }}" loading="lazy">
+                  </picture>
+                </button>
+              </div>
+              <ul class="listing-thumbs">
+            {%- for photo in listing.photos -%}
+            {%- assign n = forloop.index -%}
+            <li>
+              <button type="button" data-gallery-index="{{ forloop.index0 }}"{% if forloop.first %} aria-current="true"{% endif %} aria-label="Show photo {{ n }} of {{ photo_count }}: {{ photo.alt }}" data-webp="{{ photo.webp }}" data-jpg="{{ photo.jpg }}" data-width="{{ photo.width }}" data-height="{{ photo.height }}" data-alt="{{ photo.alt }}">
+                <picture>
+                  <source type="image/webp" srcset="{{ photo.thumb_webp }}">
+                  <img src="{{ photo.thumb_jpg }}" width="{{ photo.thumb_width }}" height="{{ photo.thumb_height }}" alt="" loading="lazy">
+                </picture>
+              </button>
+            </li>
+            {%- endfor %}
+              </ul>
+              <figcaption class="visually-hidden">{{ listing.gallery_caption }}</figcaption>
+            </figure>
+            <h2 class="card-title">{{ listing.title }}</h2>
+            <p class="card-headline">{{ listing.headline }}</p>
+            <ul class="specs">
+              {%- for spec in listing.specs %}
+              <li>{% include spec-icon.html icon=spec.icon %}{{ spec.label }}</li>
+              {%- endfor %}
+            </ul>
+            {%- if listing.auction_datetime != "" %}
+            <div class="listing-date" data-listing-date data-date-kind="auction" data-expires="{{ listing.auction_expires }}">
+              <div data-date-upcoming>
+                <p class="price">{{ listing.price }}</p>
+                <p class="note"><time datetime="{{ listing.auction_datetime }}">{{ listing.auction_time_text }}</time>{{ listing.auction_place }}</p>
+              </div>
+            </div>
+            {%- else %}
+            <p class="price">{{ listing.price }}</p>
+            {%- if listing.price_note != "" %}
+            <p class="note">{{ listing.price_note }}</p>
+            {%- endif %}
+            {%- endif %}
+            <div class="card-actions">
+              <a class="btn" href="about.html#contact"><span class="btn-label">Book a viewing</span></a>
+              <a class="card-text-link" href="{{ listing.url }}" rel="noopener noreferrer">View full listing</a>
+            </div>
+          </article>

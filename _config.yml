@@ -1,0 +1,22 @@
+# GitHub Pages builds this site with Jekyll. Relative links stay as they are
+# so pages keep working under /EspeeKaipoWebsite/.
+baseurl: /EspeeKaipoWebsite
+url: ""
+
+# Internal notes, screenshots, tests and tooling are not part of the public site.
+exclude:
+  - README.md
+  - FACTS.md
+  - CONTENT-PLAN.md
+  - OPEN-PLACEHOLDERS.md
+  - screenshots
+  - tests
+  - node_modules
+  - package.json
+  - package-lock.json
+  - playwright.config.mjs
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .pages.yml
+  - .gitignore

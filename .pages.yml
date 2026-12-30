@@ -1,0 +1,671 @@
+# Pages CMS editor for Sam. Labels are written for someone who does not edit HTML.
+media:
+  input: assets/img
+  output: assets/img
+  categories: [image]
+
+content:
+  - name: listings
+    label: Listings
+    type: file
+    path: _data/listings.yml
+    description: Homes for sale and recent sales. Drag to reorder. The listings page shows every current home, in this order.
+    fields:
+      - name: current
+        label: Current listings
+        description: Homes currently for sale. Add, edit, remove or drag to change the order on the listings page.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {title}"
+        fields:
+          - name: id
+            label: Photo folder name
+            description: Short name used for the photo gallery, with no spaces, e.g. 2a-newham-place-henderson. Leave the existing names as they are.
+            type: string
+            required: true
+          - name: status
+            label: Status
+            description: Shown for your own reference. Current listings appear under For sale.
+            type: select
+            options:
+              values:
+                - { value: "For Sale", label: "For Sale" }
+                - { value: "Under Offer", label: "Under Offer" }
+                - { value: "Sold", label: "Sold" }
+          - name: show_on_home
+            label: Show on the homepage
+            description: Turn on to include this home in the Current listings cards on the homepage. The homepage currently shows two.
+            type: boolean
+          - name: property_type
+            label: Property type
+            description: Shown above the photo, e.g. House or Townhouse.
+            type: string
+          - name: suburb
+            label: Suburb
+            description: Shown next to the property type, e.g. Henderson.
+            type: string
+          - name: reference
+            label: Listing reference
+            description: Optional agency reference shown on the listings page, e.g. TS29237.
+            type: string
+          - name: title
+            label: Address
+            description: Full address on the listings page, e.g. 2A Newham Place, Henderson.
+            type: string
+            required: true
+          - name: home_title
+            label: Homepage address
+            description: Shorter address on the homepage card, e.g. 2A Newham Place. Used only when Show on the homepage is on.
+            type: string
+          - name: headline
+            label: Headline
+            description: Short line under the address on the listings page, e.g. Vacant. Modern. Practical. Ready
+            type: string
+          - name: price
+            label: Price
+            description: Shown on the listing card, e.g. Offers over $850,000 or $729,000.
+            type: string
+          - name: price_note
+            label: Price note
+            description: Optional line under the price, e.g. Fixed price. Leave blank if there isn't one.
+            type: string
+          - name: home_price_html
+            label: Homepage price line
+            description: Price line on the homepage card. Usually the same as Price. The auction home uses a dated line.
+            type: string
+          - name: auction_expires
+            label: Auction end time
+            description: Leave blank unless this home is going to auction. Use the form 2026-12-08T11:00:00+13:00.
+            type: string
+          - name: auction_datetime
+            label: Auction date and time
+            description: Machine date for the auction, same form as Auction end time. Leave blank if there is no auction.
+            type: string
+          - name: auction_time_text
+            label: Auction time, as visitors read it
+            description: e.g. Auction 8 December 2026, 11:00 am NZDT
+            type: string
+          - name: auction_place
+            label: Auction place
+            description: Text after the auction time, including the comma, e.g. , in rooms at 3101 Great North Road, New Lynn.
+            type: string
+          - name: specs
+            label: Features on the listings page
+            description: Bedrooms, bathrooms, parking, floor and land, in that order. Keep the icon that matches each line.
+            type: object
+            list: true
+            fields:
+              - name: icon
+                label: Icon
+                type: select
+                options:
+                  values:
+                    - { value: bed, label: Bedrooms }
+                    - { value: bath, label: Bathrooms }
+                    - { value: park, label: Parking }
+                    - { value: floor, label: Floor area }
+                    - { value: land, label: Land area }
+              - name: label
+                label: Text
+                description: e.g. 4 bedrooms or Land area [to confirm]
+                type: string
+          - name: home_specs
+            label: Features on the homepage card
+            description: Short feature lines for the homepage card, e.g. 4 bedrooms. Used only when Show on the homepage is on.
+            type: string
+            list: true
+          - name: photos
+            label: Photographs
+            description: First photo is the main picture. Each photo needs the large JPG and WebP, plus the small thumbnail versions already used on the site.
+            type: object
+            list: true
+            fields:
+              - name: jpg
+                label: Large photo
+                description: The full-size photograph.
+                type: image
+              - name: webp
+                label: Large photo, WebP
+                description: The same photograph saved as WebP, used by browsers that support it.
+                type: image
+              - name: thumb_jpg
+                label: Thumbnail
+                type: image
+              - name: thumb_webp
+                label: Thumbnail, WebP
+                type: image
+              - name: alt
+                label: Photo description
+                description: Short description of what the photo shows, read aloud by screen readers.
+                type: string
+              - name: width
+                label: Photo width
+                type: number
+              - name: height
+                label: Photo height
+                type: number
+              - name: thumb_width
+                label: Thumbnail width
+                type: number
+              - name: thumb_height
+                label: Thumbnail height
+                type: number
+          - name: gallery_caption
+            label: Gallery caption
+            description: Hidden caption for screen readers, e.g. Photographs of 2A Newham Place, Henderson.
+            type: string
+          - name: url
+            label: Official listing link
+            description: Link to the full listing on realestate.co.nz or Harcourts.
+            type: string
+          - name: home_photo_alt
+            label: Homepage photo description
+            type: string
+          - name: home_photo_width
+            label: Homepage photo width
+            type: number
+          - name: home_photo_height
+            label: Homepage photo height
+            type: number
+
+      - name: sold
+        label: Recent sales
+        description: Sold homes shown on the homepage. Drag to reorder.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {title}"
+        fields:
+          - name: status
+            label: Status
+            type: select
+            options:
+              values:
+                - { value: Sold, label: Sold }
+          - name: property_type
+            label: Property type
+            type: string
+          - name: suburb
+            label: Suburb
+            type: string
+          - name: title
+            label: Address
+            description: Shown on the sold card, e.g. 37 Winery Way.
+            type: string
+          - name: price
+            label: Sale line
+            description: Shown under the features, e.g. Sold 20 November 2024.
+            type: string
+          - name: specs
+            label: Features
+            description: Short lines, e.g. 3 bed.
+            type: string
+            list: true
+          - name: photo_jpg
+            label: Photo
+            type: image
+          - name: photo_webp
+            label: Photo, WebP
+            type: image
+          - name: photo_alt
+            label: Photo description
+            type: string
+          - name: photo_width
+            label: Photo width
+            type: number
+          - name: photo_height
+            label: Photo height
+            type: number
+          - name: url
+            label: Listing link
+            type: string
+
+  - name: home
+    label: Homepage
+    type: file
+    path: _data/home.yml
+    description: Words and pictures on the homepage.
+    fields:
+      - name: seo_title
+        label: Browser tab title
+        type: string
+      - name: seo_description
+        label: Search description
+        description: Short summary used by Google and when the page is shared.
+        type: text
+      - name: hero_image_jpg
+        label: Hero photo
+        description: The large photograph at the top of the homepage.
+        type: image
+      - name: hero_image_webp
+        label: Hero photo, WebP
+        type: image
+      - name: hero_image_alt
+        label: Hero photo description
+        type: string
+      - name: hero_image_width
+        label: Hero photo width
+        type: number
+      - name: hero_image_height
+        label: Hero photo height
+        type: number
+      - name: hero_kicker
+        label: Hero small heading
+        description: Small line above the name, currently Harcourts Te Atatu South.
+        type: string
+      - name: hero_place
+        label: Hero place line
+        description: Script line under the name, currently West Auckland.
+        type: string
+      - name: hero_lead
+        label: Hero lead line
+        description: The sentence under the name.
+        type: text
+      - name: hero_button_line_1
+        label: Hero button, first line
+        type: string
+      - name: hero_button_line_2
+        label: Hero button, second line
+        type: string
+      - name: hero_button_link
+        label: Hero button link
+        description: Page the round button opens, e.g. listings.html.
+        type: string
+      - name: start_kicker
+        label: Start here — small heading
+        type: string
+      - name: start_heading
+        label: Start here — heading
+        type: string
+      - name: start_heading_script
+        label: Start here — script words
+        description: The words shown in the script style at the end of the heading.
+        type: string
+      - name: start_lede
+        label: Start here — introduction
+        type: text
+      - name: start_pillars
+        label: Start here — three cards
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Small label
+            type: string
+          - name: heading
+            label: Card heading
+            type: string
+          - name: text
+            label: Card text
+            type: text
+          - name: link_label
+            label: Link text
+            type: string
+          - name: link
+            label: Link
+            type: string
+      - name: start_note_before
+        label: Start here — note before the link
+        type: string
+      - name: start_note_link_label
+        label: Start here — note link text
+        type: string
+      - name: start_note_link
+        label: Start here — note link
+        type: string
+      - name: about_kicker
+        label: About Espee — small heading
+        type: string
+      - name: about_heading_line_1
+        label: About Espee — heading, first line
+        type: string
+      - name: about_heading_line_2
+        label: About Espee — heading, second line
+        type: string
+      - name: about_heading_script
+        label: About Espee — script word
+        type: string
+      - name: about_paragraphs
+        label: About Espee — paragraphs
+        type: text
+        list: true
+      - name: about_button_label
+        label: About Espee — button text
+        type: string
+      - name: about_button_link
+        label: About Espee — button link
+        type: string
+      - name: about_photo_jpg
+        label: About Espee — portrait
+        type: image
+      - name: about_photo_webp
+        label: About Espee — portrait, WebP
+        type: image
+      - name: about_photo_alt
+        label: About Espee — portrait description
+        type: string
+      - name: about_pillars
+        label: About Espee — three short points
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Small label
+            type: string
+          - name: heading
+            label: Heading
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: listings_kicker
+        label: Current listings — small heading
+        type: string
+      - name: listings_heading
+        label: Current listings — heading
+        type: string
+      - name: listings_heading_script
+        label: Current listings — script word
+        type: string
+      - name: listings_lede
+        label: Current listings — introduction
+        type: text
+      - name: auction_label
+        label: Auction banner — label
+        type: string
+      - name: auction_heading
+        label: Auction banner — address
+        type: string
+      - name: auction_expires
+        label: Auction banner — end time
+        type: string
+      - name: auction_datetime
+        label: Auction banner — date and time
+        type: string
+      - name: auction_time_text
+        label: Auction banner — time, as visitors read it
+        type: string
+      - name: auction_before
+        label: Auction banner — sentence before the time
+        type: text
+      - name: auction_after
+        label: Auction banner — sentence after the time
+        type: text
+      - name: auction_note
+        label: Auction banner — note
+        type: text
+      - name: auction_button_label
+        label: Auction banner — button text
+        type: string
+      - name: auction_button_link
+        label: Auction banner — button link
+        type: string
+      - name: listings_button_label
+        label: Current listings — button text
+        type: string
+      - name: listings_button_link
+        label: Current listings — button link
+        type: string
+      - name: sold_kicker
+        label: Sold — small heading
+        type: string
+      - name: sold_heading
+        label: Sold — heading
+        type: string
+      - name: sold_heading_script
+        label: Sold — script word
+        type: string
+      - name: sold_lede
+        label: Sold — introduction
+        type: text
+      - name: sold_note
+        label: Sold — note under the cards
+        type: string
+      - name: testimonials_kicker
+        label: Kind words — small heading
+        type: string
+      - name: testimonials_heading
+        label: Kind words — heading
+        type: string
+      - name: testimonials_heading_script
+        label: Kind words — script words
+        type: string
+      - name: testimonials_label
+        label: Kind words — placeholder label
+        type: string
+      - name: testimonials_before
+        label: Kind words — text before the link
+        type: string
+      - name: testimonials_link_label
+        label: Kind words — link text
+        type: string
+      - name: testimonials_after
+        label: Kind words — text after the link
+        type: string
+      - name: help_kicker
+        label: Buying and selling — small heading
+        type: string
+      - name: help_heading
+        label: Buying and selling — heading
+        type: string
+      - name: help_heading_script
+        label: Buying and selling — script words
+        type: string
+      - name: help_lede
+        label: Buying and selling — introduction
+        type: text
+      - name: help_items
+        label: Buying and selling — two cards
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Small label
+            type: string
+          - name: heading
+            label: Heading
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: button_label
+            label: Button text
+            type: string
+          - name: button_link
+            label: Button link
+            type: string
+      - name: contact_kicker
+        label: Contact — small heading
+        type: string
+      - name: contact_heading
+        label: Contact — heading
+        type: string
+      - name: contact_heading_script
+        label: Contact — script word
+        type: string
+      - name: contact_intro
+        label: Contact — introduction
+        type: text
+      - name: contact_selling_note
+        label: Contact — selling note
+        type: text
+      - name: contact_buying_note
+        label: Contact — buying note
+        type: text
+
+  - name: pages
+    label: Other pages
+    type: file
+    path: _data/pages.yml
+    description: Titles and introductions for About, Buying, Selling and Listings.
+    fields:
+      - name: about
+        label: About page
+        type: object
+        fields:
+          - name: seo_title
+            label: Browser tab title
+            type: string
+          - name: seo_description
+            label: Search description
+            type: text
+          - name: kicker
+            label: Small heading
+            type: string
+          - name: heading
+            label: Heading
+            type: string
+          - name: heading_script
+            label: Script word
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+      - name: buying
+        label: Buying page
+        type: object
+        fields:
+          - name: seo_title
+            label: Browser tab title
+            type: string
+          - name: seo_description
+            label: Search description
+            type: text
+          - name: kicker
+            label: Small heading
+            type: string
+          - name: heading
+            label: Heading
+            type: string
+          - name: heading_script
+            label: Script word
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+      - name: selling
+        label: Selling page
+        type: object
+        fields:
+          - name: seo_title
+            label: Browser tab title
+            type: string
+          - name: seo_description
+            label: Search description
+            type: text
+          - name: kicker
+            label: Small heading
+            type: string
+          - name: heading
+            label: Heading
+            type: string
+          - name: heading_script
+            label: Script word
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+      - name: listings
+        label: Listings page
+        type: object
+        fields:
+          - name: seo_title
+            label: Browser tab title
+            type: string
+          - name: seo_description
+            label: Search description
+            type: text
+          - name: kicker
+            label: Small heading
+            type: string
+          - name: heading
+            label: Heading
+            type: string
+          - name: heading_script
+            label: Script word
+            type: string
+          - name: intro
+            label: Introduction
+            type: text
+          - name: next_kicker
+            label: Next step — small heading
+            type: string
+          - name: next_heading
+            label: Next step — heading
+            type: string
+          - name: next_heading_script
+            label: Next step — script word
+            type: string
+          - name: next_text
+            label: Next step — text
+            type: text
+          - name: next_button
+            label: Next step — button text
+            type: string
+
+  - name: site
+    label: Contact details
+    type: file
+    path: _data/site.yml
+    description: Phone, email, office address, social links and the footer licence text. These appear across the website.
+    fields:
+      - name: phone_display
+        label: Espee's phone
+        description: Shown on the website, e.g. 027 818 3669.
+        type: string
+      - name: phone_tel
+        label: Espee's phone, for the call link
+        description: International form used when someone taps the number, e.g. +64278183669.
+        type: string
+      - name: email
+        label: Email
+        type: string
+      - name: office_name
+        label: Office name
+        type: string
+      - name: office_street
+        label: Office street
+        type: string
+      - name: office_locality_line
+        label: Office suburb and postcode
+        description: e.g. Te Atatū South, Auckland 0610
+        type: string
+      - name: office_phone_display
+        label: Office phone
+        type: string
+      - name: office_phone_tel
+        label: Office phone, for the call link
+        type: string
+      - name: facebook
+        label: Facebook link
+        type: string
+      - name: linkedin
+        label: LinkedIn link
+        type: string
+      - name: instagram
+        label: Instagram link
+        type: string
+      - name: harcourts
+        label: Harcourts profile link
+        type: string
+      - name: realestate
+        label: realestate.co.nz profile link
+        type: string
+      - name: licensee
+        label: Licensee line
+        description: Footer Website details, Licensee.
+        type: text
+      - name: agency
+        label: Licensed agency line
+        description: Footer Website details, Licensed agency.
+        type: text
+      - name: complaints
+        label: Agency complaints process
+        description: The placeholder or link at the end of Your rights.
+        type: string
+      - name: copyright
+        label: Copyright line
+        type: text
