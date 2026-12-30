@@ -1,23 +1,25 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en-NZ">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Current listings — Espee Kaipo, Harcourts Te Atatu South</title>
-  <meta name="description" content="Homes currently listed by Espee Kaipo in West Auckland, including prices and upcoming dates as published on realestate.co.nz.">
+  <title>{{ site.data.pages.listings.seo_title }}</title>
+  <meta name="description" content="{{ site.data.pages.listings.seo_description }}">
   <meta name="theme-color" content="#001F49">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Current listings — Espee Kaipo, Harcourts Te Atatu South">
-  <meta property="og:description" content="Homes currently listed by Espee Kaipo in West Auckland, including prices and upcoming dates as published on realestate.co.nz.">
+  <meta property="og:description" content="{{ site.data.pages.listings.seo_description }}">
   <meta property="og:image" content="assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_NZ">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Current listings — Espee Kaipo, Harcourts Te Atatu South">
-  <meta name="twitter:description" content="Homes currently listed by Espee Kaipo in West Auckland, including prices and upcoming dates as published on realestate.co.nz.">
+  <meta name="twitter:description" content="{{ site.data.pages.listings.seo_description }}">
   <meta name="twitter:image" content="assets/img/og-image.jpg">
   <link rel="preload" href="fonts/plus-jakarta-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -32,7 +34,7 @@
     "description": "Real estate consultant at Harcourts Te Atatu South, Shelter Realty Ltd (licensed under REAA 2008). Lives and works in West Auckland.",
     "image": "assets/img/espee-portrait.jpg",
     "telephone": "+64278183669",
-    "email": "espee.kaipo@harcourts.co.nz",
+    "email": "{{ site.data.site.email }}",
     "areaServed": { "@type": "AdministrativeArea", "name": "West Auckland" },
     "knowsLanguage": ["en", "fil", "es", "tl"],
     "worksFor": {
@@ -41,7 +43,7 @@
       "legalName": "Shelter Realty Ltd",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "288 Te Atatu Road",
+        "streetAddress": "{{ site.data.site.office_street }}",
         "addressLocality": "Te Atatū South",
         "addressRegion": "Auckland",
         "postalCode": "0610",
@@ -50,11 +52,11 @@
       "telephone": "+6498343055"
     },
     "sameAs": [
-      "https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo",
-      "https://www.linkedin.com/in/espee-kaipo-845031126/",
-      "https://www.facebook.com/espeerealestate/",
-      "https://www.instagram.com/espeekaipo/",
-      "https://www.realestate.co.nz/agent/676103/espee-kaipo"
+      "{{ site.data.site.harcourts }}",
+      "{{ site.data.site.linkedin }}",
+      "{{ site.data.site.facebook }}",
+      "{{ site.data.site.instagram }}",
+      "{{ site.data.site.realestate }}"
     ]
   }
   </script>
@@ -77,7 +79,7 @@
     </nav>
     <button class="menu-toggle label-wide" type="button" data-menu-toggle aria-controls="site-menu" aria-expanded="false">Menu</button>
     <nav class="header-socials" aria-label="Espee on social media and listing sites">
-      <ul class="social-row "><li><a href="https://www.facebook.com/espeerealestate/" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="https://www.linkedin.com/in/espee-kaipo-845031126/" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="https://www.instagram.com/espeekaipo/" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="https://www.realestate.co.nz/agent/676103/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
+      <ul class="social-row "><li><a href="{{ site.data.site.facebook }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="{{ site.data.site.linkedin }}" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="{{ site.data.site.instagram }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="{{ site.data.site.harcourts }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="{{ site.data.site.realestate }}" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
     </nav>
   </header>
   <div class="scroll-progress" aria-hidden="true" data-progress><span></span></div>
@@ -93,7 +95,7 @@
       <a href="about.html#contact">Contact</a>
     </nav>
     <nav aria-label="Espee on social media and listing sites">
-      <ul class="social-row "><li><a href="https://www.facebook.com/espeerealestate/" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="https://www.linkedin.com/in/espee-kaipo-845031126/" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="https://www.instagram.com/espeekaipo/" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="https://www.realestate.co.nz/agent/676103/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
+      <ul class="social-row "><li><a href="{{ site.data.site.facebook }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="{{ site.data.site.linkedin }}" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="{{ site.data.site.instagram }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="{{ site.data.site.harcourts }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="{{ site.data.site.realestate }}" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
     </nav>
   </div>
 
@@ -106,493 +108,18 @@
             <li aria-current="page">Listings</li>
           </ol>
         </nav>
-        <p class="kicker" data-reveal="p">For sale</p>
-        <h1 data-reveal="h">Six current <span class="script-inline">listings</span></h1>
-        <p data-reveal="p" style="margin-top: var(--space-24); max-width: 44rem;">Homes currently for sale. Book a viewing, or use View full listing for the official page.</p>
+        <p class="kicker" data-reveal="p">{{ site.data.pages.listings.kicker }}</p>
+        <h1 data-reveal="h">{{ site.data.pages.listings.heading }} <span class="script-inline">{{ site.data.pages.listings.heading_script }}</span></h1>
+        <p data-reveal="p" style="margin-top: var(--space-24); max-width: 44rem;">{{ site.data.pages.listings.intro }}</p>
       </div>
     </section>
 
     <section class="theme-paper section-pad" data-theme="paper">
       <div class="wrap-narrow">
         <div class="card-grid">
-          
-          <article class="card listing-card" data-reveal="ctn">
-            <p class="label-wide card-meta">House · Henderson · TS29237</p>
-            <figure class="listing-gallery" data-gallery="2a-newham-place-henderson">
-              <div class="card-photo listing-stage">
-                <button type="button" class="listing-stage-btn" data-gallery-open aria-label="View larger photo 1 of 6: Living, dining and kitchen at 2A Newham Place, Henderson">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/listings/2a-newham-place-henderson/01.webp">
-                    <img src="assets/img/listings/2a-newham-place-henderson/01.jpg" width="1200" height="900" alt="Living, dining and kitchen at 2A Newham Place, Henderson" loading="lazy">
-                  </picture>
-                </button>
-              </div>
-              <ul class="listing-thumbs">
-            <li>
-              <button type="button" data-gallery-index="0" aria-current="true" aria-label="Show photo 1 of 6: Living, dining and kitchen at 2A Newham Place, Henderson" data-webp="assets/img/listings/2a-newham-place-henderson/01.webp" data-jpg="assets/img/listings/2a-newham-place-henderson/01.jpg" data-width="1200" data-height="900" data-alt="Living, dining and kitchen at 2A Newham Place, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/2a-newham-place-henderson/01-sm.webp">
-                  <img src="assets/img/listings/2a-newham-place-henderson/01-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="1" aria-label="Show photo 2 of 6: Back lawn and brick bungalow at 2A Newham Place, Henderson" data-webp="assets/img/listings/2a-newham-place-henderson/02.webp" data-jpg="assets/img/listings/2a-newham-place-henderson/02.jpg" data-width="1200" data-height="900" data-alt="Back lawn and brick bungalow at 2A Newham Place, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/2a-newham-place-henderson/02-sm.webp">
-                  <img src="assets/img/listings/2a-newham-place-henderson/02-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="2" aria-label="Show photo 3 of 6: Front driveway and garage at 2A Newham Place, Henderson" data-webp="assets/img/listings/2a-newham-place-henderson/03.webp" data-jpg="assets/img/listings/2a-newham-place-henderson/03.jpg" data-width="1200" data-height="900" data-alt="Front driveway and garage at 2A Newham Place, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/2a-newham-place-henderson/03-sm.webp">
-                  <img src="assets/img/listings/2a-newham-place-henderson/03-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="3" aria-label="Show photo 4 of 6: Aerial view of 2A Newham Place, Henderson and the neighbouring street" data-webp="assets/img/listings/2a-newham-place-henderson/04.webp" data-jpg="assets/img/listings/2a-newham-place-henderson/04.jpg" data-width="1200" data-height="900" data-alt="Aerial view of 2A Newham Place, Henderson and the neighbouring street">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/2a-newham-place-henderson/04-sm.webp">
-                  <img src="assets/img/listings/2a-newham-place-henderson/04-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="4" aria-label="Show photo 5 of 6: Kitchen at 2A Newham Place, Henderson" data-webp="assets/img/listings/2a-newham-place-henderson/05.webp" data-jpg="assets/img/listings/2a-newham-place-henderson/05.jpg" data-width="1200" data-height="900" data-alt="Kitchen at 2A Newham Place, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/2a-newham-place-henderson/05-sm.webp">
-                  <img src="assets/img/listings/2a-newham-place-henderson/05-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="5" aria-label="Show photo 6 of 6: Open-plan living and dining at 2A Newham Place, Henderson" data-webp="assets/img/listings/2a-newham-place-henderson/06.webp" data-jpg="assets/img/listings/2a-newham-place-henderson/06.jpg" data-width="1200" data-height="900" data-alt="Open-plan living and dining at 2A Newham Place, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/2a-newham-place-henderson/06-sm.webp">
-                  <img src="assets/img/listings/2a-newham-place-henderson/06-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-              </ul>
-              <figcaption class="visually-hidden">Photographs of 2A Newham Place, Henderson.</figcaption>
-            </figure>
-            <h2 class="card-title">2A Newham Place, Henderson</h2>
-            <p class="card-headline">NO PLAN B! MUST BE SOLD AT AUCTION!</p>
-            <ul class="specs">
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 11V6h1.5v3.5H19V6H20.5V11H22v7h-1.5v-1.5h-17V18H2v-7h1zm1.5 3.5h15V12h-15v2.5z"/></svg>4 bedrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 11V4.5A1.5 1.5 0 0 1 7.5 3h2A1.5 1.5 0 0 1 11 4.5V11h8v1.5H5V8h1.5v3H11V4.5a.5.5 0 0 0-.5-.5h-2a.5.5 0 0 0-.5.5V11H5.5zm-1 4h14v1.5H5V15zM4 19h16v1.5H4V19z"/></svg>2 bathrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 16.5 6.4 12h11.2L19 16.5V19h-1.5v-1.25h-11V19H5v-2.5zm2.15-3.25.4-1.75h8.9l.4 1.75H7.15zM7.75 16.25a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm8.5 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>1 garage</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 5h14v14H5V5zm1.5 1.5v11h11v-11h-11zM8 8h3.5v3.5H8V8zm4.5 0H16v3.5h-3.5V8zM8 12.5h3.5V16H8v-3.5zm4.5 0H16V16h-3.5v-3.5z"/></svg>140 m² floor</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 18.5 8 9l4 6 3-4 6 7.5H3zm5.7-2.2H18l-3-3.7-3 4-2.3-3.4-4 5.1h2.2l1.8-2z"/></svg>370 m² land</li>
-            </ul>
-            <div class="listing-date" data-listing-date data-date-kind="auction" data-expires="2026-12-08T11:00:00+13:00">
-              <div data-date-upcoming>
-                <p class="price">Auction (unless sold prior)</p>
-                <p class="note"><time datetime="2026-12-08T11:00:00+13:00">Auction 8 December 2026, 11:00 am NZDT</time>, in rooms at 3101 Great North Road, New Lynn.</p>
-              </div>
-            </div>
-            <div class="card-actions">
-              <a class="btn" href="about.html#contact"><span class="btn-label">Book a viewing</span></a>
-              <a class="card-text-link" href="https://www.realestate.co.nz/43177342/residential/sale/2a-newham-place-henderson" rel="noopener noreferrer">View full listing</a>
-            </div>
-          </article>
-          <article class="card listing-card" data-reveal="ctn">
-            <p class="label-wide card-meta">Townhouse · Glen Eden · TS28998</p>
-            <figure class="listing-gallery" data-gallery="11-32-brandon-road-glen-eden">
-              <div class="card-photo listing-stage">
-                <button type="button" class="listing-stage-btn" data-gallery-open aria-label="View larger photo 1 of 6: Open-plan living and dining at 11/32 Brandon Road, Glen Eden">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/listings/11-32-brandon-road-glen-eden/01.webp">
-                    <img src="assets/img/listings/11-32-brandon-road-glen-eden/01.jpg" width="1200" height="900" alt="Open-plan living and dining at 11/32 Brandon Road, Glen Eden" loading="lazy">
-                  </picture>
-                </button>
-              </div>
-              <ul class="listing-thumbs">
-            <li>
-              <button type="button" data-gallery-index="0" aria-current="true" aria-label="Show photo 1 of 6: Open-plan living and dining at 11/32 Brandon Road, Glen Eden" data-webp="assets/img/listings/11-32-brandon-road-glen-eden/01.webp" data-jpg="assets/img/listings/11-32-brandon-road-glen-eden/01.jpg" data-width="1200" data-height="900" data-alt="Open-plan living and dining at 11/32 Brandon Road, Glen Eden">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/11-32-brandon-road-glen-eden/01-sm.webp">
-                  <img src="assets/img/listings/11-32-brandon-road-glen-eden/01-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="1" aria-label="Show photo 2 of 6: Kitchen looking through to the living room at 11/32 Brandon Road, Glen Eden" data-webp="assets/img/listings/11-32-brandon-road-glen-eden/02.webp" data-jpg="assets/img/listings/11-32-brandon-road-glen-eden/02.jpg" data-width="1200" data-height="900" data-alt="Kitchen looking through to the living room at 11/32 Brandon Road, Glen Eden">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/11-32-brandon-road-glen-eden/02-sm.webp">
-                  <img src="assets/img/listings/11-32-brandon-road-glen-eden/02-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="2" aria-label="Show photo 3 of 6: Kitchen at 11/32 Brandon Road, Glen Eden" data-webp="assets/img/listings/11-32-brandon-road-glen-eden/03.webp" data-jpg="assets/img/listings/11-32-brandon-road-glen-eden/03.jpg" data-width="1200" data-height="900" data-alt="Kitchen at 11/32 Brandon Road, Glen Eden">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/11-32-brandon-road-glen-eden/03-sm.webp">
-                  <img src="assets/img/listings/11-32-brandon-road-glen-eden/03-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="3" aria-label="Show photo 4 of 6: Kitchen and dining looking out to the yard at 11/32 Brandon Road, Glen Eden" data-webp="assets/img/listings/11-32-brandon-road-glen-eden/04.webp" data-jpg="assets/img/listings/11-32-brandon-road-glen-eden/04.jpg" data-width="1200" data-height="900" data-alt="Kitchen and dining looking out to the yard at 11/32 Brandon Road, Glen Eden">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/11-32-brandon-road-glen-eden/04-sm.webp">
-                  <img src="assets/img/listings/11-32-brandon-road-glen-eden/04-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="4" aria-label="Show photo 5 of 6: Living and dining at 11/32 Brandon Road, Glen Eden" data-webp="assets/img/listings/11-32-brandon-road-glen-eden/05.webp" data-jpg="assets/img/listings/11-32-brandon-road-glen-eden/05.jpg" data-width="1200" data-height="900" data-alt="Living and dining at 11/32 Brandon Road, Glen Eden">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/11-32-brandon-road-glen-eden/05-sm.webp">
-                  <img src="assets/img/listings/11-32-brandon-road-glen-eden/05-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="5" aria-label="Show photo 6 of 6: Bedroom at 11/32 Brandon Road, Glen Eden" data-webp="assets/img/listings/11-32-brandon-road-glen-eden/06.webp" data-jpg="assets/img/listings/11-32-brandon-road-glen-eden/06.jpg" data-width="1200" data-height="900" data-alt="Bedroom at 11/32 Brandon Road, Glen Eden">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/11-32-brandon-road-glen-eden/06-sm.webp">
-                  <img src="assets/img/listings/11-32-brandon-road-glen-eden/06-sm.jpg" width="480" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-              </ul>
-              <figcaption class="visually-hidden">Photographs of 11/32 Brandon Road, Glen Eden.</figcaption>
-            </figure>
-            <h2 class="card-title">11/32 Brandon Road, Glen Eden</h2>
-            <p class="card-headline">Vacant. Modern. Practical. Ready</p>
-            <ul class="specs">
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 11V6h1.5v3.5H19V6H20.5V11H22v7h-1.5v-1.5h-17V18H2v-7h1zm1.5 3.5h15V12h-15v2.5z"/></svg>3 bedrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 11V4.5A1.5 1.5 0 0 1 7.5 3h2A1.5 1.5 0 0 1 11 4.5V11h8v1.5H5V8h1.5v3H11V4.5a.5.5 0 0 0-.5-.5h-2a.5.5 0 0 0-.5.5V11H5.5zm-1 4h14v1.5H5V15zM4 19h16v1.5H4V19z"/></svg>1 bathroom</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 16.5 6.4 12h11.2L19 16.5V19h-1.5v-1.25h-11V19H5v-2.5zm2.15-3.25.4-1.75h8.9l.4 1.75H7.15zM7.75 16.25a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm8.5 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>1 parking space</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 5h14v14H5V5zm1.5 1.5v11h11v-11h-11zM8 8h3.5v3.5H8V8zm4.5 0H16v3.5h-3.5V8zM8 12.5h3.5V16H8v-3.5zm4.5 0H16V16h-3.5v-3.5z"/></svg>86 m² floor</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 18.5 8 9l4 6 3-4 6 7.5H3zm5.7-2.2H18l-3-3.7-3 4-2.3-3.4-4 5.1h2.2l1.8-2z"/></svg>Land area [to confirm]</li>
-            </ul>
-            <p class="price">Enquiries over $600,000</p>
-            <div class="card-actions">
-              <a class="btn" href="about.html#contact"><span class="btn-label">Book a viewing</span></a>
-              <a class="card-text-link" href="https://www.realestate.co.nz/43130136/residential/sale/11-32-brandon-road-glen-eden" rel="noopener noreferrer">View full listing</a>
-            </div>
-          </article>
-          <article class="card listing-card" data-reveal="ctn">
-            <p class="label-wide card-meta">Townhouse · Te Atatu South · NE230206</p>
-            <figure class="listing-gallery" data-gallery="lot-56-148-mcleod-road-te-atatu-south">
-              <div class="card-photo listing-stage">
-                <button type="button" class="listing-stage-btn" data-gallery-open aria-label="View larger photo 1 of 6: Kitchen and dining at Lot 56/148 McLeod Road, Te Atatu South">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01.webp">
-                    <img src="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01.jpg" width="1200" height="798" alt="Kitchen and dining at Lot 56/148 McLeod Road, Te Atatu South" loading="lazy">
-                  </picture>
-                </button>
-              </div>
-              <ul class="listing-thumbs">
-            <li>
-              <button type="button" data-gallery-index="0" aria-current="true" aria-label="Show photo 1 of 6: Kitchen and dining at Lot 56/148 McLeod Road, Te Atatu South" data-webp="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01.webp" data-jpg="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01.jpg" data-width="1200" data-height="798" data-alt="Kitchen and dining at Lot 56/148 McLeod Road, Te Atatu South">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01-sm.webp">
-                  <img src="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/01-sm.jpg" width="480" height="319" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="1" aria-label="Show photo 2 of 6: Bedroom at Lot 56/148 McLeod Road, Te Atatu South" data-webp="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02.webp" data-jpg="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02.jpg" data-width="1200" data-height="798" data-alt="Bedroom at Lot 56/148 McLeod Road, Te Atatu South">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02-sm.webp">
-                  <img src="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/02-sm.jpg" width="480" height="319" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="2" aria-label="Show photo 3 of 6: Living room at Lot 56/148 McLeod Road, Te Atatu South" data-webp="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03.webp" data-jpg="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03.jpg" data-width="1200" data-height="799" data-alt="Living room at Lot 56/148 McLeod Road, Te Atatu South">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03-sm.webp">
-                  <img src="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/03-sm.jpg" width="480" height="320" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="3" aria-label="Show photo 4 of 6: Kitchen at Lot 56/148 McLeod Road, Te Atatu South" data-webp="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04.webp" data-jpg="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04.jpg" data-width="1200" data-height="798" data-alt="Kitchen at Lot 56/148 McLeod Road, Te Atatu South">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04-sm.webp">
-                  <img src="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/04-sm.jpg" width="480" height="319" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="4" aria-label="Show photo 5 of 6: Living room with sliding doors at Lot 56/148 McLeod Road, Te Atatu South" data-webp="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05.webp" data-jpg="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05.jpg" data-width="1200" data-height="798" data-alt="Living room with sliding doors at Lot 56/148 McLeod Road, Te Atatu South">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05-sm.webp">
-                  <img src="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/05-sm.jpg" width="480" height="319" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="5" aria-label="Show photo 6 of 6: Second bedroom at Lot 56/148 McLeod Road, Te Atatu South" data-webp="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06.webp" data-jpg="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06.jpg" data-width="1200" data-height="798" data-alt="Second bedroom at Lot 56/148 McLeod Road, Te Atatu South">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06-sm.webp">
-                  <img src="assets/img/listings/lot-56-148-mcleod-road-te-atatu-south/06-sm.jpg" width="480" height="319" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-              </ul>
-              <figcaption class="visually-hidden">Photographs of Lot 56/148 McLeod Road, Te Atatu South.</figcaption>
-            </figure>
-            <h2 class="card-title">Lot 56/148 McLeod Road, Te Atatu South</h2>
-            <p class="card-headline">First Home Buyers to Savvy Investors</p>
-            <ul class="specs">
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 11V6h1.5v3.5H19V6H20.5V11H22v7h-1.5v-1.5h-17V18H2v-7h1zm1.5 3.5h15V12h-15v2.5z"/></svg>2 bedrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 11V4.5A1.5 1.5 0 0 1 7.5 3h2A1.5 1.5 0 0 1 11 4.5V11h8v1.5H5V8h1.5v3H11V4.5a.5.5 0 0 0-.5-.5h-2a.5.5 0 0 0-.5.5V11H5.5zm-1 4h14v1.5H5V15zM4 19h16v1.5H4V19z"/></svg>1 bathroom</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 16.5 6.4 12h11.2L19 16.5V19h-1.5v-1.25h-11V19H5v-2.5zm2.15-3.25.4-1.75h8.9l.4 1.75H7.15zM7.75 16.25a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm8.5 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>1 parking space</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 5h14v14H5V5zm1.5 1.5v11h11v-11h-11zM8 8h3.5v3.5H8V8zm4.5 0H16v3.5h-3.5V8zM8 12.5h3.5V16H8v-3.5zm4.5 0H16V16h-3.5v-3.5z"/></svg>84 m² floor</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 18.5 8 9l4 6 3-4 6 7.5H3zm5.7-2.2H18l-3-3.7-3 4-2.3-3.4-4 5.1h2.2l1.8-2z"/></svg>107 m² land</li>
-            </ul>
-            <p class="price">$729,000</p>
-            <p class="note">Fixed price</p>
-            <div class="card-actions">
-              <a class="btn" href="about.html#contact"><span class="btn-label">Book a viewing</span></a>
-              <a class="card-text-link" href="https://www.realestate.co.nz/42368687/residential/sale/lot-56-148-mcleod-road-te-atatu-south" rel="noopener noreferrer">View full listing</a>
-            </div>
-          </article>
-          <article class="card listing-card" data-reveal="ctn">
-            <p class="label-wide card-meta">Townhouse · Henderson · NE230123</p>
-            <figure class="listing-gallery" data-gallery="lot-48-250-great-north-road-henderson">
-              <div class="card-photo listing-stage">
-                <button type="button" class="listing-stage-btn" data-gallery-open aria-label="View larger photo 1 of 6: Artist’s impression of the townhouse development at 250 Great North Road, Henderson">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/listings/lot-48-250-great-north-road-henderson/01.webp">
-                    <img src="assets/img/listings/lot-48-250-great-north-road-henderson/01.jpg" width="893" height="595" alt="Artist’s impression of the townhouse development at 250 Great North Road, Henderson" loading="lazy">
-                  </picture>
-                </button>
-              </div>
-              <ul class="listing-thumbs">
-            <li>
-              <button type="button" data-gallery-index="0" aria-current="true" aria-label="Show photo 1 of 6: Artist’s impression of the townhouse development at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-48-250-great-north-road-henderson/01.webp" data-jpg="assets/img/listings/lot-48-250-great-north-road-henderson/01.jpg" data-width="893" data-height="595" data-alt="Artist’s impression of the townhouse development at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-48-250-great-north-road-henderson/01-sm.webp">
-                  <img src="assets/img/listings/lot-48-250-great-north-road-henderson/01-sm.jpg" width="480" height="320" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="1" aria-label="Show photo 2 of 6: Elevation drawings for the 250 Great North Road, Henderson development" data-webp="assets/img/listings/lot-48-250-great-north-road-henderson/02.webp" data-jpg="assets/img/listings/lot-48-250-great-north-road-henderson/02.jpg" data-width="1024" data-height="724" data-alt="Elevation drawings for the 250 Great North Road, Henderson development">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-48-250-great-north-road-henderson/02-sm.webp">
-                  <img src="assets/img/listings/lot-48-250-great-north-road-henderson/02-sm.jpg" width="480" height="339" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="2" aria-label="Show photo 3 of 6: Artist’s impression of the street frontage at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-48-250-great-north-road-henderson/03.webp" data-jpg="assets/img/listings/lot-48-250-great-north-road-henderson/03.jpg" data-width="640" data-height="494" data-alt="Artist’s impression of the street frontage at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-48-250-great-north-road-henderson/03-sm.webp">
-                  <img src="assets/img/listings/lot-48-250-great-north-road-henderson/03-sm.jpg" width="466" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="3" aria-label="Show photo 4 of 6: Artist’s impression of the street of townhouses at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-48-250-great-north-road-henderson/04.webp" data-jpg="assets/img/listings/lot-48-250-great-north-road-henderson/04.jpg" data-width="655" data-height="480" data-alt="Artist’s impression of the street of townhouses at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-48-250-great-north-road-henderson/04-sm.webp">
-                  <img src="assets/img/listings/lot-48-250-great-north-road-henderson/04-sm.jpg" width="480" height="352" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="4" aria-label="Show photo 5 of 6: Artist’s impression of two townhouses at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-48-250-great-north-road-henderson/05.webp" data-jpg="assets/img/listings/lot-48-250-great-north-road-henderson/05.jpg" data-width="789" data-height="494" data-alt="Artist’s impression of two townhouses at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-48-250-great-north-road-henderson/05-sm.webp">
-                  <img src="assets/img/listings/lot-48-250-great-north-road-henderson/05-sm.jpg" width="480" height="301" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="5" aria-label="Show photo 6 of 6: Artist’s impression of the access road at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-48-250-great-north-road-henderson/06.webp" data-jpg="assets/img/listings/lot-48-250-great-north-road-henderson/06.jpg" data-width="648" data-height="485" data-alt="Artist’s impression of the access road at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-48-250-great-north-road-henderson/06-sm.webp">
-                  <img src="assets/img/listings/lot-48-250-great-north-road-henderson/06-sm.jpg" width="480" height="359" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-              </ul>
-              <figcaption class="visually-hidden">Photographs of Lot 48/250 Great North Road, Henderson.</figcaption>
-            </figure>
-            <h2 class="card-title">Lot 48/250 Great North Road, Henderson</h2>
-            <p class="card-headline">First Home Buyers to Savvy Investors</p>
-            <ul class="specs">
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 11V6h1.5v3.5H19V6H20.5V11H22v7h-1.5v-1.5h-17V18H2v-7h1zm1.5 3.5h15V12h-15v2.5z"/></svg>3 bedrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 11V4.5A1.5 1.5 0 0 1 7.5 3h2A1.5 1.5 0 0 1 11 4.5V11h8v1.5H5V8h1.5v3H11V4.5a.5.5 0 0 0-.5-.5h-2a.5.5 0 0 0-.5.5V11H5.5zm-1 4h14v1.5H5V15zM4 19h16v1.5H4V19z"/></svg>2 bathrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 16.5 6.4 12h11.2L19 16.5V19h-1.5v-1.25h-11V19H5v-2.5zm2.15-3.25.4-1.75h8.9l.4 1.75H7.15zM7.75 16.25a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm8.5 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>Parking [to confirm]</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 5h14v14H5V5zm1.5 1.5v11h11v-11h-11zM8 8h3.5v3.5H8V8zm4.5 0H16v3.5h-3.5V8zM8 12.5h3.5V16H8v-3.5zm4.5 0H16V16h-3.5v-3.5z"/></svg>97 m² floor</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 18.5 8 9l4 6 3-4 6 7.5H3zm5.7-2.2H18l-3-3.7-3 4-2.3-3.4-4 5.1h2.2l1.8-2z"/></svg>74 m² land</li>
-            </ul>
-            <p class="price">$989,000</p>
-            <p class="note">Fixed price</p>
-            <div class="card-actions">
-              <a class="btn" href="about.html#contact"><span class="btn-label">Book a viewing</span></a>
-              <a class="card-text-link" href="https://www.realestate.co.nz/42306334/residential/sale/lot-48-250-great-north-road-henderson" rel="noopener noreferrer">View full listing</a>
-            </div>
-          </article>
-          <article class="card listing-card" data-reveal="ctn">
-            <p class="label-wide card-meta">Townhouse · Henderson · NE230122</p>
-            <figure class="listing-gallery" data-gallery="lot-14-250-great-north-road-henderson">
-              <div class="card-photo listing-stage">
-                <button type="button" class="listing-stage-btn" data-gallery-open aria-label="View larger photo 1 of 6: Artist’s impression of the street frontage at 250 Great North Road, Henderson">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/listings/lot-14-250-great-north-road-henderson/01.webp">
-                    <img src="assets/img/listings/lot-14-250-great-north-road-henderson/01.jpg" width="640" height="494" alt="Artist’s impression of the street frontage at 250 Great North Road, Henderson" loading="lazy">
-                  </picture>
-                </button>
-              </div>
-              <ul class="listing-thumbs">
-            <li>
-              <button type="button" data-gallery-index="0" aria-current="true" aria-label="Show photo 1 of 6: Artist’s impression of the street frontage at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-14-250-great-north-road-henderson/01.webp" data-jpg="assets/img/listings/lot-14-250-great-north-road-henderson/01.jpg" data-width="640" data-height="494" data-alt="Artist’s impression of the street frontage at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-14-250-great-north-road-henderson/01-sm.webp">
-                  <img src="assets/img/listings/lot-14-250-great-north-road-henderson/01-sm.jpg" width="466" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="1" aria-label="Show photo 2 of 6: Artist’s impression of a townhouse courtyard at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-14-250-great-north-road-henderson/02.webp" data-jpg="assets/img/listings/lot-14-250-great-north-road-henderson/02.jpg" data-width="902" data-height="900" data-alt="Artist’s impression of a townhouse courtyard at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-14-250-great-north-road-henderson/02-sm.webp">
-                  <img src="assets/img/listings/lot-14-250-great-north-road-henderson/02-sm.jpg" width="361" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="2" aria-label="Show photo 3 of 6: Artist’s impression of townhouses along the street at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-14-250-great-north-road-henderson/03.webp" data-jpg="assets/img/listings/lot-14-250-great-north-road-henderson/03.jpg" data-width="1200" data-height="800" data-alt="Artist’s impression of townhouses along the street at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-14-250-great-north-road-henderson/03-sm.webp">
-                  <img src="assets/img/listings/lot-14-250-great-north-road-henderson/03-sm.jpg" width="480" height="320" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="3" aria-label="Show photo 4 of 6: Elevation drawings for the 250 Great North Road, Henderson development" data-webp="assets/img/listings/lot-14-250-great-north-road-henderson/04.webp" data-jpg="assets/img/listings/lot-14-250-great-north-road-henderson/04.jpg" data-width="1024" data-height="724" data-alt="Elevation drawings for the 250 Great North Road, Henderson development">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-14-250-great-north-road-henderson/04-sm.webp">
-                  <img src="assets/img/listings/lot-14-250-great-north-road-henderson/04-sm.jpg" width="480" height="339" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="4" aria-label="Show photo 5 of 6: Artist’s impression of the townhouse development at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-14-250-great-north-road-henderson/05.webp" data-jpg="assets/img/listings/lot-14-250-great-north-road-henderson/05.jpg" data-width="893" data-height="595" data-alt="Artist’s impression of the townhouse development at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-14-250-great-north-road-henderson/05-sm.webp">
-                  <img src="assets/img/listings/lot-14-250-great-north-road-henderson/05-sm.jpg" width="480" height="320" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="5" aria-label="Show photo 6 of 6: Artist’s impression of the street of townhouses at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-14-250-great-north-road-henderson/06.webp" data-jpg="assets/img/listings/lot-14-250-great-north-road-henderson/06.jpg" data-width="655" data-height="480" data-alt="Artist’s impression of the street of townhouses at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-14-250-great-north-road-henderson/06-sm.webp">
-                  <img src="assets/img/listings/lot-14-250-great-north-road-henderson/06-sm.jpg" width="480" height="352" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-              </ul>
-              <figcaption class="visually-hidden">Photographs of Lot 14/250 Great North Road, Henderson.</figcaption>
-            </figure>
-            <h2 class="card-title">Lot 14/250 Great North Road, Henderson</h2>
-            <p class="card-headline">First Home Buyers to Savvy Investors</p>
-            <ul class="specs">
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 11V6h1.5v3.5H19V6H20.5V11H22v7h-1.5v-1.5h-17V18H2v-7h1zm1.5 3.5h15V12h-15v2.5z"/></svg>3 bedrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 11V4.5A1.5 1.5 0 0 1 7.5 3h2A1.5 1.5 0 0 1 11 4.5V11h8v1.5H5V8h1.5v3H11V4.5a.5.5 0 0 0-.5-.5h-2a.5.5 0 0 0-.5.5V11H5.5zm-1 4h14v1.5H5V15zM4 19h16v1.5H4V19z"/></svg>2 bathrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 16.5 6.4 12h11.2L19 16.5V19h-1.5v-1.25h-11V19H5v-2.5zm2.15-3.25.4-1.75h8.9l.4 1.75H7.15zM7.75 16.25a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm8.5 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>1 parking space</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 5h14v14H5V5zm1.5 1.5v11h11v-11h-11zM8 8h3.5v3.5H8V8zm4.5 0H16v3.5h-3.5V8zM8 12.5h3.5V16H8v-3.5zm4.5 0H16V16h-3.5v-3.5z"/></svg>25 m² floor [to confirm]</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 18.5 8 9l4 6 3-4 6 7.5H3zm5.7-2.2H18l-3-3.7-3 4-2.3-3.4-4 5.1h2.2l1.8-2z"/></svg>58 m² land</li>
-            </ul>
-            <p class="price">$1,049,000</p>
-            <p class="note">Fixed price</p>
-            <div class="card-actions">
-              <a class="btn" href="about.html#contact"><span class="btn-label">Book a viewing</span></a>
-              <a class="card-text-link" href="https://www.realestate.co.nz/42306333/residential/sale/lot-14-250-great-north-road-henderson" rel="noopener noreferrer">View full listing</a>
-            </div>
-          </article>
-          <article class="card listing-card" data-reveal="ctn">
-            <p class="label-wide card-meta">Townhouse · Henderson · NE230121</p>
-            <figure class="listing-gallery" data-gallery="lot-12-250-great-north-road-henderson">
-              <div class="card-photo listing-stage">
-                <button type="button" class="listing-stage-btn" data-gallery-open aria-label="View larger photo 1 of 6: Artist’s impression of the access road at 250 Great North Road, Henderson">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/listings/lot-12-250-great-north-road-henderson/01.webp">
-                    <img src="assets/img/listings/lot-12-250-great-north-road-henderson/01.jpg" width="648" height="485" alt="Artist’s impression of the access road at 250 Great North Road, Henderson" loading="lazy">
-                  </picture>
-                </button>
-              </div>
-              <ul class="listing-thumbs">
-            <li>
-              <button type="button" data-gallery-index="0" aria-current="true" aria-label="Show photo 1 of 6: Artist’s impression of the access road at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-12-250-great-north-road-henderson/01.webp" data-jpg="assets/img/listings/lot-12-250-great-north-road-henderson/01.jpg" data-width="648" data-height="485" data-alt="Artist’s impression of the access road at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-12-250-great-north-road-henderson/01-sm.webp">
-                  <img src="assets/img/listings/lot-12-250-great-north-road-henderson/01-sm.jpg" width="480" height="359" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="1" aria-label="Show photo 2 of 6: Artist’s impression of townhouses along the street at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-12-250-great-north-road-henderson/02.webp" data-jpg="assets/img/listings/lot-12-250-great-north-road-henderson/02.jpg" data-width="1200" data-height="800" data-alt="Artist’s impression of townhouses along the street at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-12-250-great-north-road-henderson/02-sm.webp">
-                  <img src="assets/img/listings/lot-12-250-great-north-road-henderson/02-sm.jpg" width="480" height="320" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="2" aria-label="Show photo 3 of 6: Artist’s impression of a townhouse courtyard at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-12-250-great-north-road-henderson/03.webp" data-jpg="assets/img/listings/lot-12-250-great-north-road-henderson/03.jpg" data-width="902" data-height="900" data-alt="Artist’s impression of a townhouse courtyard at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-12-250-great-north-road-henderson/03-sm.webp">
-                  <img src="assets/img/listings/lot-12-250-great-north-road-henderson/03-sm.jpg" width="361" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="3" aria-label="Show photo 4 of 6: Elevation drawings for the 250 Great North Road, Henderson development" data-webp="assets/img/listings/lot-12-250-great-north-road-henderson/04.webp" data-jpg="assets/img/listings/lot-12-250-great-north-road-henderson/04.jpg" data-width="1024" data-height="724" data-alt="Elevation drawings for the 250 Great North Road, Henderson development">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-12-250-great-north-road-henderson/04-sm.webp">
-                  <img src="assets/img/listings/lot-12-250-great-north-road-henderson/04-sm.jpg" width="480" height="339" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="4" aria-label="Show photo 5 of 6: Artist’s impression of the street of townhouses at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-12-250-great-north-road-henderson/05.webp" data-jpg="assets/img/listings/lot-12-250-great-north-road-henderson/05.jpg" data-width="655" data-height="480" data-alt="Artist’s impression of the street of townhouses at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-12-250-great-north-road-henderson/05-sm.webp">
-                  <img src="assets/img/listings/lot-12-250-great-north-road-henderson/05-sm.jpg" width="480" height="352" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-            <li>
-              <button type="button" data-gallery-index="5" aria-label="Show photo 6 of 6: Artist’s impression of the street frontage at 250 Great North Road, Henderson" data-webp="assets/img/listings/lot-12-250-great-north-road-henderson/06.webp" data-jpg="assets/img/listings/lot-12-250-great-north-road-henderson/06.jpg" data-width="640" data-height="494" data-alt="Artist’s impression of the street frontage at 250 Great North Road, Henderson">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/listings/lot-12-250-great-north-road-henderson/06-sm.webp">
-                  <img src="assets/img/listings/lot-12-250-great-north-road-henderson/06-sm.jpg" width="466" height="360" alt="" loading="lazy">
-                </picture>
-              </button>
-            </li>
-              </ul>
-              <figcaption class="visually-hidden">Photographs of Lot 12/250 Great North Road, Henderson.</figcaption>
-            </figure>
-            <h2 class="card-title">Lot 12/250 Great North Road, Henderson</h2>
-            <p class="card-headline">First Home Buyers to Savvy Investors</p>
-            <ul class="specs">
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 11V6h1.5v3.5H19V6H20.5V11H22v7h-1.5v-1.5h-17V18H2v-7h1zm1.5 3.5h15V12h-15v2.5z"/></svg>3 bedrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 11V4.5A1.5 1.5 0 0 1 7.5 3h2A1.5 1.5 0 0 1 11 4.5V11h8v1.5H5V8h1.5v3H11V4.5a.5.5 0 0 0-.5-.5h-2a.5.5 0 0 0-.5.5V11H5.5zm-1 4h14v1.5H5V15zM4 19h16v1.5H4V19z"/></svg>2 bathrooms</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 16.5 6.4 12h11.2L19 16.5V19h-1.5v-1.25h-11V19H5v-2.5zm2.15-3.25.4-1.75h8.9l.4 1.75H7.15zM7.75 16.25a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm8.5 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>1 parking space</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 5h14v14H5V5zm1.5 1.5v11h11v-11h-11zM8 8h3.5v3.5H8V8zm4.5 0H16v3.5h-3.5V8zM8 12.5h3.5V16H8v-3.5zm4.5 0H16V16h-3.5v-3.5z"/></svg>Floor area [to confirm]</li>
-              <li><svg class="spec-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 18.5 8 9l4 6 3-4 6 7.5H3zm5.7-2.2H18l-3-3.7-3 4-2.3-3.4-4 5.1h2.2l1.8-2z"/></svg>Land area [to confirm]</li>
-            </ul>
-            <p class="price">$1,069,000</p>
-            <p class="note">Fixed price</p>
-            <div class="card-actions">
-              <a class="btn" href="about.html#contact"><span class="btn-label">Book a viewing</span></a>
-              <a class="card-text-link" href="https://www.realestate.co.nz/42306327/residential/sale/lot-12-250-great-north-road-henderson" rel="noopener noreferrer">View full listing</a>
-            </div>
-          </article>
+          {%- for listing in site.data.listings.current %}
+          {% include listing-card.html listing=listing %}
+          {%- endfor %}
         </div>
 
 
@@ -601,10 +128,10 @@
 
     <section class="theme-navy section-pad" data-theme="plum">
       <div class="wrap-narrow centre">
-        <p class="kicker" data-reveal="p">Next step</p>
-        <h2 class="h3" data-reveal="h">Book a viewing, or ask a <span class="script-inline">question</span></h2>
-        <p data-reveal="p" style="margin: var(--space-24) auto 0; max-width: 36rem;">If you would like to walk through one of these homes, or you are not sure whether it is in reach, get in touch. There is no pressure to make an offer on the day.</p>
-        <p style="margin-top: var(--space-32)" data-reveal="ctn"><a class="btn" href="about.html#contact"><span class="btn-label">Contact Espee</span></a></p>
+        <p class="kicker" data-reveal="p">{{ site.data.pages.listings.next_kicker }}</p>
+        <h2 class="h3" data-reveal="h">{{ site.data.pages.listings.next_heading }} <span class="script-inline">{{ site.data.pages.listings.next_heading_script }}</span></h2>
+        <p data-reveal="p" style="margin: var(--space-24) auto 0; max-width: 36rem;">{{ site.data.pages.listings.next_text }}</p>
+        <p style="margin-top: var(--space-32)" data-reveal="ctn"><a class="btn" href="about.html#contact"><span class="btn-label">{{ site.data.pages.listings.next_button }}</span></a></p>
       </div>
     </section>
   </main>
@@ -614,8 +141,8 @@
     <div class="footer-grid wrap-narrow" style="padding-inline: 0">
       <div>
         <a class="label-wide" href="#top">To the top</a>
-        <p style="margin-top: var(--space-24)"><a class="phone" href="tel:+64278183669">027 818 3669</a></p>
-        <p><a href="mailto:espee.kaipo@harcourts.co.nz">espee.kaipo@harcourts.co.nz</a></p>
+        <p style="margin-top: var(--space-24)"><a class="phone" href="tel:{{ site.data.site.phone_tel }}">{{ site.data.site.phone_display }}</a></p>
+        <p><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></p>
         <nav aria-label="Pages" style="margin-top: var(--space-32)">
           <p class="label">Pages</p>
           <p style="margin-top: var(--space-12)"><a href="about.html">About</a> · <a href="buying.html">Buying</a> · <a href="selling.html">Selling</a> · <a href="listings.html">Listings</a></p>
@@ -623,23 +150,23 @@
       </div>
       <div>
         <p class="label">Office</p>
-        <p style="margin-top: var(--space-12)">Harcourts Te Atatu South<br>288 Te Atatu Road<br>Te Atatū South, Auckland 0610<br>Office phone <a href="tel:+6498343055">09 834 3055</a></p>
+        <p style="margin-top: var(--space-12)">{{ site.data.site.office_name }}<br>{{ site.data.site.office_street }}<br>{{ site.data.site.office_locality_line }}<br>Office phone <a href="tel:{{ site.data.site.office_phone_tel }}">{{ site.data.site.office_phone_display }}</a></p>
       </div>
       <div>
         <p class="label">Follow</p>
         <nav aria-label="Espee on social media and listing sites" style="margin-top: var(--space-12)">
-          <ul class="social-row "><li><a href="https://www.facebook.com/espeerealestate/" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="https://www.linkedin.com/in/espee-kaipo-845031126/" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="https://www.instagram.com/espeekaipo/" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="https://www.realestate.co.nz/agent/676103/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
+          <ul class="social-row "><li><a href="{{ site.data.site.facebook }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="{{ site.data.site.linkedin }}" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="{{ site.data.site.instagram }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="{{ site.data.site.harcourts }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="{{ site.data.site.realestate }}" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
         </nav>
       </div>
     </div>
     <section class="footer-details wrap-narrow" aria-labelledby="website-details-title" data-website-details>
       <h2 class="label" id="website-details-title">Website details</h2>
       <dl class="footer-dl">
-        <div><dt>Licensee</dt><dd>Espee Kaipo, Real Estate Consultant. [Licence class, e.g. Licensed Salesperson, REAA 2008]. REA licence number [REA licence number].</dd></div>
-        <div><dt>Licensed agency</dt><dd>Harcourts Te Atatu South, operated by Shelter Realty Ltd, Licensed REAA 2008. NZBN [NZBN / company number].</dd></div>
-        <div><dt>Office</dt><dd>288 Te Atatu Road, Te Atatū South, Auckland 0610. Phone <a href="tel:+6498343055">09 834 3055</a>.</dd></div>
-        <div><dt>Contact Espee</dt><dd><a href="tel:+64278183669">027 818 3669</a> · <a href="mailto:espee.kaipo@harcourts.co.nz">espee.kaipo@harcourts.co.nz</a></dd></div>
-        <div><dt>Your rights</dt><dd>Real estate licensees are licensed and regulated by the <a href="https://www.rea.govt.nz/">Real Estate Authority (rea.govt.nz)</a>, where you can check a licence or <a href="https://www.rea.govt.nz/buyers-and-sellers/making-a-complaint/">make a complaint</a>. Free guides for buyers and sellers: <a href="https://www.settled.govt.nz/">settled.govt.nz</a>. Agency complaints process: [link to the agency’s in-house complaints procedure].</dd></div>
+        <div><dt>Licensee</dt><dd>{{ site.data.site.licensee }}</dd></div>
+        <div><dt>Licensed agency</dt><dd>{{ site.data.site.agency }}</dd></div>
+        <div><dt>Office</dt><dd>{{ site.data.site.office_street }}, {{ site.data.site.office_locality_line }}. Phone <a href="tel:{{ site.data.site.office_phone_tel }}">{{ site.data.site.office_phone_display }}</a>.</dd></div>
+        <div><dt>Contact Espee</dt><dd><a href="tel:{{ site.data.site.phone_tel }}">{{ site.data.site.phone_display }}</a> · <a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></dd></div>
+        <div><dt>Your rights</dt><dd>Real estate licensees are licensed and regulated by the <a href="https://www.rea.govt.nz/">Real Estate Authority (rea.govt.nz)</a>, where you can check a licence or <a href="https://www.rea.govt.nz/buyers-and-sellers/making-a-complaint/">make a complaint</a>. Free guides for buyers and sellers: <a href="https://www.settled.govt.nz/">settled.govt.nz</a>. Agency complaints process: {{ site.data.site.complaints }}.</dd></div>
       </dl>
     </section>
     <div class="footer-bottom wrap-narrow">
@@ -651,7 +178,7 @@
           <li><a href="refund-policy.html">Refund &amp; Cancellation Policy</a></li>
         </ul>
       </nav>
-      <p class="legal">© 2026 Espee Kaipo. Listing photographs remain the copyright of their owners and are shown via Harcourts and realestate.co.nz. Harcourts and award marks belong to their owners.</p>
+      <p class="legal">{{ site.data.site.copyright }}</p>
     </div>
   </footer>
 

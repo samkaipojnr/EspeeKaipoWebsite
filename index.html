@@ -1,23 +1,25 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en-NZ">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Espee Kaipo — Real Estate Consultant, Harcourts Te Atatu South</title>
-  <meta name="description" content="Espee Kaipo is a real estate consultant at Harcourts Te Atatu South in West Auckland. Clear information on price and condition, without pressure. Call 027 818 3669.">
+  <title>{{ site.data.home.seo_title }}</title>
+  <meta name="description" content="{{ site.data.home.seo_description }}">
   <meta name="theme-color" content="#001F49">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Espee Kaipo — Real Estate Consultant, Harcourts Te Atatu South">
-  <meta property="og:description" content="Espee Kaipo is a real estate consultant at Harcourts Te Atatu South in West Auckland. Clear information on price and condition, without pressure. Call 027 818 3669.">
+  <meta property="og:description" content="{{ site.data.home.seo_description }}">
   <meta property="og:image" content="assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_NZ">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Espee Kaipo — Real Estate Consultant, Harcourts Te Atatu South">
-  <meta name="twitter:description" content="Espee Kaipo is a real estate consultant at Harcourts Te Atatu South in West Auckland. Clear information on price and condition, without pressure. Call 027 818 3669.">
+  <meta name="twitter:description" content="{{ site.data.home.seo_description }}">
   <meta name="twitter:image" content="assets/img/og-image.jpg">
   <link rel="preload" href="fonts/plus-jakarta-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -32,7 +34,7 @@
     "description": "Real estate consultant at Harcourts Te Atatu South, Shelter Realty Ltd (licensed under REAA 2008). Lives and works in West Auckland.",
     "image": "assets/img/espee-avatar-circle.png",
     "telephone": "+64278183669",
-    "email": "espee.kaipo@harcourts.co.nz",
+    "email": "{{ site.data.site.email }}",
     "areaServed": { "@type": "AdministrativeArea", "name": "West Auckland" },
     "knowsLanguage": ["en", "fil", "es", "tl"],
     "worksFor": {
@@ -41,7 +43,7 @@
       "legalName": "Shelter Realty Ltd",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "288 Te Atatu Road",
+        "streetAddress": "{{ site.data.site.office_street }}",
         "addressLocality": "Te Atatū South",
         "addressRegion": "Auckland",
         "postalCode": "0610",
@@ -50,11 +52,11 @@
       "telephone": "+6498343055"
     },
     "sameAs": [
-      "https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo",
-      "https://www.linkedin.com/in/espee-kaipo-845031126/",
-      "https://www.facebook.com/espeerealestate/",
-      "https://www.instagram.com/espeekaipo/",
-      "https://www.realestate.co.nz/agent/676103/espee-kaipo"
+      "{{ site.data.site.harcourts }}",
+      "{{ site.data.site.linkedin }}",
+      "{{ site.data.site.facebook }}",
+      "{{ site.data.site.instagram }}",
+      "{{ site.data.site.realestate }}"
     ]
   }
   </script>
@@ -77,7 +79,7 @@
     </nav>
     <button class="menu-toggle label-wide" type="button" data-menu-toggle aria-controls="site-menu" aria-expanded="false">Menu</button>
     <nav class="header-socials" aria-label="Espee on social media and listing sites">
-      <ul class="social-row "><li><a href="https://www.facebook.com/espeerealestate/" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="https://www.linkedin.com/in/espee-kaipo-845031126/" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="https://www.instagram.com/espeekaipo/" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="https://www.realestate.co.nz/agent/676103/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
+      <ul class="social-row "><li><a href="{{ site.data.site.facebook }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="{{ site.data.site.linkedin }}" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="{{ site.data.site.instagram }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="{{ site.data.site.harcourts }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="{{ site.data.site.realestate }}" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
     </nav>
   </header>
   <div class="scroll-progress" aria-hidden="true" data-progress><span></span></div>
@@ -93,7 +95,7 @@
       <a href="index.html#contact">Contact</a>
     </nav>
     <nav aria-label="Espee on social media and listing sites">
-      <ul class="social-row "><li><a href="https://www.facebook.com/espeerealestate/" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="https://www.linkedin.com/in/espee-kaipo-845031126/" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="https://www.instagram.com/espeekaipo/" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="https://www.realestate.co.nz/agent/676103/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
+      <ul class="social-row "><li><a href="{{ site.data.site.facebook }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="{{ site.data.site.linkedin }}" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="{{ site.data.site.instagram }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="{{ site.data.site.harcourts }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="{{ site.data.site.realestate }}" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
     </nav>
   </div>
 
@@ -101,13 +103,13 @@
     <section id="top" class="hero" data-theme="plum-photo">
       <div class="hero-media">
         <picture>
-          <source type="image/webp" srcset="assets/img/hero-still.webp">
-          <img src="assets/img/hero-still.jpg" width="1920" height="1280" alt="Aerial view over a suburban West Auckland street, with tiled-roof houses, gardens and trees under a blue sky." fetchpriority="high" data-parallax="img">
+          <source type="image/webp" srcset="{{ site.data.home.hero_image_webp }}">
+          <img src="{{ site.data.home.hero_image_jpg }}" width="{{ site.data.home.hero_image_width }}" height="{{ site.data.home.hero_image_height }}" alt="{{ site.data.home.hero_image_alt }}" fetchpriority="high" data-parallax="img">
         </picture>
       </div>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-content">
-        <p class="kicker" data-reveal="p">Harcourts Te Atatu South</p>
+        <p class="kicker" data-reveal="p">{{ site.data.home.hero_kicker }}</p>
         <h1 class="hero-identity" data-reveal="h">
           <span class="visually-hidden">Espee Kaipo</span>
           <span class="hero-wordmark" aria-hidden="true">
@@ -115,40 +117,30 @@
             <span class="hero-surname">Kaipo</span>
           </span>
         </h1>
-        <span class="script" data-reveal="a">West Auckland</span>
-        <p class="hero-intent" data-reveal="p">Honest guidance for first-home buyers, and for anyone selling — clear on price, careful with condition, and never in a hurry to push you.</p>
-        <a class="btn-circle" href="listings.html" data-magnetic data-reveal="ctn">Current<br>listings</a>
+        <span class="script" data-reveal="a">{{ site.data.home.hero_place }}</span>
+        <p class="hero-intent" data-reveal="p">{{ site.data.home.hero_lead }}</p>
+        <a class="btn-circle" href="{{ site.data.home.hero_button_link }}" data-magnetic data-reveal="ctn">{{ site.data.home.hero_button_line_1 }}<br>{{ site.data.home.hero_button_line_2 }}</a>
       </div>
     </section>
 
     <section id="start" class="theme-paper has-arch section-pad" data-theme="paper">
       <div class="wrap-narrow">
         <header class="section-intro section-intro--centre">
-          <p class="kicker" data-reveal="p">Start here</p>
-          <h2 class="h2" data-reveal="h">Who to talk to, <span class="script-inline">and why</span></h2>
-          <p class="section-intro-lede" data-reveal="p">Whether you are buying your first home or thinking about selling the one you have, these are the three things worth knowing about Espee.</p>
+          <p class="kicker" data-reveal="p">{{ site.data.home.start_kicker }}</p>
+          <h2 class="h2" data-reveal="h">{{ site.data.home.start_heading }} <span class="script-inline">{{ site.data.home.start_heading_script }}</span></h2>
+          <p class="section-intro-lede" data-reveal="p">{{ site.data.home.start_lede }}</p>
         </header>
         <div class="pillars">
+          {%- for pillar in site.data.home.start_pillars %}
           <article class="pillar" data-reveal="ctn">
-            <p class="label">Who she is</p>
-            <h3 class="h6">A local who listens first</h3>
-            <p>A real estate consultant at Harcourts Te Atatu South who has lived and worked in West Auckland for more than 30 years, and who asks what you need before she advises.</p>
-            <p style="margin-top: var(--space-16)"><a class="card-text-link" href="about.html">More about Espee</a></p>
+            <p class="label">{{ pillar.label }}</p>
+            <h3 class="h6">{{ pillar.heading }}</h3>
+            <p>{{ pillar.text }}</p>
+            <p style="margin-top: var(--space-16)"><a class="card-text-link" href="{{ pillar.link }}">{{ pillar.link_label }}</a></p>
           </article>
-          <article class="pillar" data-reveal="ctn">
-            <p class="label">First-home buyers</p>
-            <h3 class="h6">Your first home, explained plainly</h3>
-            <p>Espee aims to explain price, condition and process in plain language, with no pressure to make an offer — and she can talk with you in English, Filipino, Spanish, Tagalog or Visayan.</p>
-            <p style="margin-top: var(--space-16)"><a class="card-text-link" href="buying.html">Buying your first home</a></p>
-          </article>
-          <article class="pillar" data-reveal="ctn">
-            <p class="label">Selling</p>
-            <h3 class="h6">A clear plan for selling</h3>
-            <p>Start with a no-obligation appraisal. Espee will listen to what you need, then bring her negotiation, sales and marketing experience to the next step.</p>
-            <p style="margin-top: var(--space-16)"><a class="card-text-link" href="selling.html">Selling your home</a></p>
-          </article>
+          {%- endfor %}
         </div>
-        <p class="note" data-reveal="p" style="margin: var(--space-48) auto 0; text-align: center;">Thinking of selling? <a href="selling.html#appraisal">Ask for a no-obligation appraisal.</a></p>
+        <p class="note" data-reveal="p" style="margin: var(--space-48) auto 0; text-align: center;">{{ site.data.home.start_note_before }} <a href="{{ site.data.home.start_note_link }}">{{ site.data.home.start_note_link_label }}</a></p>
       </div>
     </section>
 
@@ -156,38 +148,31 @@
       <div class="wrap-narrow">
         <div class="about-grid">
           <div class="about-copy">
-            <p class="kicker" data-reveal="p">About Espee</p>
+            <p class="kicker" data-reveal="p">{{ site.data.home.about_kicker }}</p>
             <span class="accent-bar" aria-hidden="true"></span>
-            <h2 class="h2" data-reveal="h">A neighbour<br>in the <span class="script-inline">business</span></h2>
+            <h2 class="h2" data-reveal="h">{{ site.data.home.about_heading_line_1 }}<br>{{ site.data.home.about_heading_line_2 }} <span class="script-inline">{{ site.data.home.about_heading_script }}</span></h2>
             <div data-reveal="p" style="margin-top: var(--space-32)">
-              <p>Espee Kaipo is a real estate consultant at Harcourts Te Atatu South, with Shelter Realty Ltd (licensed under the REAA 2008). She has lived and worked in West Auckland for more than 30 years, and brings that local knowledge to every conversation about buying or selling a home.</p>
-              <p>She is skilled in negotiation, sales and marketing, and makes a point of listening to what her clients actually need. She works in English and Filipino, and also in Spanish, Tagalog and Visayan, and is used to speaking with first-home buyers as well as investors, developers and mortgage brokers.</p>
-              <p style="margin-top: var(--space-32)"><a class="btn" href="about.html"><span class="btn-label">More about Espee</span></a></p>
+              {%- for paragraph in site.data.home.about_paragraphs %}
+              <p>{{ paragraph }}</p>
+              {%- endfor %}
+              <p style="margin-top: var(--space-32)"><a class="btn" href="{{ site.data.home.about_button_link }}"><span class="btn-label">{{ site.data.home.about_button_label }}</span></a></p>
             </div>
           </div>
           <figure class="portrait portrait-blend" data-reveal="ctn">
             <picture>
-              <source type="image/webp" srcset="assets/img/espee-avatar-circle.webp">
-              <img src="assets/img/espee-avatar-circle.png" width="800" height="800" alt="Portrait of Espee Kaipo in a white jacket with a blue fabric flower." loading="lazy">
+              <source type="image/webp" srcset="{{ site.data.home.about_photo_webp }}">
+              <img src="{{ site.data.home.about_photo_jpg }}" width="800" height="800" alt="{{ site.data.home.about_photo_alt }}" loading="lazy">
             </picture>
           </figure>
         </div>
         <div class="pillars">
+          {%- for pillar in site.data.home.about_pillars %}
           <article class="pillar" data-reveal="ctn">
-            <p class="label">West Auckland</p>
-            <h3 class="h6">More than 30 years here</h3>
-            <p>Local knowledge that comes from living and working in the west, not just visiting it for an open home.</p>
+            <p class="label">{{ pillar.label }}</p>
+            <h3 class="h6">{{ pillar.heading }}</h3>
+            <p>{{ pillar.text }}</p>
           </article>
-          <article class="pillar" data-reveal="ctn">
-            <p class="label">Languages</p>
-            <h3 class="h6">English, Filipino and more</h3>
-            <p>Conversations in English, Filipino, Spanish, Tagalog and Visayan, so more of the family can take part.</p>
-          </article>
-          <article class="pillar" data-reveal="ctn">
-            <p class="label">The habit</p>
-            <h3 class="h6">Listen first</h3>
-            <p>Negotiation and marketing matter. They work better when someone has actually heard what you need.</p>
-          </article>
+          {%- endfor %}
         </div>
       </div>
     </section>
@@ -195,64 +180,32 @@
     <section id="listings" class="theme-sky section-pad" data-theme="sky">
       <div class="wrap-narrow">
         <header class="section-intro section-intro--centre section-intro--gap">
-          <p class="kicker" data-reveal="p">For sale</p>
-          <h2 class="h2" data-reveal="h">Current <span class="script-inline">listings</span></h2>
-          <p class="section-intro-lede muted" data-reveal="p">Six properties currently for sale. More photographs are on the listings page.</p>
+          <p class="kicker" data-reveal="p">{{ site.data.home.listings_kicker }}</p>
+          <h2 class="h2" data-reveal="h">{{ site.data.home.listings_heading }} <span class="script-inline">{{ site.data.home.listings_heading_script }}</span></h2>
+          <p class="section-intro-lede muted" data-reveal="p">{{ site.data.home.listings_lede }}</p>
         </header>
 
-        <aside class="open-banner" data-listing-date data-date-kind="auction" data-expires="2026-12-08T11:00:00+13:00" data-reveal="ctn" aria-labelledby="newham-auction-heading">
-          <p class="label" data-date-upcoming>Auction</p>
-          <h3 class="h5" id="newham-auction-heading">2A Newham Place, Henderson</h3>
+        <aside class="open-banner" data-listing-date data-date-kind="auction" data-expires="{{ site.data.home.auction_expires }}" data-reveal="ctn" aria-labelledby="newham-auction-heading">
+          <p class="label" data-date-upcoming>{{ site.data.home.auction_label }}</p>
+          <h3 class="h5" id="newham-auction-heading">{{ site.data.home.auction_heading }}</h3>
           <div data-date-upcoming>
-            <p>A four-bedroom, two-bathroom house, to be auctioned at <time datetime="2026-12-08T11:00:00+13:00">11:00 am on Tuesday 8 December 2026</time> (unless sold prior), in rooms at 3101 Great North Road, New Lynn.</p>
-            <p class="note">If you would like a private viewing, call Espee — she would rather you saw the house properly than rushed a short window.</p>
+            <p>{{ site.data.home.auction_before }}<time datetime="{{ site.data.home.auction_datetime }}">{{ site.data.home.auction_time_text }}</time>{{ site.data.home.auction_after }}</p>
+            <p class="note">{{ site.data.home.auction_note }}</p>
           </div>
           <p style="margin-top: var(--space-24)">
-            <a class="btn" href="https://www.realestate.co.nz/43177342/residential/sale/2a-newham-place-henderson" rel="noopener noreferrer"><span class="btn-label">Official listing</span></a>
+            <a class="btn" href="{{ site.data.home.auction_button_link }}" rel="noopener noreferrer"><span class="btn-label">{{ site.data.home.auction_button_label }}</span></a>
           </p>
         </aside>
 
         <div class="card-grid">
-          <a class="card" data-reveal="ctn" href="https://www.realestate.co.nz/43177342/residential/sale/2a-newham-place-henderson" rel="noopener noreferrer">
-            <p class="label-wide card-meta">House · Henderson</p>
-            <div class="card-photo">
-              <picture>
-                <source type="image/webp" srcset="assets/img/listings/2a-newham-place-henderson/01.webp">
-                <img src="assets/img/listings/2a-newham-place-henderson/01.jpg" width="1200" height="900" alt="Living, dining and kitchen at 2A Newham Place, Henderson" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">2A Newham Place</h3>
-            <ul class="specs">
-              <li>4 bedrooms</li>
-              <li>2 bathrooms</li>
-              <li>1 garage</li>
-              <li>140 m² floor</li>
-              <li>370 m² land</li>
-            </ul>
-            <p class="price" data-listing-date data-date-kind="auction" data-expires="2026-12-08T11:00:00+13:00">
-              <time datetime="2026-12-08T11:00:00+13:00">Auction 8 Dec 2026, 11:00 am NZDT</time> (unless sold prior)
-            </p>
-          </a>
-          <a class="card" data-reveal="ctn" href="https://www.realestate.co.nz/43130136/residential/sale/11-32-brandon-road-glen-eden" rel="noopener noreferrer">
-            <p class="label-wide card-meta">Townhouse · Glen Eden</p>
-            <div class="card-photo">
-              <picture>
-                <source type="image/webp" srcset="assets/img/listings/11-32-brandon-road-glen-eden/01.webp">
-                <img src="assets/img/listings/11-32-brandon-road-glen-eden/01.jpg" width="1200" height="900" alt="Open-plan living and dining at 11/32 Brandon Road, Glen Eden" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">11/32 Brandon Road</h3>
-            <ul class="specs">
-              <li>3 bedrooms</li>
-              <li>1 bathroom</li>
-              <li>1 parking space</li>
-              <li>86 m² floor</li>
-            </ul>
-            <p class="price">Enquiries over $600,000</p>
-          </a>
+          {%- for listing in site.data.listings.current %}
+          {%- if listing.show_on_home %}
+          {% include home-card.html listing=listing %}
+          {%- endif %}
+          {%- endfor %}
         </div>
         <p class="centre" style="margin-top: var(--space-48)" data-reveal="p">
-          <a class="btn" href="listings.html"><span class="btn-label">All six current listings</span></a>
+          <a class="btn" href="{{ site.data.home.listings_button_link }}"><span class="btn-label">{{ site.data.home.listings_button_label }}</span></a>
         </p>
       </div>
     </section>
@@ -260,97 +213,28 @@
     <section id="sold" class="theme-paper section-pad" data-theme="paper">
       <div class="wrap-narrow">
         <header class="section-intro section-intro--centre section-intro--gap-lg">
-          <p class="kicker kicker-sold" data-reveal="p">Sold</p>
-          <h2 class="h2" data-reveal="h">Recent <span class="script-inline">results</span></h2>
-          <p class="section-intro-lede muted" data-reveal="p">A selection of recent sales. [Sale prices to confirm.]</p>
+          <p class="kicker kicker-sold" data-reveal="p">{{ site.data.home.sold_kicker }}</p>
+          <h2 class="h2" data-reveal="h">{{ site.data.home.sold_heading }} <span class="script-inline">{{ site.data.home.sold_heading_script }}</span></h2>
+          <p class="section-intro-lede muted" data-reveal="p">{{ site.data.home.sold_lede }}</p>
         </header>
         <div class="card-grid three">
-          <a class="card" data-reveal="ctn" href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/l30345671-37-winery-way-henderson-nz-0610" rel="noopener noreferrer">
-            <p class="label-wide card-meta">Townhouse · Henderson</p>
-            <div class="card-photo">
-              <picture>
-                <source type="image/webp" srcset="assets/img/listings/37-winery-way-henderson/01.webp">
-                <img src="assets/img/listings/37-winery-way-henderson/01.jpg" width="1200" height="798" alt="Street front of the townhouses at 37 Winery Way, Henderson" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">37 Winery Way</h3>
-            <ul class="specs"><li>3 bed</li><li>2 bath</li><li>1 garage</li><li>100 m² floor</li></ul>
-            <p class="price">Sold 20 November 2024</p>
-          </a>
-          <a class="card" data-reveal="ctn" href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/l25993207-31-railway-street-papakura-nz-2110" rel="noopener noreferrer">
-            <p class="label-wide card-meta">House · Papakura</p>
-            <div class="card-photo">
-              <picture>
-                <source type="image/webp" srcset="assets/img/listings/31-railway-street-papakura/01.webp">
-                <img src="assets/img/listings/31-railway-street-papakura/01.jpg" width="1200" height="798" alt="Driveway, garage and front of the house at 31 Railway Street, Papakura" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">31 Railway Street</h3>
-            <ul class="specs"><li>3 bed</li><li>1 bath</li><li>2 garage</li></ul>
-            <p class="price">Sold 5 February 2024</p>
-          </a>
-          <a class="card" data-reveal="ctn" href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/l25993194-72b-st-georges-road-avondale-nz-1026" rel="noopener noreferrer">
-            <p class="label-wide card-meta">Townhouse · Avondale</p>
-            <div class="card-photo">
-              <picture>
-                <source type="image/webp" srcset="assets/img/listings/72b-st-georges-road-avondale/01.webp">
-                <img src="assets/img/listings/72b-st-georges-road-avondale/01.jpg" width="1200" height="798" alt="Open-plan living at 72B St Georges Road, Avondale" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">72B St Georges Road</h3>
-            <ul class="specs"><li>3 bed</li><li>2 bath</li><li>1 garage</li></ul>
-            <p class="price">Sold 26 January 2024</p>
-          </a>
-          <a class="card" data-reveal="ctn" href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/ts27747-3-11-reid-road-new-lynn-auckland" rel="noopener noreferrer">
-            <p class="label-wide card-meta">Townhouse · New Lynn</p>
-            <div class="card-photo">
-              <picture>
-                <source type="image/webp" srcset="assets/img/listings/3-11-reid-road-new-lynn/01.webp">
-                <img src="assets/img/listings/3-11-reid-road-new-lynn/01.jpg" width="1200" height="800" alt="Living area and kitchen at 3/11 Reid Road, New Lynn" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">3/11 Reid Road</h3>
-            <ul class="specs"><li>3 bed</li><li>2 bath</li><li>1 garage</li></ul>
-            <p class="price">Sold 18 May 2023</p>
-          </a>
-          <a class="card" data-reveal="ctn" href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/ts230422-3-5-keeling-road-henderson-auckland-0612" rel="noopener noreferrer">
-            <p class="label-wide card-meta">Unit · Henderson</p>
-            <div class="card-photo">
-              <picture>
-                <source type="image/webp" srcset="assets/img/listings/3-5-keeling-road-henderson/01.webp">
-                <img src="assets/img/listings/3-5-keeling-road-henderson/01.jpg" width="1200" height="798" alt="Living and dining at 3/5 Keeling Road, Henderson" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">3/5 Keeling Road</h3>
-            <ul class="specs"><li>2 bed</li><li>1 bath</li><li>1 carport</li></ul>
-            <p class="price">Sold 17 May 2023</p>
-          </a>
-          <a class="card" data-reveal="ctn" href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo/listing/ts220703-1-rata-street-waiuku-auckland-2123" rel="noopener noreferrer">
-            <p class="label-wide card-meta">House · Waiuku</p>
-            <div class="card-photo">
-              <picture>
-                <source type="image/webp" srcset="assets/img/listings/1-rata-street-waiuku/01.webp">
-                <img src="assets/img/listings/1-rata-street-waiuku/01.jpg" width="1200" height="800" alt="Living room at 1 Rata Street, Waiuku" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">1 Rata Street</h3>
-            <ul class="specs"><li>3 bed</li><li>1 bath</li><li>1 carport</li></ul>
-            <p class="price">Sold 8 August 2022</p>
-          </a>
+          {%- for listing in site.data.listings.sold %}
+          {% include sold-card.html listing=listing %}
+          {%- endfor %}
         </div>
-        <p class="note centre" style="margin-top: var(--space-48)" data-reveal="p">[Further sold results to confirm.]</p>
+        <p class="note centre" style="margin-top: var(--space-48)" data-reveal="p">{{ site.data.home.sold_note }}</p>
       </div>
     </section>
 
     <section id="testimonials" class="theme-sky has-arch section-pad" data-theme="sky">
       <div class="wrap-narrow">
         <header class="section-intro section-intro--centre">
-          <p class="kicker" data-reveal="p">Kind words</p>
-          <h2 class="h2" data-reveal="h">What clients <span class="script-inline">will say</span></h2>
+          <p class="kicker" data-reveal="p">{{ site.data.home.testimonials_kicker }}</p>
+          <h2 class="h2" data-reveal="h">{{ site.data.home.testimonials_heading }} <span class="script-inline">{{ site.data.home.testimonials_heading_script }}</span></h2>
         </header>
         <div class="placeholder-panel" data-reveal="ctn">
-          <p class="label">[Testimonials to supply]</p>
-          <p style="margin-top: var(--space-16)">If you have worked with Espee and would like to share a short note, please <a href="#contact">get in touch</a>.</p>
+          <p class="label">{{ site.data.home.testimonials_label }}</p>
+          <p style="margin-top: var(--space-16)">{{ site.data.home.testimonials_before }}<a href="#contact">{{ site.data.home.testimonials_link_label }}</a>{{ site.data.home.testimonials_after }}</p>
         </div>
       </div>
     </section>
@@ -358,45 +242,41 @@
     <section id="buy-sell" class="theme-plum section-pad" data-theme="plum">
       <div class="wrap-narrow">
         <header class="section-intro section-intro--centre">
-          <p class="kicker" data-reveal="p">Buying and selling</p>
-          <h2 class="h2" data-reveal="h">Two ways <span class="script-inline">to begin</span></h2>
-          <p class="section-intro-lede" data-reveal="p">Most conversations start with one of two questions. Pick the one that sounds like yours.</p>
+          <p class="kicker" data-reveal="p">{{ site.data.home.help_kicker }}</p>
+          <h2 class="h2" data-reveal="h">{{ site.data.home.help_heading }} <span class="script-inline">{{ site.data.home.help_heading_script }}</span></h2>
+          <p class="section-intro-lede" data-reveal="p">{{ site.data.home.help_lede }}</p>
         </header>
         <div class="help-grid">
+          {%- for item in site.data.home.help_items %}
           <article class="help-item" data-reveal="ctn">
-            <p class="label">Buying</p>
-            <h3 class="h5">Buying your first home</h3>
-            <p>Not sure what you can afford, what an auction means, or what to ask at an open home? Espee is happy to start from the beginning. Read how the process works, or call and talk it through.</p>
-            <p style="margin-top: var(--space-24)"><a class="btn" href="buying.html"><span class="btn-label">How buying works</span></a></p>
+            <p class="label">{{ item.label }}</p>
+            <h3 class="h5">{{ item.heading }}</h3>
+            <p>{{ item.text }}</p>
+            <p style="margin-top: var(--space-24)"><a class="btn" href="{{ item.button_link }}"><span class="btn-label">{{ item.button_label }}</span></a></p>
           </article>
-          <article class="help-item" data-reveal="ctn">
-            <p class="label">Selling</p>
-            <h3 class="h5">Selling your home</h3>
-            <p>Wondering what your home might sell for, or whether now is the right time? Ask for a no-obligation appraisal, a market guide based on comparable sales, and talk through your options with no commitment.</p>
-            <p style="margin-top: var(--space-24)"><a class="btn" href="selling.html#appraisal"><span class="btn-label">Request an appraisal</span></a></p>
-          </article>
+          {%- endfor %}
         </div>
       </div>
     </section>
 
     <section id="contact" class="theme-paper has-arch section-pad" data-theme="paper">
       <div class="wrap-narrow">
-        <p class="kicker" data-reveal="p">Appraisal and contact</p>
-        <h2 class="h2" data-reveal="h">Shall we <span class="script-inline">talk</span></h2>
+        <p class="kicker" data-reveal="p">{{ site.data.home.contact_kicker }}</p>
+        <h2 class="h2" data-reveal="h">{{ site.data.home.contact_heading }} <span class="script-inline">{{ site.data.home.contact_heading_script }}</span></h2>
         <div class="contact-grid" style="margin-top: var(--space-48)">
           <div class="contact-details" data-reveal="ctn">
-            <p>Call or email whenever it suits. If you would rather write a little about the property first, use the form — it is not yet connected to a live inbox, so a phone call or email is the surest way to reach Espee today.</p>
-            <p class="note" style="margin-top: var(--space-24)"><strong>Selling?</strong> Ask for a no-obligation appraisal. It is a market guide based on comparable sales, not a registered valuation.</p>
-            <p class="note" style="margin-top: var(--space-12)"><strong>Buying your first home?</strong> Ask anything. There are no silly questions, and no pressure to make an offer.</p>
+            <p>{{ site.data.home.contact_intro }}</p>
+            <p class="note" style="margin-top: var(--space-24)"><strong>Selling?</strong> {{ site.data.home.contact_selling_note }}</p>
+            <p class="note" style="margin-top: var(--space-12)"><strong>Buying your first home?</strong> {{ site.data.home.contact_buying_note }}</p>
             <p class="label" style="margin-top: var(--space-32)">Phone</p>
-            <a class="phone" href="tel:+64278183669">027 818 3669</a>
+            <a class="phone" href="tel:{{ site.data.site.phone_tel }}">{{ site.data.site.phone_display }}</a>
             <p class="label">Email</p>
-            <p><a href="mailto:espee.kaipo@harcourts.co.nz">espee.kaipo@harcourts.co.nz</a></p>
+            <p><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></p>
             <p class="label" style="margin-top: var(--space-24)">Office</p>
-            <p>Harcourts Te Atatu South<br>288 Te Atatu Road<br>Te Atatū South, Auckland 0610<br><span class="muted">Office phone 09 834 3055</span></p>
+            <p>{{ site.data.site.office_name }}<br>{{ site.data.site.office_street }}<br>{{ site.data.site.office_locality_line }}<br><span class="muted">Office phone {{ site.data.site.office_phone_display }}</span></p>
             <p class="label" style="margin-top: var(--space-24)">Follow</p>
             <nav aria-label="Espee on social media and listing sites">
-              <ul class="social-row "><li><a href="https://www.facebook.com/espeerealestate/" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="https://www.linkedin.com/in/espee-kaipo-845031126/" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="https://www.instagram.com/espeekaipo/" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="https://www.realestate.co.nz/agent/676103/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
+              <ul class="social-row "><li><a href="{{ site.data.site.facebook }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="{{ site.data.site.linkedin }}" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="{{ site.data.site.instagram }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="{{ site.data.site.harcourts }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="{{ site.data.site.realestate }}" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
             </nav>
           </div>
           <form class="form" data-contact-form action="[form endpoint]" method="post" data-reveal="ctn">
@@ -461,8 +341,8 @@
     <div class="footer-grid wrap-narrow" style="padding-inline: 0">
       <div>
         <a class="label-wide" href="#top">To the top</a>
-        <p style="margin-top: var(--space-24)"><a class="phone" href="tel:+64278183669">027 818 3669</a></p>
-        <p><a href="mailto:espee.kaipo@harcourts.co.nz">espee.kaipo@harcourts.co.nz</a></p>
+        <p style="margin-top: var(--space-24)"><a class="phone" href="tel:{{ site.data.site.phone_tel }}">{{ site.data.site.phone_display }}</a></p>
+        <p><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></p>
         <nav aria-label="Pages" style="margin-top: var(--space-32)">
           <p class="label">Pages</p>
           <p style="margin-top: var(--space-12)"><a href="about.html">About</a> · <a href="buying.html">Buying</a> · <a href="selling.html">Selling</a> · <a href="listings.html">Listings</a></p>
@@ -470,23 +350,23 @@
       </div>
       <div>
         <p class="label">Office</p>
-        <p style="margin-top: var(--space-12)">Harcourts Te Atatu South<br>288 Te Atatu Road<br>Te Atatū South, Auckland 0610<br>Office phone <a href="tel:+6498343055">09 834 3055</a></p>
+        <p style="margin-top: var(--space-12)">{{ site.data.site.office_name }}<br>{{ site.data.site.office_street }}<br>{{ site.data.site.office_locality_line }}<br>Office phone <a href="tel:{{ site.data.site.office_phone_tel }}">{{ site.data.site.office_phone_display }}</a></p>
       </div>
       <div>
         <p class="label">Follow</p>
         <nav aria-label="Espee on social media and listing sites" style="margin-top: var(--space-12)">
-          <ul class="social-row "><li><a href="https://www.facebook.com/espeerealestate/" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="https://www.linkedin.com/in/espee-kaipo-845031126/" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="https://www.instagram.com/espeekaipo/" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="https://harcourts.net/nz/office/te-atatu-south/people/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="https://www.realestate.co.nz/agent/676103/espee-kaipo" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
+          <ul class="social-row "><li><a href="{{ site.data.site.facebook }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg><span class="visually-hidden">Espee Kaipo on Facebook</span></a></li><li><a href="{{ site.data.site.linkedin }}" rel="noopener noreferrer" aria-label="Espee Kaipo on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.5A2.25 2.25 0 1 1 6.5 4a2.25 2.25 0 0 1 0 4.5zM4.5 20h4V9.5h-4V20zM13 9.5c-1.3 0-2.2.6-2.6 1.2V9.5H6.5V20H10.5v-5.6c0-1.5.3-2.9 2.1-2.9 1.8 0 1.8 1.7 1.8 3V20H18.5v-6.2c0-3.1-.7-5.3-4.1-5.3-1.7 0-2.8.9-3.3 1.7h-.1V9.5H13z"/></svg><span class="visually-hidden">Espee Kaipo on LinkedIn</span></a></li><li><a href="{{ site.data.site.instagram }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM16.7 7.1a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9z"/></svg><span class="visually-hidden">Espee Kaipo on Instagram</span></a></li><li><a href="{{ site.data.site.harcourts }}" rel="noopener noreferrer" aria-label="Espee Kaipo on Harcourts"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 11h2v9h5v-6h4v6h5v-9h2L12 3z"/></svg><span class="visually-hidden">Espee Kaipo on Harcourts</span></a></li><li><a href="{{ site.data.site.realestate }}" rel="noopener noreferrer" aria-label="Espee Kaipo on realestate.co.nz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg><span class="visually-hidden">Espee Kaipo on realestate.co.nz</span></a></li></ul>
         </nav>
       </div>
     </div>
     <section class="footer-details wrap-narrow" aria-labelledby="website-details-title" data-website-details>
       <h2 class="label" id="website-details-title">Website details</h2>
       <dl class="footer-dl">
-        <div><dt>Licensee</dt><dd>Espee Kaipo, Real Estate Consultant. [Licence class, e.g. Licensed Salesperson, REAA 2008]. REA licence number [REA licence number].</dd></div>
-        <div><dt>Licensed agency</dt><dd>Harcourts Te Atatu South, operated by Shelter Realty Ltd, Licensed REAA 2008. NZBN [NZBN / company number].</dd></div>
-        <div><dt>Office</dt><dd>288 Te Atatu Road, Te Atatū South, Auckland 0610. Phone <a href="tel:+6498343055">09 834 3055</a>.</dd></div>
-        <div><dt>Contact Espee</dt><dd><a href="tel:+64278183669">027 818 3669</a> · <a href="mailto:espee.kaipo@harcourts.co.nz">espee.kaipo@harcourts.co.nz</a></dd></div>
-        <div><dt>Your rights</dt><dd>Real estate licensees are licensed and regulated by the <a href="https://www.rea.govt.nz/">Real Estate Authority (rea.govt.nz)</a>, where you can check a licence or <a href="https://www.rea.govt.nz/buyers-and-sellers/making-a-complaint/">make a complaint</a>. Free guides for buyers and sellers: <a href="https://www.settled.govt.nz/">settled.govt.nz</a>. Agency complaints process: [link to the agency’s in-house complaints procedure].</dd></div>
+        <div><dt>Licensee</dt><dd>{{ site.data.site.licensee }}</dd></div>
+        <div><dt>Licensed agency</dt><dd>{{ site.data.site.agency }}</dd></div>
+        <div><dt>Office</dt><dd>{{ site.data.site.office_street }}, {{ site.data.site.office_locality_line }}. Phone <a href="tel:{{ site.data.site.office_phone_tel }}">{{ site.data.site.office_phone_display }}</a>.</dd></div>
+        <div><dt>Contact Espee</dt><dd><a href="tel:{{ site.data.site.phone_tel }}">{{ site.data.site.phone_display }}</a> · <a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></dd></div>
+        <div><dt>Your rights</dt><dd>Real estate licensees are licensed and regulated by the <a href="https://www.rea.govt.nz/">Real Estate Authority (rea.govt.nz)</a>, where you can check a licence or <a href="https://www.rea.govt.nz/buyers-and-sellers/making-a-complaint/">make a complaint</a>. Free guides for buyers and sellers: <a href="https://www.settled.govt.nz/">settled.govt.nz</a>. Agency complaints process: {{ site.data.site.complaints }}.</dd></div>
       </dl>
     </section>
     <div class="footer-bottom wrap-narrow">
@@ -498,7 +378,7 @@
           <li><a href="refund-policy.html">Refund &amp; Cancellation Policy</a></li>
         </ul>
       </nav>
-      <p class="legal">© 2026 Espee Kaipo. Listing photographs remain the copyright of their owners and are shown via Harcourts and realestate.co.nz. Harcourts and award marks belong to their owners.</p>
+      <p class="legal">{{ site.data.site.copyright }}</p>
     </div>
   </footer>
 
